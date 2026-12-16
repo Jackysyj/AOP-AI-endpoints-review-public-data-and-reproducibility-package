@@ -1,0 +1,710 @@
+{
+ "id": "A550",
+ "doi": "10.1007/s13399-025-06599-1",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "db44946016a0116f505ddcd624984767f2b6914859a79f8e5c25d3088b121926",
+   "slices_total": 16
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Classical Fenton, effect of initial pH (Fig. 5)",
+   "varied": "initial pH 2.0, 2.5, 3.0, 3.5, 4.0 (Fe2+ 2 mM, H2O2 10 mM fixed)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": false,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "pH 2.0",
+     "settings": "pH 2.0, Fe2+ 2 mM, H2O2 10 mM, 30 min",
+     "parent_value": 0.38,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.41,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 2.5",
+     "settings": "pH 2.5, Fe2+ 2 mM, H2O2 10 mM, 30 min",
+     "parent_value": 0.16,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.4,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 3.0",
+     "settings": "pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 30 min",
+     "parent_value": 91,
+     "parent_unit": "% colour removal at 436 nm",
+     "carbon_value": 73,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.9]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 3.5",
+     "settings": "pH 3.5, Fe2+ 2 mM, H2O2 10 mM, 30 min",
+     "parent_value": 0.12,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.32,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 4.0",
+     "settings": "pH 4.0, Fe2+ 2 mM, H2O2 10 mM, 30 min",
+     "parent_value": 0.13,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.34,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Classical Fenton, effect of Fe2+ dose (Fig. 6)",
+   "varied": "Fe2+ dose 1, 2, 3, 4 mM (pH 3.0, H2O2 10 mM fixed)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "Fe2+ 1 mM",
+     "settings": "pH 3.0, Fe2+ 1 mM, H2O2 10 mM, 60 min",
+     "parent_value": 86,
+     "parent_unit": "% colour removal at 436 nm",
+     "carbon_value": 66,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fe2+ 2 mM",
+     "settings": "pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 60 min",
+     "parent_value": 95,
+     "parent_unit": "% colour removal at 436 nm",
+     "carbon_value": 74,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fe2+ 3 mM",
+     "settings": "pH 3.0, Fe2+ 3 mM, H2O2 10 mM, 60 min",
+     "parent_value": 0.02,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.26,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe2+ 4 mM",
+     "settings": "pH 3.0, Fe2+ 4 mM, H2O2 10 mM, 60 min",
+     "parent_value": 0.015,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.24,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Classical Fenton, effect of H2O2 dose (Fig. 7)",
+   "varied": "H2O2 dose 5, 10, 15 mM (pH 3.0, Fe2+ 2 mM fixed)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": false,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "H2O2 5 mM",
+     "settings": "pH 3.0, Fe2+ 2 mM, H2O2 5 mM, 60 min",
+     "parent_value": 0.055,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.27,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.8]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 10 mM",
+     "settings": "pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 60 min",
+     "parent_value": 0.05,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.26,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.8]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 15 mM",
+     "settings": "pH 3.0, Fe2+ 2 mM, H2O2 15 mM, 60 min",
+     "parent_value": 0.05,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.22,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.8]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "AC-assisted Fenton, effect of activated carbon type and dose (Fig. 9)",
+   "varied": "activated carbon type (CAC commercial, RAC reed-derived) and dose 0.5, 1, 2, 3, 4, 5 g/L (pH 3.0, Fe2+ 2 mM, H2O2 10 mM)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "CAC 0.5 g/L",
+     "settings": "CAC 0.5 g/L, pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 98,
+     "parent_unit": "% colour removal at 436 nm",
+     "carbon_value": 78,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC 1 g/L",
+     "settings": "CAC 1 g/L, pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 0.005,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.14,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 2 g/L",
+     "settings": "CAC 2 g/L, pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 0.05,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 88,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC 3 g/L",
+     "settings": "CAC 3 g/L, pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 0.003,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.08,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 4 g/L",
+     "settings": "CAC 4 g/L, pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 0.0,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 94,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC 5 g/L",
+     "settings": "CAC 5 g/L, pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 0.0,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.08,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 0.5 g/L",
+     "settings": "RAC 0.5 g/L, pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 97,
+     "parent_unit": "% colour removal at 436 nm",
+     "carbon_value": 68,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 1 g/L",
+     "settings": "RAC 1 g/L, pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 0.027,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.29,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 2 g/L",
+     "settings": "RAC 2 g/L, pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 0.02,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 83,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 3 g/L",
+     "settings": "RAC 3 g/L, pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 0.013,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.16,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 4 g/L",
+     "settings": "RAC 4 g/L, pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 0.008,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 92,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 5 g/L",
+     "settings": "RAC 5 g/L, pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 0.007,
+     "parent_unit": "DFZ436 C/C0 (fraction remaining)",
+     "carbon_value": 0.07,
+     "carbon_unit": "COD C/C0 (fraction remaining)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.9]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fenton vs CAC-assisted vs RAC-assisted Fenton at 10 min, colour and COD (Conclusions)",
+   "varied": "oxidant system: classical Fenton; Fenton + 2 g/L CAC; Fenton + 2 g/L RAC (pH 3.0, Fe2+ 2 mM, H2O2 10 mM)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "Fenton",
+     "settings": "pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 93,
+     "parent_unit": "% colour removal at 436 nm",
+     "carbon_value": 64,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p17.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p17.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC-assisted Fenton",
+     "settings": "pH 3.0, Fe2+ 2 mM, H2O2 10 mM, CAC 2 g/L, 10 min",
+     "parent_value": 99.6,
+     "parent_unit": "% colour removal at 436 nm",
+     "carbon_value": 88,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p17.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p17.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC-assisted Fenton",
+     "settings": "pH 3.0, Fe2+ 2 mM, H2O2 10 mM, RAC 2 g/L, 10 min",
+     "parent_value": 97,
+     "parent_unit": "% colour removal at 436 nm",
+     "carbon_value": 83,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p17.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p17.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fenton vs CAC-assisted vs RAC-assisted Fenton at 10 min, colour and TOC (Conclusions)",
+   "varied": "oxidant system: classical Fenton; Fenton + 2 g/L CAC; Fenton + 2 g/L RAC (pH 3.0, Fe2+ 2 mM, H2O2 10 mM)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Fenton",
+     "settings": "pH 3.0, Fe2+ 2 mM, H2O2 10 mM, 10 min",
+     "parent_value": 93,
+     "parent_unit": "% colour removal at 436 nm",
+     "carbon_value": 51,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p17.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p17.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC-assisted Fenton",
+     "settings": "pH 3.0, Fe2+ 2 mM, H2O2 10 mM, CAC 2 g/L, 10 min",
+     "parent_value": 99.6,
+     "parent_unit": "% colour removal at 436 nm",
+     "carbon_value": 77,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p17.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p17.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC-assisted Fenton",
+     "settings": "pH 3.0, Fe2+ 2 mM, H2O2 10 mM, RAC 2 g/L, 10 min",
+     "parent_value": 97,
+     "parent_unit": "% colour removal at 436 nm",
+     "carbon_value": 73.95,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p17.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p17.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

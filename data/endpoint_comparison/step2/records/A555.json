@@ -1,0 +1,786 @@
+{
+ "id": "A555",
+ "doi": "10.17344/acsi.2021.7146",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "7cc1b001f4b53edbd78bd9aca71940a44a7f6d19d1f8fe10f5dbaae15c08319d",
+   "slices_total": 9
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "CCD design runs, Table 2 (31 runs)",
+   "varied": "initial pH (3-11), current density (100-300 A/m2), HRT (50-150 min), NaCl concentration (1-3 g/L); 5-level central composite design with 7 centre-point replicates (runs 13-19)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "run 1",
+     "settings": "pH 3, current density 200 A/m2, HRT 100 min, NaCl 2.0 g/L",
+     "parent_value": 21.12,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 12.78,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 2 (printed as 'w`2')",
+     "settings": "pH 5, current density 150 A/m2, HRT 75 min, NaCl 1.5 g/L",
+     "parent_value": 14.2,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 9.6,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 3",
+     "settings": "pH 5, current density 150 A/m2, HRT 75 min, NaCl 2.5 g/L",
+     "parent_value": 45.02,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 21.21,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 4",
+     "settings": "pH 5, current density 150 A/m2, HRT 125 min, NaCl 1.5 g/L",
+     "parent_value": 33.89,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 25.55,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 5",
+     "settings": "pH 5, current density 150 A/m2, HRT 125 min, NaCl 2.5 g/L",
+     "parent_value": 65.32,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 40.22,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 6",
+     "settings": "pH 5, current density 250 A/m2, HRT 75 min, NaCl 1.5 g/L",
+     "parent_value": 24.79,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 15.5,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 7",
+     "settings": "pH 5, current density 250 A/m2, HRT 75 min, NaCl 2.5 g/L",
+     "parent_value": 48.22,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 32.3,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 8",
+     "settings": "pH 5, current density 250 A/m2, HRT 125 min, NaCl 1.5 g/L",
+     "parent_value": 77.01,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 44.5,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 9",
+     "settings": "pH 5, current density 250 A/m2, HRT 125 min, NaCl 2.5 g/L",
+     "parent_value": 99.2,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 60.12,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 10",
+     "settings": "pH 7, current density 100 A/m2, HRT 100 min, NaCl 2.0 g/L",
+     "parent_value": 44.32,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 21.3,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 11",
+     "settings": "pH 7, current density 200 A/m2, HRT 50 min, NaCl 2.0 g/L",
+     "parent_value": 8.26,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 6.4,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 12",
+     "settings": "pH 7, current density 200 A/m2, HRT 100 min, NaCl 1.0 g/L",
+     "parent_value": 43.43,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 32.23,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 13",
+     "settings": "pH 7, current density 200 A/m2, HRT 100 min, NaCl 2.0 g/L",
+     "parent_value": 96.11,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 58.23,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 14",
+     "settings": "pH 7, current density 200 A/m2, HRT 100 min, NaCl 2.0 g/L",
+     "parent_value": 95.15,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 59.03,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 15",
+     "settings": "pH 7, current density 200 A/m2, HRT 100 min, NaCl 2.0 g/L",
+     "parent_value": 96.28,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 59.34,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 16",
+     "settings": "pH 7, current density 200 A/m2, HRT 100 min, NaCl 2.0 g/L",
+     "parent_value": 95.92,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 58.51,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 17",
+     "settings": "pH 7, current density 200 A/m2, HRT 100 min, NaCl 2.0 g/L",
+     "parent_value": 95.1,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 58.11,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 18",
+     "settings": "pH 7, current density 200 A/m2, HRT 100 min, NaCl 2.0 g/L",
+     "parent_value": 95.5,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 59.2,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 19",
+     "settings": "pH 7, current density 200 A/m2, HRT 100 min, NaCl 2.0 g/L",
+     "parent_value": 95.0,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 58.11,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 20",
+     "settings": "pH 7, current density 200 A/m2, HRT 100 min, NaCl 3.0 g/L",
+     "parent_value": 97.0,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 62.0,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 21",
+     "settings": "pH 7, current density 200 A/m2, HRT 150 min, NaCl 2.0 g/L",
+     "parent_value": 78.12,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 52.8,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 22",
+     "settings": "pH 7, current density 300 A/m2, HRT 100 min, NaCl 2.0 g/L",
+     "parent_value": 89.22,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 50.5,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 23",
+     "settings": "pH 9, current density 150 A/m2, HRT 75 min, NaCl 1.5 g/L",
+     "parent_value": 9.4,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 5.9,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 24",
+     "settings": "pH 9, current density 150 A/m2, HRT 75 min, NaCl 2.5 g/L",
+     "parent_value": 38.88,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 17.1,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 25",
+     "settings": "pH 9, current density 150 A/m2, HRT 125 min, NaCl 1.5 g/L",
+     "parent_value": 28.23,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 22.34,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 26",
+     "settings": "pH 9, current density 150 A/m2, HRT 125 min, NaCl 2.5 g/L",
+     "parent_value": 56.2,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 35.11,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 27",
+     "settings": "pH 9, current density 250 A/m2, HRT 75 min, NaCl 1.5 g/L",
+     "parent_value": 19.99,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 12.12,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 28",
+     "settings": "pH 9, current density 250 A/m2, HRT 75 min, NaCl 2.5 g/L",
+     "parent_value": 40.87,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 28.33,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 29",
+     "settings": "pH 9, current density 250 A/m2, HRT 125 min, NaCl 1.5 g/L",
+     "parent_value": 70.05,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 39.8,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 30",
+     "settings": "pH 9, current density 250 A/m2, HRT 125 min, NaCl 2.5 g/L",
+     "parent_value": 91.1,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 58.7,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 31",
+     "settings": "pH 11, current density 200 A/m2, HRT 100 min, NaCl 2.0 g/L",
+     "parent_value": 8.1,
+     "parent_unit": "% colour removal (experimental)",
+     "carbon_value": 5.3,
+     "carbon_unit": "% COD removal (experimental)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "HRT series at fixed pH 7, 200 A/m2, NaCl 2 g/L, Fig. 3",
+   "varied": "hydraulic retention time of the continuous reactor: 25, 50, 75, 100, 150, 200 min",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": false,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "HRT 25 min",
+     "settings": "HRT 25 min; pH 7, 200 A/m2, NaCl 2 g/L",
+     "parent_value": 5,
+     "parent_unit": "% colour removal (about, read from Fig. 3 left axis)",
+     "carbon_value": 4,
+     "carbon_unit": "% COD removal (about, read from Fig. 3 right axis)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "HRT 50 min",
+     "settings": "HRT 50 min; pH 7, 200 A/m2, NaCl 2 g/L",
+     "parent_value": 8,
+     "parent_unit": "% colour removal (about, read from Fig. 3 left axis)",
+     "carbon_value": 6,
+     "carbon_unit": "% COD removal (about, read from Fig. 3 right axis)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "HRT 75 min",
+     "settings": "HRT 75 min; pH 7, 200 A/m2, NaCl 2 g/L",
+     "parent_value": 33,
+     "parent_unit": "% colour removal (about, read from Fig. 3 left axis)",
+     "carbon_value": 27,
+     "carbon_unit": "% COD removal (about, read from Fig. 3 right axis)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "HRT 100 min",
+     "settings": "HRT 100 min; pH 7, 200 A/m2, NaCl 2 g/L",
+     "parent_value": 96.11,
+     "parent_unit": "% colour removal",
+     "carbon_value": 58.23,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "HRT 150 min",
+     "settings": "HRT 150 min; pH 7, 200 A/m2, NaCl 2 g/L",
+     "parent_value": 78,
+     "parent_unit": "% colour removal (about, read from Fig. 3 left axis)",
+     "carbon_value": 53,
+     "carbon_unit": "% COD removal (about, read from Fig. 3 right axis)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "HRT 200 min",
+     "settings": "HRT 200 min; pH 7, 200 A/m2, NaCl 2 g/L",
+     "parent_value": 78,
+     "parent_unit": "% colour removal (about, read from Fig. 3 left axis)",
+     "carbon_value": 52,
+     "carbon_unit": "% COD removal (about, read from Fig. 3 right axis)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  }
+ ]
+}

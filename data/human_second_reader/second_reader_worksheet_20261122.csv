@@ -1,0 +1,20 @@
+item_no,doi,field_name,claude_status,claude_locator
+1,10.1021/acs.est.2c08771,removal_percent,not_reported_in_checked_text,
+2,10.1016/j.jclepro.2018.05.267,reported_ros_or_mechanism,not_reported_in_checked_text,
+3,10.1016/j.cej.2024.152081,external_or_experimental_validation,not_reported_in_checked_text,main [p10.14] | main [p12.2]
+4,10.1016/j.cej.2024.152081,reported_ros_or_mechanism,ambiguous,main [p4.8]
+5,10.1016/j.cej.2026.178937,external_or_experimental_validation,not_reported_in_checked_text,
+6,10.1016/j.jwpe.2025.107014,apparent_rate_constant,not_reported_in_checked_text,
+7,10.1016/j.jwpe.2025.107014,external_or_experimental_validation,not_reported_in_checked_text,main [p9.4] | main [p12.6]
+8,10.1016/j.fuel.2021.120967,apparent_rate_constant,not_reported_in_checked_text,
+9,10.1016/j.fuel.2021.120967,validation_scheme,ambiguous,main [p7.4]
+10,10.1016/j.jenvman.2026.130684,external_or_experimental_validation,not_reported_in_checked_text,
+11,10.1016/j.jenvman.2026.130684,reported_ros_or_mechanism,not_reported_in_checked_text,
+12,10.1016/j.cej.2023.147266,removal_percent,not_reported_in_checked_text,
+13,10.1016/j.dwt.2024.100721,apparent_rate_constant,not_reported_in_checked_text,
+14,10.1016/j.dwt.2024.100721,external_or_experimental_validation,not_reported_in_checked_text,main [p9.6]
+15,10.1016/j.dwt.2024.100721,reported_ros_or_mechanism,not_reported_in_checked_text,main [p8.8]
+16,10.1016/j.jwpe.2022.102759,apparent_rate_constant,not_reported_in_checked_text,
+17,10.1016/j.jwpe.2022.102759,external_or_experimental_validation,not_reported_in_checked_text,main [p11.1]
+18,10.1016/j.jwpe.2022.102759,reported_ros_or_mechanism,not_reported_in_checked_text,
+23,10.1016/j.envres.2020.109367,apparent_rate_constant,ambiguous,main [p10.15] | main [p13.12]

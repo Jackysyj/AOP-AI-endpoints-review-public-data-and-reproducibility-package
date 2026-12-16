@@ -1,0 +1,75 @@
+{
+ "id": "M078",
+ "doi": "10.1016/j.jece.2026.123733",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "344a31dc2ea5d8a253b1b08a596aab081829b19ea572d7b2ae2a7054bcc0d4e1",
+   "slices_total": 21
+  },
+  {
+   "label": "si1",
+   "sha256": "68dd1a7a77dcc3e1f130f94223b1815593fb82ed9e96c8d67dc294edb1b97d7b",
+   "slices_total": 7
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Water-matrix comparison for AC-CeFeO/PDS: deionized water vs river water (PSNP removal Table S12; TOC reduction text section 3.8 / Fig. 6g)",
+   "varied": "water matrix (deionized water vs river water spiked with PSNPs); AC-CeFeO/PDS system at PSNPs 70 mg/L, catalyst 1 g/L, PDS 0.8 g/L (TOC panel condition in the Fig. 6 caption)",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target (deionized water) and spiked real water (river water)",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Deionized water (DIW)",
+     "settings": "AC-CeFeO/PDS in deionized water, PSNPs 70 mg/L, catalyst 1 g/L, PDS 0.8 g/L, pH 7",
+     "parent_value": 99.43,
+     "parent_unit": "% apparent PSNP removal (turbidity-based)",
+     "carbon_value": 94.21,
+     "carbon_unit": "% TOC reduction",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.55] Table S12 (Water Source)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.9] section 3.8 (Fig. 6g)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "River water",
+     "settings": "AC-CeFeO/PDS in river water (Qaleh Rudkhan, Gilan; TOC 12.28 mg/L, TDS 150 mg/L, pH 8.04, COD <50 mg/L) spiked with PSNPs; other settings as for DIW",
+     "parent_value": 99.23,
+     "parent_unit": "% apparent PSNP removal (turbidity-based)",
+     "carbon_value": 90,
+     "carbon_unit": "% TOC reduction",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.55] Table S12 (Water Source)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.9] section 3.8 (Fig. 6g)",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

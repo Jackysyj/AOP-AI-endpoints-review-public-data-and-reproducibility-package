@@ -1,0 +1,11 @@
+label,doi,parent_pct,parent_estimate,parent_locator,mineral_pct,metric,mineral_estimate,mineral_locator
+Phenol,10.1016/j.fuel.2021.120967,99,no,[p14.9],35,TOC,yes,[p14.9]; Fig. 8a [p14.3]
+Sulfadiazine,10.1038/s41467-025-65500-w,99,yes,SI Fig. 42 [SI p66.1],34.5,TOC,no,[p6.14]
+Atrazine,10.12913/22998624/215395,95.7,no,[p6.4],45,COD,no,[p6.4]
+Alachlor,10.12913/22998624/215395,100,no,[p8.4],74,COD,no,[p8.4]; abstract [p1.7]
+Diazinon,10.12913/22998624/215395,100,no,[p8.5],80,COD,no,[p8.5]; [p9.7]
+Acetaminophen,10.1016/j.jwpe.2025.107014,99,no,[p11.11],80,COD,no,[p11.12]
+Reactive red 120,10.1007/s11356-022-19230-x,100,no,[p1.7]; [p11.10],82,TOC,no,[p11.10]
+Binary dyes,10.1515/ijcre-2015-0220,98.4,no,Table 7 [p10.5],92,TOC,yes,Fig. 9B [p11.2]
+"Naproxen, catalyst 1",10.1021/acs.est.6c04918,77.14,no,[p14.4]; [p15.2],55.31,TOC,no,[p15.1]
+"Naproxen, catalyst 2",10.1021/acs.est.6c04918,75.67,no,[p14.4]; [p15.2],51.6,TOC,no,[p15.1]

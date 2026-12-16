@@ -1,0 +1,1582 @@
+{
+ "id": "A267",
+ "doi": "10.1016/j.jiec.2024.02.045",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "6c6919c39693253eb62bdbd52822ddb4b7b8469a1b8d79fd4a63e6848cc8a40f",
+   "slices_total": 15
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Four processes at their optimum conditions, Table 2 ('This study' rows)",
+   "varied": "process: homogeneous Fenton, homogeneous photo-Fenton (UV), heterogeneous Fenton with Fe2O3-sepiolite, heterogeneous photo-Fenton with Fe2O3-sepiolite",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "homogeneous Fenton",
+     "settings": "pH = 3.0; [Fe2+] = 2 mM; [H2O2] = 10 mM; t = 60 min",
+     "parent_value": 98,
+     "parent_unit": "% colour removal",
+     "carbon_value": 69,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.10]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.10]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "homogeneous photo-Fenton",
+     "settings": "pH = 3.0; [Fe2+] = 2 mM; [H2O2] = 10 mM; UV = 112 W; t = 60 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal",
+     "carbon_value": 71,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.10]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.10]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "heterogeneous Fenton (Fe2O3-sepiolite)",
+     "settings": "pH = 3.0; [Sepiolite/Fe catalyst] = 10 g/L; [H2O2] = 10 mM; t = 60 min",
+     "parent_value": 92,
+     "parent_unit": "% colour removal",
+     "carbon_value": 63,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.10]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.10]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "heterogeneous photo-Fenton (Fe2O3-sepiolite)",
+     "settings": "pH = 3.0; [Sepiolite/Fe catalyst] = 10 g/L; [H2O2] = 10 mM; UV = 112 W; t = 60 min",
+     "parent_value": 98,
+     "parent_unit": "% colour removal",
+     "carbon_value": 84,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.10]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.10]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Homogeneous Fenton and photo-Fenton, initial pH series (Fig. 1)",
+   "varied": "initial pH (2.0, 2.5, 3.0, 3.5, 4.0) x process (Fenton vs photo-Fenton)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Fenton pH 2.0",
+     "settings": "homogeneous Fenton (no UV); pH 2.0; Fe2+ = 2 mM; H2O2 = 10 mM; contact time = 30 min",
+     "parent_value": 76.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 45,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fenton pH 2.5",
+     "settings": "homogeneous Fenton (no UV); pH 2.5; Fe2+ = 2 mM; H2O2 = 10 mM; contact time = 30 min",
+     "parent_value": 89.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 52.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fenton pH 3.0",
+     "settings": "homogeneous Fenton (no UV); pH 3.0; Fe2+ = 2 mM; H2O2 = 10 mM; contact time = 30 min",
+     "parent_value": 94,
+     "parent_unit": "% colour removal",
+     "carbon_value": 65,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fenton pH 3.5",
+     "settings": "homogeneous Fenton (no UV); pH 3.5; Fe2+ = 2 mM; H2O2 = 10 mM; contact time = 30 min",
+     "parent_value": 91,
+     "parent_unit": "% colour removal",
+     "carbon_value": 56,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fenton pH 4.0",
+     "settings": "homogeneous Fenton (no UV); pH 4.0; Fe2+ = 2 mM; H2O2 = 10 mM; contact time = 30 min",
+     "parent_value": 92,
+     "parent_unit": "% colour removal",
+     "carbon_value": 61.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "photo-Fenton pH 2.0",
+     "settings": "homogeneous photo-Fenton (UV-C photoreactor); pH 2.0; Fe2+ = 2 mM; H2O2 = 10 mM; contact time = 30 min",
+     "parent_value": 98,
+     "parent_unit": "% colour removal",
+     "carbon_value": 61,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "photo-Fenton pH 2.5",
+     "settings": "homogeneous photo-Fenton (UV-C photoreactor); pH 2.5; Fe2+ = 2 mM; H2O2 = 10 mM; contact time = 30 min",
+     "parent_value": 96,
+     "parent_unit": "% colour removal",
+     "carbon_value": 52.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "photo-Fenton pH 3.0",
+     "settings": "homogeneous photo-Fenton (UV-C photoreactor); pH 3.0; Fe2+ = 2 mM; H2O2 = 10 mM; contact time = 30 min",
+     "parent_value": 98,
+     "parent_unit": "% colour removal",
+     "carbon_value": 70,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "photo-Fenton pH 3.5",
+     "settings": "homogeneous photo-Fenton (UV-C photoreactor); pH 3.5; Fe2+ = 2 mM; H2O2 = 10 mM; contact time = 30 min",
+     "parent_value": 98.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 65,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "photo-Fenton pH 4.0",
+     "settings": "homogeneous photo-Fenton (UV-C photoreactor); pH 4.0; Fe2+ = 2 mM; H2O2 = 10 mM; contact time = 30 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal",
+     "carbon_value": 66.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.14]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Homogeneous Fenton and photo-Fenton, Fe2+ dose series (Figs. 2 and 3), values at 60 min",
+   "varied": "Fe2+ dose (1, 2, 3, 4 mM) x process (Fenton vs photo-Fenton)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Fenton Fe2+ 1 mM",
+     "settings": "homogeneous Fenton; Fe2+ = 1 mM; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 90,
+     "parent_unit": "% colour removal",
+     "carbon_value": 56,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fenton Fe2+ 2 mM",
+     "settings": "homogeneous Fenton; Fe2+ = 2 mM; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 98,
+     "parent_unit": "% colour removal",
+     "carbon_value": 68,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.13]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.13]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fenton Fe2+ 3 mM",
+     "settings": "homogeneous Fenton; Fe2+ = 3 mM; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 99,
+     "parent_unit": "% colour removal",
+     "carbon_value": 75,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fenton Fe2+ 4 mM",
+     "settings": "homogeneous Fenton; Fe2+ = 4 mM; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal",
+     "carbon_value": 72.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "photo-Fenton Fe2+ 1 mM",
+     "settings": "homogeneous photo-Fenton; Fe2+ = 1 mM; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 95,
+     "parent_unit": "% colour removal",
+     "carbon_value": 64.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "photo-Fenton Fe2+ 2 mM",
+     "settings": "homogeneous photo-Fenton; Fe2+ = 2 mM; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal",
+     "carbon_value": 71,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.13]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.13]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "photo-Fenton Fe2+ 3 mM",
+     "settings": "homogeneous photo-Fenton; Fe2+ = 3 mM; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal",
+     "carbon_value": 72,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "photo-Fenton Fe2+ 4 mM",
+     "settings": "homogeneous photo-Fenton; Fe2+ = 4 mM; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal",
+     "carbon_value": 74.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Homogeneous Fenton and photo-Fenton, H2O2 dose series (Figs. 4 and 5), values at 60 min",
+   "varied": "H2O2 dose (5, 10, 15 mM) x process (Fenton vs photo-Fenton)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Fenton H2O2 5 mM",
+     "settings": "homogeneous Fenton; H2O2 = 5 mM; pH = 3.0; Fe2+ = 2 mM; 60 min",
+     "parent_value": 97.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 55,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fenton H2O2 10 mM",
+     "settings": "homogeneous Fenton; H2O2 = 10 mM; pH = 3.0; Fe2+ = 2 mM; 60 min",
+     "parent_value": 97,
+     "parent_unit": "% colour removal",
+     "carbon_value": 69,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fenton H2O2 15 mM",
+     "settings": "homogeneous Fenton; H2O2 = 15 mM; pH = 3.0; Fe2+ = 2 mM; 60 min",
+     "parent_value": 99.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 68,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "photo-Fenton H2O2 5 mM",
+     "settings": "homogeneous photo-Fenton; H2O2 = 5 mM; pH = 3.0; Fe2+ = 2 mM; 60 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal",
+     "carbon_value": 63.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "photo-Fenton H2O2 10 mM",
+     "settings": "homogeneous photo-Fenton; H2O2 = 10 mM; pH = 3.0; Fe2+ = 2 mM; 60 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal",
+     "carbon_value": 71,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "photo-Fenton H2O2 15 mM",
+     "settings": "homogeneous photo-Fenton; H2O2 = 15 mM; pH = 3.0; Fe2+ = 2 mM; 60 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal",
+     "carbon_value": 72,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.9]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Heterogeneous Fenton and photo-Fenton (Fe2O3-sepiolite), initial pH series (Fig. 9)",
+   "varied": "initial pH x process (heterogeneous Fenton vs photo-Fenton)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "het. Fenton pH 2.5",
+     "settings": "heterogeneous Fenton; pH 2.5; Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; 60 min",
+     "parent_value": 81,
+     "parent_unit": "% colour removal",
+     "carbon_value": 61,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton pH 3.0",
+     "settings": "heterogeneous Fenton; pH 3.0; Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; 60 min",
+     "parent_value": 85,
+     "parent_unit": "% colour removal",
+     "carbon_value": 63,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.10]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.10]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "het. Fenton pH 3.5",
+     "settings": "heterogeneous Fenton; pH 3.5; Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; 60 min",
+     "parent_value": 80,
+     "parent_unit": "% colour removal",
+     "carbon_value": 57,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton pH 4.0",
+     "settings": "heterogeneous Fenton; pH 4.0; Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; 60 min",
+     "parent_value": 78.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 57,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton pH 5.0",
+     "settings": "heterogeneous Fenton; pH 5.0; Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; 60 min",
+     "parent_value": 81,
+     "parent_unit": "% colour removal",
+     "carbon_value": 55.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton pH 6.0",
+     "settings": "heterogeneous Fenton; pH 6.0; Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; 60 min",
+     "parent_value": 78.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 50,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton pH 2.5",
+     "settings": "heterogeneous photo-Fenton (UV-C); pH 2.5; Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; 60 min",
+     "parent_value": 96,
+     "parent_unit": "% colour removal",
+     "carbon_value": 59.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton pH 3.0",
+     "settings": "heterogeneous photo-Fenton (UV-C); pH 3.0; Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; 60 min",
+     "parent_value": 98,
+     "parent_unit": "% colour removal",
+     "carbon_value": 76,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.10]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.10]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "het. photo-Fenton pH 3.5",
+     "settings": "heterogeneous photo-Fenton (UV-C); pH 3.5; Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; 60 min",
+     "parent_value": 99,
+     "parent_unit": "% colour removal",
+     "carbon_value": 68.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton pH 4.0",
+     "settings": "heterogeneous photo-Fenton (UV-C); pH 4.0; Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; 60 min",
+     "parent_value": 99,
+     "parent_unit": "% colour removal",
+     "carbon_value": 75.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton pH 5.0",
+     "settings": "heterogeneous photo-Fenton (UV-C); pH 5.0; Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; 60 min",
+     "parent_value": 99,
+     "parent_unit": "% colour removal",
+     "carbon_value": 76,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton pH 6.0",
+     "settings": "heterogeneous photo-Fenton (UV-C); pH 6.0; Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; 60 min",
+     "parent_value": 99,
+     "parent_unit": "% colour removal",
+     "carbon_value": 69.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Heterogeneous Fenton vs photo-Fenton at 60 min, contact-time experiment (Section 'Effect of contact time', Fig. 10)",
+   "varied": "process: heterogeneous Fenton vs heterogeneous photo-Fenton (UV)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "het. Fenton, 60 min",
+     "settings": "Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; pH = 3.0; 60 min",
+     "parent_value": 96,
+     "parent_unit": "% colour removal",
+     "carbon_value": 56,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "het. photo-Fenton, 60 min",
+     "settings": "Fe2O3-sepiolite 10 g/L; H2O2 = 10 mM; pH = 3.0; UV-C; 60 min",
+     "parent_value": 99,
+     "parent_unit": "% colour removal",
+     "carbon_value": 80,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Heterogeneous Fenton and photo-Fenton, catalyst dose series (Fig. 11)",
+   "varied": "Fe2O3-sepiolite dose (1, 2, 5, 10, 20 g/L) x process (Fenton vs photo-Fenton)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "het. Fenton 1 g/L",
+     "settings": "heterogeneous Fenton; Fe2O3-sepiolite 1 g/L; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 85.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 41,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton 2 g/L",
+     "settings": "heterogeneous Fenton; Fe2O3-sepiolite 2 g/L; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 87,
+     "parent_unit": "% colour removal",
+     "carbon_value": 47.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton 5 g/L",
+     "settings": "heterogeneous Fenton; Fe2O3-sepiolite 5 g/L; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 89,
+     "parent_unit": "% colour removal",
+     "carbon_value": 57.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton 10 g/L",
+     "settings": "heterogeneous Fenton; Fe2O3-sepiolite 10 g/L; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 92,
+     "parent_unit": "% colour removal",
+     "carbon_value": 63,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "het. Fenton 20 g/L",
+     "settings": "heterogeneous Fenton; Fe2O3-sepiolite 20 g/L; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 94.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 69.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton 1 g/L",
+     "settings": "heterogeneous photo-Fenton (UV-C); Fe2O3-sepiolite 1 g/L; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 97,
+     "parent_unit": "% colour removal",
+     "carbon_value": 70.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton 2 g/L",
+     "settings": "heterogeneous photo-Fenton (UV-C); Fe2O3-sepiolite 2 g/L; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 97.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 76.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton 5 g/L",
+     "settings": "heterogeneous photo-Fenton (UV-C); Fe2O3-sepiolite 5 g/L; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 97.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 79,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton 10 g/L",
+     "settings": "heterogeneous photo-Fenton (UV-C); Fe2O3-sepiolite 10 g/L; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 98,
+     "parent_unit": "% colour removal",
+     "carbon_value": 84,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "het. photo-Fenton 20 g/L",
+     "settings": "heterogeneous photo-Fenton (UV-C); Fe2O3-sepiolite 20 g/L; pH = 3.0; H2O2 = 10 mM; 60 min",
+     "parent_value": 98,
+     "parent_unit": "% colour removal",
+     "carbon_value": 84,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Catalyst reuse, ten successive uses, heterogeneous Fenton and photo-Fenton (Fig. 12)",
+   "varied": "number of times the Fe2O3-sepiolite catalyst was used (1st-10th) x process (Fenton vs photo-Fenton)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "het. Fenton, use 1",
+     "settings": "heterogeneous Fenton; catalyst use no. 1 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 91.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 67,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton, use 2",
+     "settings": "heterogeneous Fenton; catalyst use no. 2 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 84.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 59,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton, use 3",
+     "settings": "heterogeneous Fenton; catalyst use no. 3 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 82.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 50,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton, use 4",
+     "settings": "heterogeneous Fenton; catalyst use no. 4 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 81,
+     "parent_unit": "% colour removal",
+     "carbon_value": 47.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton, use 5",
+     "settings": "heterogeneous Fenton; catalyst use no. 5 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 79.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 45,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton, use 6",
+     "settings": "heterogeneous Fenton; catalyst use no. 6 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 80,
+     "parent_unit": "% colour removal",
+     "carbon_value": 42,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton, use 7",
+     "settings": "heterogeneous Fenton; catalyst use no. 7 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 79.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 38,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton, use 8",
+     "settings": "heterogeneous Fenton; catalyst use no. 8 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 78.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 35,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton, use 9",
+     "settings": "heterogeneous Fenton; catalyst use no. 9 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 74,
+     "parent_unit": "% colour removal",
+     "carbon_value": 31.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. Fenton, use 10",
+     "settings": "heterogeneous Fenton; catalyst use no. 10 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 72.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 31.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton, use 1",
+     "settings": "heterogeneous photo-Fenton (UV-C); catalyst use no. 1 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 99,
+     "parent_unit": "% colour removal",
+     "carbon_value": 72,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton, use 2",
+     "settings": "heterogeneous photo-Fenton (UV-C); catalyst use no. 2 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 98,
+     "parent_unit": "% colour removal",
+     "carbon_value": 72.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton, use 3",
+     "settings": "heterogeneous photo-Fenton (UV-C); catalyst use no. 3 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 99,
+     "parent_unit": "% colour removal",
+     "carbon_value": 69,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton, use 4",
+     "settings": "heterogeneous photo-Fenton (UV-C); catalyst use no. 4 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 99,
+     "parent_unit": "% colour removal",
+     "carbon_value": 64.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton, use 5",
+     "settings": "heterogeneous photo-Fenton (UV-C); catalyst use no. 5 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 98.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 67,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton, use 6",
+     "settings": "heterogeneous photo-Fenton (UV-C); catalyst use no. 6 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 99,
+     "parent_unit": "% colour removal",
+     "carbon_value": 65,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton, use 7",
+     "settings": "heterogeneous photo-Fenton (UV-C); catalyst use no. 7 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 99.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 67,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton, use 8",
+     "settings": "heterogeneous photo-Fenton (UV-C); catalyst use no. 8 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 99.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 62.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton, use 9",
+     "settings": "heterogeneous photo-Fenton (UV-C); catalyst use no. 9 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 98.5,
+     "parent_unit": "% colour removal",
+     "carbon_value": 63.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "het. photo-Fenton, use 10",
+     "settings": "heterogeneous photo-Fenton (UV-C); catalyst use no. 10 (washed, reused); 10 g/L; H2O2 = 10 mM; pH = 3.0",
+     "parent_value": 98,
+     "parent_unit": "% colour removal",
+     "carbon_value": 58.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  }
+ ]
+}

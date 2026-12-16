@@ -1,0 +1,135 @@
+{
+ "id": "A446",
+ "doi": "10.1016/j.jwpe.2026.109805",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "9d7193e27169d3f9ea16f8e2261b0073fff0ff20a588b77eaced009b628e0d9d",
+   "slices_total": 17
+  },
+  {
+   "label": "si1",
+   "sha256": "434c6fdd478fad694976d0a44ebfe93cbdcdd751dca0727c3450d6e43125181d",
+   "slices_total": 15
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Catalyst reuse, five consecutive cycles, Fig. 10d (BAA) and Fig. 10e (TOC), Section 3.7",
+   "varied": "state of the catalyst: fresh (cycle 1) and reused in cycles 2-5; operating settings the same",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "cycle 1",
+     "settings": "cycle 1 of 5 (fresh catalyst); reaction conditions of the reuse runs are not restated in Section 3.7 or the Fig. 10 caption (reader's judgement: presumably the optimum given in the abstract [p1.9]: O3 7.5 mg/L, pH 9, catalyst 750 mg/L, BAA 100 mg/L, 25 °C, 50 min per cycle); catalyst Fe-Cu-Ce-TiO2/AC",
+     "parent_value": 0.03,
+     "parent_unit": "C/C0 of BAA remaining at 50 min of the cycle (read from Fig. 10d)",
+     "carbon_value": 80,
+     "carbon_unit": "% TOC removal at the last sampling point of the cycle (read from Fig. 10e)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p12.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.8]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "cycle 2",
+     "settings": "cycle 2 of 5 (first reuse); reaction conditions of the reuse runs are not restated in Section 3.7 or the Fig. 10 caption (reader's judgement: presumably the optimum given in the abstract [p1.9]: O3 7.5 mg/L, pH 9, catalyst 750 mg/L, BAA 100 mg/L, 25 °C, 50 min per cycle); catalyst Fe-Cu-Ce-TiO2/AC",
+     "parent_value": 0.03,
+     "parent_unit": "C/C0 of BAA remaining at 50 min of the cycle (read from Fig. 10d)",
+     "carbon_value": 78,
+     "carbon_unit": "% TOC removal at the last sampling point of the cycle (read from Fig. 10e)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p12.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.8]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "cycle 3",
+     "settings": "cycle 3 of 5 (second reuse); reaction conditions of the reuse runs are not restated in Section 3.7 or the Fig. 10 caption (reader's judgement: presumably the optimum given in the abstract [p1.9]: O3 7.5 mg/L, pH 9, catalyst 750 mg/L, BAA 100 mg/L, 25 °C, 50 min per cycle); catalyst Fe-Cu-Ce-TiO2/AC",
+     "parent_value": 0.04,
+     "parent_unit": "C/C0 of BAA remaining at 50 min of the cycle (read from Fig. 10d)",
+     "carbon_value": 77,
+     "carbon_unit": "% TOC removal at the last sampling point of the cycle (read from Fig. 10e)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p12.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.8]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "cycle 4",
+     "settings": "cycle 4 of 5 (third reuse); reaction conditions of the reuse runs are not restated in Section 3.7 or the Fig. 10 caption (reader's judgement: presumably the optimum given in the abstract [p1.9]: O3 7.5 mg/L, pH 9, catalyst 750 mg/L, BAA 100 mg/L, 25 °C, 50 min per cycle); catalyst Fe-Cu-Ce-TiO2/AC",
+     "parent_value": 0.04,
+     "parent_unit": "C/C0 of BAA remaining at 50 min of the cycle (read from Fig. 10d)",
+     "carbon_value": 75,
+     "carbon_unit": "% TOC removal at the last sampling point of the cycle (read from Fig. 10e)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p12.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.8]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "cycle 5",
+     "settings": "cycle 5 of 5 (fourth reuse); reaction conditions of the reuse runs are not restated in Section 3.7 or the Fig. 10 caption (reader's judgement: presumably the optimum given in the abstract [p1.9]: O3 7.5 mg/L, pH 9, catalyst 750 mg/L, BAA 100 mg/L, 25 °C, 50 min per cycle); catalyst Fe-Cu-Ce-TiO2/AC",
+     "parent_value": 95.5,
+     "parent_unit": "% BAA degradation (printed)",
+     "carbon_value": 73.1,
+     "carbon_unit": "% TOC removal (printed)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.6]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.6]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

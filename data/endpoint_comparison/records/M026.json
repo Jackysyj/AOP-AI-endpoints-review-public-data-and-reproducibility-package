@@ -1,0 +1,838 @@
+{
+ "id": "M026",
+ "doi": "10.1002/clen.202100328",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "2c8777d0b3dfdf563378b8470ad3be4dddbbacb01e3953bc96710a18c8fe026d",
+   "slices_total": 15
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Table 9 actual removals (three settings)",
+   "varied": "Fe2+ and H2O2 dose at pH 3, UV-A 365 nm: Fe2+ 0.15 g/L + H2O2 1 mM; Fe2+ 0.7 g/L + H2O2 1 mM; Fe2+ 0.7 g/L + H2O2 2 mM",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "pH 3, Fe 0.15, H2O2 1",
+     "settings": "UVA 365 nm, pH 3, Fe2+ 0.15 g/L, H2O2 1 mM",
+     "parent_value": 93,
+     "parent_unit": "% color removal",
+     "carbon_value": 72,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Table 9 [p11.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 9 [p11.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 3, Fe 0.7, H2O2 1",
+     "settings": "UVA 365 nm, pH 3, Fe2+ 0.7 g/L, H2O2 1 mM",
+     "parent_value": 94,
+     "parent_unit": "% color removal",
+     "carbon_value": 91,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Table 9 [p11.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 9 [p11.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 3, Fe 0.7, H2O2 2",
+     "settings": "UVA 365 nm, pH 3, Fe2+ 0.7 g/L, H2O2 2 mM",
+     "parent_value": 96,
+     "parent_unit": "% color removal",
+     "carbon_value": 94,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Table 9 [p11.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 9 [p11.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "pH series (Fig. 3a)",
+   "varied": "initial/reaction pH 2.0 to 7.5 in steps of 0.5; Fe2+ 0.15 g/L and H2O2 1 mM fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "pH 2.0",
+     "settings": "pH 2.0, Fe2+ 0.15 g/L, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 86,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 42,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 2.5",
+     "settings": "pH 2.5, Fe2+ 0.15 g/L, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 92,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 50,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 3.0",
+     "settings": "pH 3.0, Fe2+ 0.15 g/L, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 93,
+     "parent_unit": "% color removal",
+     "carbon_value": 72,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 3.5",
+     "settings": "pH 3.5, Fe2+ 0.15 g/L, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 89,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 58,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 4.0",
+     "settings": "pH 4.0, Fe2+ 0.15 g/L, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 88,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 53,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 4.5",
+     "settings": "pH 4.5, Fe2+ 0.15 g/L, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 86,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 27,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 5.0",
+     "settings": "pH 5.0, Fe2+ 0.15 g/L, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 41,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 23,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 5.5",
+     "settings": "pH 5.5, Fe2+ 0.15 g/L, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 27,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 11,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 6.0",
+     "settings": "pH 6.0, Fe2+ 0.15 g/L, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 19,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 3.5,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 6.5",
+     "settings": "pH 6.5, Fe2+ 0.15 g/L, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 14,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 4,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 7.0",
+     "settings": "pH 7.0, Fe2+ 0.15 g/L, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 14,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 2,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 7.5",
+     "settings": "pH 7.5, Fe2+ 0.15 g/L, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 7.5,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 1.5,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3a [p5.3]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+ dose series (Fig. 3b)",
+   "varied": "Fe2+ 0.15 to 1.05 g/L in steps of 0.05; pH 3 and H2O2 1 mM fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "Fe 0.15",
+     "settings": "Fe2+ 0.15 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 66,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 39,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.20",
+     "settings": "Fe2+ 0.20 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 68,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 42,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.25",
+     "settings": "Fe2+ 0.25 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 69,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 45,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.30",
+     "settings": "Fe2+ 0.30 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 72,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 48,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.35",
+     "settings": "Fe2+ 0.35 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 74,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 51,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.40",
+     "settings": "Fe2+ 0.40 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 73,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 53,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.45",
+     "settings": "Fe2+ 0.45 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 77,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 56,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.50",
+     "settings": "Fe2+ 0.50 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 80,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 60,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.55",
+     "settings": "Fe2+ 0.55 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 82,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 64,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.60",
+     "settings": "Fe2+ 0.60 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 85.5,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 71,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.65",
+     "settings": "Fe2+ 0.65 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 90,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 76.5,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.70",
+     "settings": "Fe2+ 0.70 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 94,
+     "parent_unit": "% color removal",
+     "carbon_value": 91,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fe 0.75",
+     "settings": "Fe2+ 0.75 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 91.5,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 76.5,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.80",
+     "settings": "Fe2+ 0.80 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 88,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 69,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.90",
+     "settings": "Fe2+ 0.90 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 82,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 61,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 0.95",
+     "settings": "Fe2+ 0.95 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 80,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 63,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 1.00",
+     "settings": "Fe2+ 1.00 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 79,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 50,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe 1.05",
+     "settings": "Fe2+ 1.05 g/L, pH 3, H2O2 1 mM, UV-A 365 nm",
+     "parent_value": 76.5,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 51,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3b [p5.4]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "H2O2 dose series (Fig. 3c), doses with a COD bar",
+   "varied": "H2O2 1, 2, 3, 4, 5 mM; pH 3 and Fe2+ 0.7 g/L fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "H2O2 1 mM",
+     "settings": "H2O2 1 mM, pH 3, Fe2+ 0.7 g/L, UV-A 365 nm",
+     "parent_value": 96,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 66,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3c [p5.5]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3c [p5.5]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 2 mM",
+     "settings": "H2O2 2 mM, pH 3, Fe2+ 0.7 g/L, UV-A 365 nm",
+     "parent_value": 96,
+     "parent_unit": "% color removal",
+     "carbon_value": 94,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.11]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H2O2 3 mM",
+     "settings": "H2O2 3 mM, pH 3, Fe2+ 0.7 g/L, UV-A 365 nm",
+     "parent_value": 92,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 50,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3c [p5.5]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3c [p5.5]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 4 mM",
+     "settings": "H2O2 4 mM, pH 3, Fe2+ 0.7 g/L, UV-A 365 nm",
+     "parent_value": 87.5,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 30,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3c [p5.5]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3c [p5.5]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 5 mM",
+     "settings": "H2O2 5 mM, pH 3, Fe2+ 0.7 g/L, UV-A 365 nm",
+     "parent_value": 84.5,
+     "parent_unit": "% color removal (about)",
+     "carbon_value": 5,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 3c [p5.5]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 3c [p5.5]; caption [p5.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  }
+ ]
+}

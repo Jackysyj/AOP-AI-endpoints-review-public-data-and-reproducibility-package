@@ -1,0 +1,4487 @@
+{
+ "id": "M068",
+ "doi": "10.1016/j.seppur.2026.139940",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "cfa856052be5166afd0be11a83fbc003293eb74f03572f193ea5912e82ad6317",
+   "slices_total": 23
+  },
+  {
+   "label": "si1",
+   "sha256": "83f2debf8b89c62096d87de5ef2c0c5c4a6118df57d58b47d82afaf805fac1c8",
+   "slices_total": 11
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Table S2, complete 100-run dataset (Part A: 27-run CCD; Part B: 73 additional runs), electro-Fenton (EF) process",
+   "varied": "initial pH (2-4), applied current (0.2-1.0 A), H2O2 concentration (36-164 mM), reaction time (15-75 min); Part B uses intermediate levels",
+   "sampling_relation": "same_run_stated",
+   "solution": "spiked real water",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "Part A run 1 (EF)",
+     "settings": "pH 3; current 0,6 A; H2O2 164 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 80.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 86.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 1, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 1, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 2 (EF)",
+     "settings": "pH 3,5; current 0,4 A; H2O2 132 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 70.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 77.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 2, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 2, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 3 (EF)",
+     "settings": "pH 2,5; current 0,8 A; H2O2 68 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 52.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 63.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 3, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 3, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 4 (EF)",
+     "settings": "pH 2,5; current 0,4 A; H2O2 132 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 50.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 59.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 4, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 4, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 5 (EF)",
+     "settings": "pH 3; current 0,2 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 81.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 90.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 5, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 5, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 6 (EF)",
+     "settings": "pH 3,5; current 0,4 A; H2O2 132 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 51.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 63.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 6, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 6, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 7 (EF)",
+     "settings": "pH 3; current 0,6 A; H2O2 100 mM; time 15 min (as printed, comma decimal)",
+     "parent_value": 40.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 48.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 7, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 7, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 8 (EF)",
+     "settings": "pH 3,5; current 0,8 A; H2O2 132 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 63.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 72.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 8, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 8, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 9 (EF)",
+     "settings": "pH 2,5; current 0,8 A; H2O2 132 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 64.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 77.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 9, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 9, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 10 (EF)",
+     "settings": "pH 2; current 0,6 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 42.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 53.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 10, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 10, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 11 (EF)",
+     "settings": "pH 2,5; current 0,4 A; H2O2 68 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 55.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 61.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 11, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 11, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 12 (EF)",
+     "settings": "pH 3; current 1 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 76.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 86.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 12, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 12, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 13 (EF) [CCD centre point]",
+     "settings": "pH 3; current 0,6 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 77.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 88.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 13, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 13, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 14 (EF)",
+     "settings": "pH 2,5; current 0,8 A; H2O2 132 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 57.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 69.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 14, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 14, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 15 (EF)",
+     "settings": "pH 4; current 0,6 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 45.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 58.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 15, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 15, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 16 (EF)",
+     "settings": "pH 3,5; current 0,4 A; H2O2 68 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 60.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 73.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 16, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 16, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 17 (EF)",
+     "settings": "pH 2,5; current 0,8 A; H2O2 68 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 52.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 64.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 17, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 17, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 18 (EF)",
+     "settings": "pH 3; current 0,6 A; H2O2 36 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 71.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 80.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 18, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 18, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 19 (EF)",
+     "settings": "pH 3,5; current 0,4 A; H2O2 68 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 65.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 77.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 19, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 19, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 20 (EF)",
+     "settings": "pH 2,5; current 0,4 A; H2O2 132 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 80.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 87.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 20, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 20, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 21 (EF) [CCD centre point]",
+     "settings": "pH 3; current 0,6 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 81.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 87.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 21, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 21, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 22 (EF)",
+     "settings": "pH 3; current 0,6 A; H2O2 100 mM; time 75 min (as printed, comma decimal)",
+     "parent_value": 50.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 64.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 22, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 22, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 23 (EF)",
+     "settings": "pH 3,5; current 0,8 A; H2O2 68 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 52.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 62.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 23, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 23, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 24 (EF)",
+     "settings": "pH 2,5; current 0,4 A; H2O2 68 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 73.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 81.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 24, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 24, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 25 (EF) [CCD centre point]",
+     "settings": "pH 3; current 0,6 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 81.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 88.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 25, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 25, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 26 (EF)",
+     "settings": "pH 3,5; current 0,8 A; H2O2 132 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 66.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 76.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 26, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 26, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 27 (EF)",
+     "settings": "pH 3,5; current 0,8 A; H2O2 68 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 67.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 78.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 27, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 27, EF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 28 (EF)",
+     "settings": "pH 2,70; current 0,50 A; H2O2 85,00 mM; time 40,00 min (as printed, comma decimal)",
+     "parent_value": 72.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 80.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 28, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 28, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 29 (EF)",
+     "settings": "pH 2,80; current 0,70 A; H2O2 110,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 78.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 84.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 29, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 29, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 30 (EF)",
+     "settings": "pH 3,10; current 0,50 A; H2O2 120,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 73.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 80.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 30, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 30, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 31 (EF)",
+     "settings": "pH 3,20; current 0,70 A; H2O2 90,00 mM; time 55,00 min (as printed, comma decimal)",
+     "parent_value": 73.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 80.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 31, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 31, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 32 (EF)",
+     "settings": "pH 2,60; current 0,60 A; H2O2 115,00 mM; time 60,00 min (as printed, comma decimal)",
+     "parent_value": 74.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 84.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 32, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 32, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 33 (EF)",
+     "settings": "pH 3,40; current 0,50 A; H2O2 75,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 72.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 86.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 33, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 33, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 34 (EF)",
+     "settings": "pH 3,00; current 0,80 A; H2O2 105,00 mM; time 40,00 min (as printed, comma decimal)",
+     "parent_value": 74.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 83.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 34, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 34, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 35 (EF)",
+     "settings": "pH 2,90; current 0,40 A; H2O2 95,00 mM; time 54,00 min (as printed, comma decimal)",
+     "parent_value": 85.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 88.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 35, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 35, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 36 (EF)",
+     "settings": "pH 2,40; current 0,50 A; H2O2 100,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 72.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 75.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 36, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 36, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 37 (EF)",
+     "settings": "pH 3,60; current 0,60 A; H2O2 105,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 70.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 80.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 37, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 37, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 38 (EF)",
+     "settings": "pH 3,00; current 0,30 A; H2O2 90,00 mM; time 60,00 min (as printed, comma decimal)",
+     "parent_value": 88.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 90.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 38, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 38, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 39 (EF)",
+     "settings": "pH 3,00; current 0,90 A; H2O2 115,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 74.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 85.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 39, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 39, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 40 (EF)",
+     "settings": "pH 2,80; current 0,60 A; H2O2 145,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 83.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 84.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 40, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 40, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 41 (EF)",
+     "settings": "pH 3,20; current 0,60 A; H2O2 60,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 71.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 81.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 41, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 41, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 42 (EF)",
+     "settings": "pH 2,90; current 0,50 A; H2O2 100,00 mM; time 25,00 min (as printed, comma decimal)",
+     "parent_value": 51.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 63.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 42, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 42, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 43 (EF)",
+     "settings": "pH 2,50; current 0,40 A; H2O2 95,00 mM; time 54,00 min (as printed, comma decimal)",
+     "parent_value": 79.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 88.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 43, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 43, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 44 (EF)",
+     "settings": "pH 2,50; current 0,40 A; H2O2 95,00 mM; time 54,00 min (as printed, comma decimal)",
+     "parent_value": 83.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 90.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 44, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 44, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 45 (EF)",
+     "settings": "pH 2,50; current 0,40 A; H2O2 95,00 mM; time 54,00 min (as printed, comma decimal)",
+     "parent_value": 82.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 93.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 45, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 45, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 46 (EF)",
+     "settings": "pH 2,50; current 0,40 A; H2O2 95,00 mM; time 54,00 min (as printed, comma decimal)",
+     "parent_value": 83.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 91.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 46, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 46, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 47 (EF)",
+     "settings": "pH 2,50; current 0,40 A; H2O2 95,00 mM; time 54,00 min (as printed, comma decimal)",
+     "parent_value": 84.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 92.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 47, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 47, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 48 (EF)",
+     "settings": "pH 2,15; current 0,30 A; H2O2 55,00 mM; time 25,00 min (as printed, comma decimal)",
+     "parent_value": 26.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 31.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 48, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 48, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 49 (EF)",
+     "settings": "pH 2,20; current 0,50 A; H2O2 75,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 47.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 53.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 49, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 49, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 50 (EF)",
+     "settings": "pH 2,25; current 0,70 A; H2O2 95,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 54.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 65.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 50, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 50, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 51 (EF)",
+     "settings": "pH 2,30; current 0,90 A; H2O2 125,00 mM; time 55,00 min (as printed, comma decimal)",
+     "parent_value": 52.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 69.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 51, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 51, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 52 (EF)",
+     "settings": "pH 2,35; current 0,40 A; H2O2 145,00 mM; time 65,00 min (as printed, comma decimal)",
+     "parent_value": 75.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 82.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 52, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 52, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 53 (EF)",
+     "settings": "pH 2,45; current 0,60 A; H2O2 50,00 mM; time 30,00 min (as printed, comma decimal)",
+     "parent_value": 48.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 54.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 53, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 53, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 54 (EF)",
+     "settings": "pH 2,55; current 0,30 A; H2O2 130,00 mM; time 40,00 min (as printed, comma decimal)",
+     "parent_value": 71.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 74.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 54, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 54, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 55 (EF)",
+     "settings": "pH 2,60; current 0,80 A; H2O2 80,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 65.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 74.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 55, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 55, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 56 (EF)",
+     "settings": "pH 2,65; current 1,00 A; H2O2 110,00 mM; time 60,00 min (as printed, comma decimal)",
+     "parent_value": 55.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 70.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 56, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 56, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 57 (EF)",
+     "settings": "pH 2,70; current 0,20 A; H2O2 150,00 mM; time 70,00 min (as printed, comma decimal)",
+     "parent_value": 85.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 93.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 57, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 57, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 58 (EF)",
+     "settings": "pH 2,75; current 0,45 A; H2O2 65,00 mM; time 20,00 min (as printed, comma decimal)",
+     "parent_value": 44.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 51.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 58, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 58, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 59 (EF)",
+     "settings": "pH 2,80; current 0,85 A; H2O2 135,00 mM; time 30,00 min (as printed, comma decimal)",
+     "parent_value": 69.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 80.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 59, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 59, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 60 (EF)",
+     "settings": "pH 2,85; current 0,25 A; H2O2 105,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 80.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 89.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 60, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 60, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 61 (EF)",
+     "settings": "pH 2,90; current 0,65 A; H2O2 70,00 mM; time 55,00 min (as printed, comma decimal)",
+     "parent_value": 72.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 81.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 61, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 61, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 62 (EF)",
+     "settings": "pH 3,05; current 0,35 A; H2O2 115,00 mM; time 65,00 min (as printed, comma decimal)",
+     "parent_value": 81.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 89.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 62, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 62, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 63 (EF)",
+     "settings": "pH 3,10; current 0,75 A; H2O2 155,00 mM; time 25,00 min (as printed, comma decimal)",
+     "parent_value": 62.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 71.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 63, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 63, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 64 (EF)",
+     "settings": "pH 3,15; current 0,55 A; H2O2 45,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 67.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 80.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 64, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 64, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 65 (EF)",
+     "settings": "pH 3,20; current 0,95 A; H2O2 100,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 76.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 85.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 65, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 65, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 66 (EF)",
+     "settings": "pH 3,25; current 0,25 A; H2O2 140,00 mM; time 55,00 min (as printed, comma decimal)",
+     "parent_value": 82.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 85.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 66, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 66, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 67 (EF)",
+     "settings": "pH 3,30; current 0,45 A; H2O2 85,00 mM; time 65,00 min (as printed, comma decimal)",
+     "parent_value": 66.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 78.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 67, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 67, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 68 (EF)",
+     "settings": "pH 3,35; current 0,85 A; H2O2 120,00 mM; time 75,00 min (as printed, comma decimal)",
+     "parent_value": 36.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 47.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 68, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 68, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 69 (EF)",
+     "settings": "pH 3,40; current 0,30 A; H2O2 160,00 mM; time 25,00 min (as printed, comma decimal)",
+     "parent_value": 63.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 70.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 69, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 69, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 70 (EF)",
+     "settings": "pH 3,45; current 0,65 A; H2O2 55,00 mM; time 40,00 min (as printed, comma decimal)",
+     "parent_value": 70.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 81.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 70, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 70, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 71 (EF)",
+     "settings": "pH 3,50; current 0,95 A; H2O2 90,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 64.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 75.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 71, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 71, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 72 (EF)",
+     "settings": "pH 3,55; current 0,40 A; H2O2 125,00 mM; time 60,00 min (as printed, comma decimal)",
+     "parent_value": 64.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 72.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 72, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 72, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 73 (EF)",
+     "settings": "pH 3,60; current 0,80 A; H2O2 150,00 mM; time 70,00 min (as printed, comma decimal)",
+     "parent_value": 43.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 53.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 73, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 73, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 74 (EF)",
+     "settings": "pH 3,65; current 0,20 A; H2O2 80,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 51.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 72.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 74, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 74, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 75 (EF)",
+     "settings": "pH 3,70; current 0,60 A; H2O2 115,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 64.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 72.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 75, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 75, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 76 (EF)",
+     "settings": "pH 3,75; current 0,90 A; H2O2 65,00 mM; time 55,00 min (as printed, comma decimal)",
+     "parent_value": 46.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 57.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 76, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 76, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 77 (EF)",
+     "settings": "pH 3,80; current 0,50 A; H2O2 140,00 mM; time 65,00 min (as printed, comma decimal)",
+     "parent_value": 44.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 56.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 77, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 77, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 78 (EF)",
+     "settings": "pH 3,85; current 0,70 A; H2O2 100,00 mM; time 25,00 min (as printed, comma decimal)",
+     "parent_value": 47.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 61.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 78, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 78, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 79 (EF)",
+     "settings": "pH 3,90; current 0,35 A; H2O2 155,00 mM; time 40,00 min (as printed, comma decimal)",
+     "parent_value": 41.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 49.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 79, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 79, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 80 (EF)",
+     "settings": "pH 3,95; current 0,75 A; H2O2 75,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 43.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 55.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 80, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 80, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 81 (EF)",
+     "settings": "pH 2,10; current 0,85 A; H2O2 60,00 mM; time 60,00 min (as printed, comma decimal)",
+     "parent_value": 20.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 37.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 81, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 81, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 82 (EF)",
+     "settings": "pH 2,20; current 0,25 A; H2O2 115,00 mM; time 75,00 min (as printed, comma decimal)",
+     "parent_value": 66.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 77.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 82, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 82, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 83 (EF)",
+     "settings": "pH 2,40; current 0,95 A; H2O2 155,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 61.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 75.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 83, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 83, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 84 (EF)",
+     "settings": "pH 2,55; current 0,55 A; H2O2 160,00 mM; time 20,00 min (as printed, comma decimal)",
+     "parent_value": 30.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 40.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 84, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 84, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 85 (EF)",
+     "settings": "pH 2,65; current 0,75 A; H2O2 45,00 mM; time 75,00 min (as printed, comma decimal)",
+     "parent_value": 21.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 35.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 85, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 85, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 86 (EF)",
+     "settings": "pH 2,75; current 0,95 A; H2O2 70,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 67.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 78.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 86, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 86, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 87 (EF)",
+     "settings": "pH 2,85; current 0,55 A; H2O2 135,00 mM; time 75,00 min (as printed, comma decimal)",
+     "parent_value": 63.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 73.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 87, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 87, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 88 (EF)",
+     "settings": "pH 2,95; current 0,25 A; H2O2 60,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 83.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 91.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 88, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 88, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 89 (EF)",
+     "settings": "pH 3,05; current 0,95 A; H2O2 145,00 mM; time 65,00 min (as printed, comma decimal)",
+     "parent_value": 65.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 76.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 89, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 89, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 90 (EF)",
+     "settings": "pH 3,15; current 0,40 A; H2O2 75,00 mM; time 75,00 min (as printed, comma decimal)",
+     "parent_value": 57.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 68.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 90, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 90, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 91 (EF)",
+     "settings": "pH 3,25; current 0,80 A; H2O2 55,00 mM; time 30,00 min (as printed, comma decimal)",
+     "parent_value": 70.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 78.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 91, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 91, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 92 (EF)",
+     "settings": "pH 3,35; current 1,00 A; H2O2 135,00 mM; time 40,00 min (as printed, comma decimal)",
+     "parent_value": 80.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 88.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 92, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 92, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 93 (EF)",
+     "settings": "pH 3,45; current 0,55 A; H2O2 160,00 mM; time 70,00 min (as printed, comma decimal)",
+     "parent_value": 59.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 66.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 93, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 93, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 94 (EF)",
+     "settings": "pH 3,55; current 0,75 A; H2O2 45,00 mM; time 25,00 min (as printed, comma decimal)",
+     "parent_value": 61.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 72.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 94, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 94, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 95 (EF)",
+     "settings": "pH 3,65; current 0,45 A; H2O2 105,00 mM; time 75,00 min (as printed, comma decimal)",
+     "parent_value": 38.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 50.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 95, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 95, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 96 (EF)",
+     "settings": "pH 3,75; current 0,85 A; H2O2 160,00 mM; time 60,00 min (as printed, comma decimal)",
+     "parent_value": 56.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 63.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 96, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 96, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 97 (EF)",
+     "settings": "pH 3,85; current 0,25 A; H2O2 125,00 mM; time 70,00 min (as printed, comma decimal)",
+     "parent_value": 40.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 53.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 97, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 97, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 98 (EF)",
+     "settings": "pH 2,35; current 0,65 A; H2O2 90,00 mM; time 20,00 min (as printed, comma decimal)",
+     "parent_value": 29.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 39.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 98, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 98, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 99 (EF)",
+     "settings": "pH 2,95; current 0,70 A; H2O2 120,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 73.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 83.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 99, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 99, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 100 (EF)",
+     "settings": "pH 3,30; current 0,35 A; H2O2 95,00 mM; time 30,00 min (as printed, comma decimal)",
+     "parent_value": 61.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 72.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 100, EF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 100, EF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Table S2, complete 100-run dataset (Part A: 27-run CCD; Part B: 73 additional runs), photoelectro-Fenton (PEF) process",
+   "varied": "initial pH (2-4), applied current (0.2-1.0 A), H2O2 concentration (36-164 mM), reaction time (15-75 min); Part B uses intermediate levels",
+   "sampling_relation": "same_run_stated",
+   "solution": "spiked real water",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "Part A run 1 (PEF)",
+     "settings": "pH 3; current 0,6 A; H2O2 164 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 84.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 88.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 1, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 1, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 2 (PEF)",
+     "settings": "pH 3,5; current 0,4 A; H2O2 132 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 73.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 82.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 2, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 2, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 3 (PEF)",
+     "settings": "pH 2,5; current 0,8 A; H2O2 68 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 44.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 63.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 3, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 3, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 4 (PEF)",
+     "settings": "pH 2,5; current 0,4 A; H2O2 132 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 47.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 56.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 4, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 4, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 5 (PEF)",
+     "settings": "pH 3; current 0,2 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 84.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 96.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 5, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 5, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 6 (PEF)",
+     "settings": "pH 3,5; current 0,4 A; H2O2 132 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 49.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 63.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 6, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 6, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 7 (PEF)",
+     "settings": "pH 3; current 0,6 A; H2O2 100 mM; time 15 min (as printed, comma decimal)",
+     "parent_value": 36.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 45.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 7, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 7, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 8 (PEF)",
+     "settings": "pH 3,5; current 0,8 A; H2O2 132 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 63.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 72.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 8, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 8, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 9 (PEF)",
+     "settings": "pH 2,5; current 0,8 A; H2O2 132 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 65.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 81.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 9, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 9, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 10 (PEF)",
+     "settings": "pH 2; current 0,6 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 37.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 50.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 10, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 10, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 11 (PEF)",
+     "settings": "pH 2,5; current 0,4 A; H2O2 68 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 51.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 61.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 11, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 11, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 12 (PEF)",
+     "settings": "pH 3; current 1 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 79.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 91.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 12, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 12, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 13 (PEF) [CCD centre point]",
+     "settings": "pH 3; current 0,6 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 81.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 91.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 13, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 13, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 14 (PEF)",
+     "settings": "pH 2,5; current 0,8 A; H2O2 132 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 53.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 69.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 14, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 14, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 15 (PEF)",
+     "settings": "pH 4; current 0,6 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 40.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 55.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 15, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 15, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 16 (PEF)",
+     "settings": "pH 3,5; current 0,4 A; H2O2 68 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 55.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 72.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 16, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 16, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 17 (PEF)",
+     "settings": "pH 2,5; current 0,8 A; H2O2 68 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 48.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 64.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 17, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 17, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 18 (PEF)",
+     "settings": "pH 3; current 0,6 A; H2O2 36 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 75.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 80.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 18, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 18, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 19 (PEF)",
+     "settings": "pH 3,5; current 0,4 A; H2O2 68 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 67.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 81.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 19, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 19, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 20 (PEF)",
+     "settings": "pH 2,5; current 0,4 A; H2O2 132 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 85.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 92.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 20, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 20, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 21 (PEF) [CCD centre point]",
+     "settings": "pH 3; current 0,6 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 83.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 90.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 21, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 21, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 22 (PEF)",
+     "settings": "pH 3; current 0,6 A; H2O2 100 mM; time 75 min (as printed, comma decimal)",
+     "parent_value": 46.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 64.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 22, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 22, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 23 (PEF)",
+     "settings": "pH 3,5; current 0,8 A; H2O2 68 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 50.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 62.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 23, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 23, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 24 (PEF)",
+     "settings": "pH 2,5; current 0,4 A; H2O2 68 mM; time 60 min (as printed, comma decimal)",
+     "parent_value": 78.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 84.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 24, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 24, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 25 (PEF) [CCD centre point]",
+     "settings": "pH 3; current 0,6 A; H2O2 100 mM; time 45 min (as printed, comma decimal)",
+     "parent_value": 84.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 91.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 25, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 25, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 26 (PEF)",
+     "settings": "pH 3,5; current 0,8 A; H2O2 132 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 69.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 80.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 26, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 26, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part A run 27 (PEF)",
+     "settings": "pH 3,5; current 0,8 A; H2O2 68 mM; time 30 min (as printed, comma decimal)",
+     "parent_value": 69.0,
+     "parent_unit": "% color removal (Actual)",
+     "carbon_value": 82.0,
+     "carbon_unit": "% COD removal (Actual)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 27, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part A, Run 27, PEF Actual columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 28 (PEF)",
+     "settings": "pH 2,70; current 0,50 A; H2O2 85,00 mM; time 40,00 min (as printed, comma decimal)",
+     "parent_value": 76.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 83.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 28, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 28, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 29 (PEF)",
+     "settings": "pH 2,80; current 0,70 A; H2O2 110,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 83.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 90.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 29, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 29, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 30 (PEF)",
+     "settings": "pH 3,10; current 0,50 A; H2O2 120,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 77.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 80.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 30, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 30, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 31 (PEF)",
+     "settings": "pH 3,20; current 0,70 A; H2O2 90,00 mM; time 55,00 min (as printed, comma decimal)",
+     "parent_value": 76.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 83.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 31, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 31, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 32 (PEF)",
+     "settings": "pH 2,60; current 0,60 A; H2O2 115,00 mM; time 60,00 min (as printed, comma decimal)",
+     "parent_value": 78.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 87.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 32, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 32, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 33 (PEF)",
+     "settings": "pH 3,40; current 0,50 A; H2O2 75,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 77.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 88.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 33, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 33, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 34 (PEF)",
+     "settings": "pH 3,00; current 0,80 A; H2O2 105,00 mM; time 40,00 min (as printed, comma decimal)",
+     "parent_value": 79.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 93.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 34, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 34, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 35 (PEF)",
+     "settings": "pH 2,90; current 0,40 A; H2O2 95,00 mM; time 54,00 min (as printed, comma decimal)",
+     "parent_value": 88.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 95.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 35, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 35, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 36 (PEF)",
+     "settings": "pH 2,40; current 0,50 A; H2O2 100,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 75.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 83.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 36, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 36, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 37 (PEF)",
+     "settings": "pH 3,60; current 0,60 A; H2O2 105,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 66.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 76.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 37, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 37, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 38 (PEF)",
+     "settings": "pH 3,00; current 0,30 A; H2O2 90,00 mM; time 60,00 min (as printed, comma decimal)",
+     "parent_value": 93.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 96.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 38, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 38, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 39 (PEF)",
+     "settings": "pH 3,00; current 0,90 A; H2O2 115,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 78.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 90.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 39, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 39, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 40 (PEF)",
+     "settings": "pH 2,80; current 0,60 A; H2O2 145,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 86.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 92.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 40, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 40, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 41 (PEF)",
+     "settings": "pH 3,20; current 0,60 A; H2O2 60,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 75.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 83.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 41, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 41, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 42 (PEF)",
+     "settings": "pH 2,90; current 0,50 A; H2O2 100,00 mM; time 25,00 min (as printed, comma decimal)",
+     "parent_value": 55.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 61.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 42, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 42, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 43 (PEF)",
+     "settings": "pH 2,50; current 0,40 A; H2O2 95,00 mM; time 54,00 min (as printed, comma decimal)",
+     "parent_value": 85.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 96.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 43, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 43, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 44 (PEF)",
+     "settings": "pH 2,50; current 0,40 A; H2O2 95,00 mM; time 54,00 min (as printed, comma decimal)",
+     "parent_value": 85.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 97.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 44, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 44, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 45 (PEF)",
+     "settings": "pH 2,50; current 0,40 A; H2O2 95,00 mM; time 54,00 min (as printed, comma decimal)",
+     "parent_value": 88.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 96.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 45, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 45, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 46 (PEF)",
+     "settings": "pH 2,50; current 0,40 A; H2O2 95,00 mM; time 54,00 min (as printed, comma decimal)",
+     "parent_value": 87.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 97.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 46, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 46, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 47 (PEF)",
+     "settings": "pH 2,50; current 0,40 A; H2O2 95,00 mM; time 54,00 min (as printed, comma decimal)",
+     "parent_value": 90.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 98.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 47, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 47, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 48 (PEF)",
+     "settings": "pH 2,15; current 0,30 A; H2O2 55,00 mM; time 25,00 min (as printed, comma decimal)",
+     "parent_value": 16.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 23.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 48, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 48, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 49 (PEF)",
+     "settings": "pH 2,20; current 0,50 A; H2O2 75,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 40.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 52.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 49, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 49, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 50 (PEF)",
+     "settings": "pH 2,25; current 0,70 A; H2O2 95,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 49.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 63.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 50, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 50, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 51 (PEF)",
+     "settings": "pH 2,30; current 0,90 A; H2O2 125,00 mM; time 55,00 min (as printed, comma decimal)",
+     "parent_value": 48.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 71.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 51, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 51, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 52 (PEF)",
+     "settings": "pH 2,35; current 0,40 A; H2O2 145,00 mM; time 65,00 min (as printed, comma decimal)",
+     "parent_value": 80.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 87.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 52, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 52, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 53 (PEF)",
+     "settings": "pH 2,45; current 0,60 A; H2O2 50,00 mM; time 30,00 min (as printed, comma decimal)",
+     "parent_value": 45.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 53.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 53, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 53, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 54 (PEF)",
+     "settings": "pH 2,55; current 0,30 A; H2O2 130,00 mM; time 40,00 min (as printed, comma decimal)",
+     "parent_value": 74.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 76.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 54, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 54, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 55 (PEF)",
+     "settings": "pH 2,60; current 0,80 A; H2O2 80,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 65.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 77.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 55, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 55, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 56 (PEF)",
+     "settings": "pH 2,65; current 1,00 A; H2O2 110,00 mM; time 60,00 min (as printed, comma decimal)",
+     "parent_value": 53.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 75.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 56, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 56, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 57 (PEF)",
+     "settings": "pH 2,70; current 0,20 A; H2O2 150,00 mM; time 70,00 min (as printed, comma decimal)",
+     "parent_value": 96.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 98.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 57, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 57, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 58 (PEF)",
+     "settings": "pH 2,75; current 0,45 A; H2O2 65,00 mM; time 20,00 min (as printed, comma decimal)",
+     "parent_value": 38.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 49.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 58, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 58, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 59 (PEF)",
+     "settings": "pH 2,80; current 0,85 A; H2O2 135,00 mM; time 30,00 min (as printed, comma decimal)",
+     "parent_value": 72.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 82.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 59, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 59, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 60 (PEF)",
+     "settings": "pH 2,85; current 0,25 A; H2O2 105,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 87.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 94.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 60, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 60, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 61 (PEF)",
+     "settings": "pH 2,90; current 0,65 A; H2O2 70,00 mM; time 55,00 min (as printed, comma decimal)",
+     "parent_value": 75.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 82.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 61, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 61, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 62 (PEF)",
+     "settings": "pH 3,05; current 0,35 A; H2O2 115,00 mM; time 65,00 min (as printed, comma decimal)",
+     "parent_value": 86.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 95.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 62, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 62, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 63 (PEF)",
+     "settings": "pH 3,10; current 0,75 A; H2O2 155,00 mM; time 25,00 min (as printed, comma decimal)",
+     "parent_value": 65.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 70.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 63, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 63, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 64 (PEF)",
+     "settings": "pH 3,15; current 0,55 A; H2O2 45,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 72.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 81.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 64, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 64, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 65 (PEF)",
+     "settings": "pH 3,20; current 0,95 A; H2O2 100,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 80.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 91.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 65, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 65, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 66 (PEF)",
+     "settings": "pH 3,25; current 0,25 A; H2O2 140,00 mM; time 55,00 min (as printed, comma decimal)",
+     "parent_value": 88.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 95.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 66, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 66, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 67 (PEF)",
+     "settings": "pH 3,30; current 0,45 A; H2O2 85,00 mM; time 65,00 min (as printed, comma decimal)",
+     "parent_value": 67.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 80.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 67, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 67, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 68 (PEF)",
+     "settings": "pH 3,35; current 0,85 A; H2O2 120,00 mM; time 75,00 min (as printed, comma decimal)",
+     "parent_value": 26.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 45.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 68, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 68, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 69 (PEF)",
+     "settings": "pH 3,40; current 0,30 A; H2O2 160,00 mM; time 25,00 min (as printed, comma decimal)",
+     "parent_value": 66.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 75.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 69, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 69, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 70 (PEF)",
+     "settings": "pH 3,45; current 0,65 A; H2O2 55,00 mM; time 40,00 min (as printed, comma decimal)",
+     "parent_value": 73.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 81.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 70, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 70, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 71 (PEF)",
+     "settings": "pH 3,50; current 0,95 A; H2O2 90,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 66.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 76.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 71, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 71, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 72 (PEF)",
+     "settings": "pH 3,55; current 0,40 A; H2O2 125,00 mM; time 60,00 min (as printed, comma decimal)",
+     "parent_value": 66.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 75.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 72, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 72, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 73 (PEF)",
+     "settings": "pH 3,60; current 0,80 A; H2O2 150,00 mM; time 70,00 min (as printed, comma decimal)",
+     "parent_value": 38.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 50.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 73, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 73, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 74 (PEF)",
+     "settings": "pH 3,65; current 0,20 A; H2O2 80,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 46.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 70.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 74, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 74, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 75 (PEF)",
+     "settings": "pH 3,70; current 0,60 A; H2O2 115,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 65.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 75.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 75, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 75, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 76 (PEF)",
+     "settings": "pH 3,75; current 0,90 A; H2O2 65,00 mM; time 55,00 min (as printed, comma decimal)",
+     "parent_value": 44.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 58.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 76, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 76, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 77 (PEF)",
+     "settings": "pH 3,80; current 0,50 A; H2O2 140,00 mM; time 65,00 min (as printed, comma decimal)",
+     "parent_value": 43.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 56.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 77, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 77, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 78 (PEF)",
+     "settings": "pH 3,85; current 0,70 A; H2O2 100,00 mM; time 25,00 min (as printed, comma decimal)",
+     "parent_value": 44.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 62.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 78, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 78, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 79 (PEF)",
+     "settings": "pH 3,90; current 0,35 A; H2O2 155,00 mM; time 40,00 min (as printed, comma decimal)",
+     "parent_value": 35.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 47.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 79, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 79, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 80 (PEF)",
+     "settings": "pH 3,95; current 0,75 A; H2O2 75,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 41.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 56.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 80, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 80, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 81 (PEF)",
+     "settings": "pH 2,10; current 0,85 A; H2O2 60,00 mM; time 60,00 min (as printed, comma decimal)",
+     "parent_value": 10.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 33.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 81, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 81, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 82 (PEF)",
+     "settings": "pH 2,20; current 0,25 A; H2O2 115,00 mM; time 75,00 min (as printed, comma decimal)",
+     "parent_value": 74.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 86.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 82, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 82, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 83 (PEF)",
+     "settings": "pH 2,40; current 0,95 A; H2O2 155,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 60.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 78.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 83, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 83, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 84 (PEF)",
+     "settings": "pH 2,55; current 0,55 A; H2O2 160,00 mM; time 20,00 min (as printed, comma decimal)",
+     "parent_value": 23.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 33.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 84, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 84, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 85 (PEF)",
+     "settings": "pH 2,65; current 0,75 A; H2O2 45,00 mM; time 75,00 min (as printed, comma decimal)",
+     "parent_value": 13.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 33.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 85, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 85, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 86 (PEF)",
+     "settings": "pH 2,75; current 0,95 A; H2O2 70,00 mM; time 45,00 min (as printed, comma decimal)",
+     "parent_value": 65.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 82.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 86, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 86, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 87 (PEF)",
+     "settings": "pH 2,85; current 0,55 A; H2O2 135,00 mM; time 75,00 min (as printed, comma decimal)",
+     "parent_value": 65.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 75.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 87, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 87, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 88 (PEF)",
+     "settings": "pH 2,95; current 0,25 A; H2O2 60,00 mM; time 50,00 min (as printed, comma decimal)",
+     "parent_value": 89.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 97.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 88, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 88, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 89 (PEF)",
+     "settings": "pH 3,05; current 0,95 A; H2O2 145,00 mM; time 65,00 min (as printed, comma decimal)",
+     "parent_value": 63.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 78.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 89, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 89, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 90 (PEF)",
+     "settings": "pH 3,15; current 0,40 A; H2O2 75,00 mM; time 75,00 min (as printed, comma decimal)",
+     "parent_value": 59.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 72.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 90, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 90, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 91 (PEF)",
+     "settings": "pH 3,25; current 0,80 A; H2O2 55,00 mM; time 30,00 min (as printed, comma decimal)",
+     "parent_value": 72.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 81.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 91, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 91, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 92 (PEF)",
+     "settings": "pH 3,35; current 1,00 A; H2O2 135,00 mM; time 40,00 min (as printed, comma decimal)",
+     "parent_value": 87.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 96.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 92, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 92, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 93 (PEF)",
+     "settings": "pH 3,45; current 0,55 A; H2O2 160,00 mM; time 70,00 min (as printed, comma decimal)",
+     "parent_value": 60.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 68.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 93, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 93, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 94 (PEF)",
+     "settings": "pH 3,55; current 0,75 A; H2O2 45,00 mM; time 25,00 min (as printed, comma decimal)",
+     "parent_value": 61.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 73.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 94, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 94, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 95 (PEF)",
+     "settings": "pH 3,65; current 0,45 A; H2O2 105,00 mM; time 75,00 min (as printed, comma decimal)",
+     "parent_value": 33.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 50.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 95, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 95, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 96 (PEF)",
+     "settings": "pH 3,75; current 0,85 A; H2O2 160,00 mM; time 60,00 min (as printed, comma decimal)",
+     "parent_value": 57.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 59.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 96, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 96, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 97 (PEF)",
+     "settings": "pH 3,85; current 0,25 A; H2O2 125,00 mM; time 70,00 min (as printed, comma decimal)",
+     "parent_value": 34.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 58.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 97, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 97, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 98 (PEF)",
+     "settings": "pH 2,35; current 0,65 A; H2O2 90,00 mM; time 20,00 min (as printed, comma decimal)",
+     "parent_value": 20.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 34.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 98, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 98, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 99 (PEF)",
+     "settings": "pH 2,95; current 0,70 A; H2O2 120,00 mM; time 35,00 min (as printed, comma decimal)",
+     "parent_value": 76.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 83.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 99, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 99, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Part B run 100 (PEF)",
+     "settings": "pH 3,30; current 0,35 A; H2O2 95,00 mM; time 30,00 min (as printed, comma decimal)",
+     "parent_value": 60.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 72.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 100, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.9] Table S2 Part B, Run 100, PEF columns",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Validation at the numerical optima, EF vs PEF (Section 3.6)",
+   "varied": "process (EF vs PEF) with each process at its own optimum settings",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "spiked real water",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "EF optimum",
+     "settings": "pH 2.92, 0.40 A, 87.3 mM H2O2, 52.7 min",
+     "parent_value": 82.7,
+     "parent_unit": "% color removal",
+     "carbon_value": 90.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.21]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.21]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PEF optimum",
+     "settings": "pH 2.947, 0.400 A, 94.53 mM H2O2, 54.4 min",
+     "parent_value": 87.9,
+     "parent_unit": "% color removal",
+     "carbon_value": 96.1,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.21]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.21]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Five-cycle repeated operation, EF vs PEF, mean final removals (Section 3.7, Fig. 9a-d)",
+   "varied": "process (EF vs PEF)",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "spiked real water",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "EF, mean of five cycles",
+     "settings": "EF; operating settings of the cycle runs not stated in the slices read",
+     "parent_value": 82.8,
+     "parent_unit": "% color removal, mean ± 1.5 over five cycles",
+     "carbon_value": 91.0,
+     "carbon_unit": "% COD removal, mean ± 1.4 over five cycles",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p12.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PEF, mean of five cycles",
+     "settings": "PEF; operating settings of the cycle runs not stated in the slices read",
+     "parent_value": 89.2,
+     "parent_unit": "% color removal, mean ± 1.5 over five cycles",
+     "carbon_value": 95.8,
+     "carbon_unit": "% COD removal, mean ± 0.4 over five cycles",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p12.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Recovered-iron (acid-solubilized sludge) Fenton vs photo-Fenton, first reuse cycle (Section 3.7, Fig. 9g-j)",
+   "varied": "oxidant system: Fenton (F) vs photo-Fenton (PF) using recovered iron",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "spiked real water",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "F (recovered iron), cycle 1",
+     "settings": "Fenton with acid-solubilized sludge from the optimized PEF run as iron source, no added iron; H2O2 dose and pH not stated",
+     "parent_value": 53,
+     "parent_unit": "% color removal",
+     "carbon_value": 38,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p13.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p13.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PF (recovered iron), cycle 1",
+     "settings": "photo-Fenton with the same recovered iron source; other settings not stated",
+     "parent_value": 58,
+     "parent_unit": "% color removal",
+     "carbon_value": 75,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p13.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p13.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "UV vs EF vs PEF kinetic runs, SI Figure S6 (first panel), ln(C/C0) at 120 min",
+   "varied": "process: UV alone, EF, PEF",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "spiked real water",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "UV",
+     "settings": "UV irradiation alone; settings not stated",
+     "parent_value": -0.13,
+     "parent_unit": "ln(C/C0) of color at 120 min (remaining, log form)",
+     "carbon_value": -0.12,
+     "carbon_unit": "ln(C/C0) of COD at 120 min (remaining, log form)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.1] SI table image page_1_table_image_0_1.png (Figure S6, caption [p2.2])",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.1] SI table image page_1_table_image_0_1.png (Figure S6, caption [p2.2])",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "EF",
+     "settings": "EF; settings not stated",
+     "parent_value": -1.78,
+     "parent_unit": "ln(C/C0) of color at 120 min",
+     "carbon_value": -2.4,
+     "carbon_unit": "ln(C/C0) of COD at 120 min",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.1] SI table image page_1_table_image_0_1.png (Figure S6, caption [p2.2])",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.1] SI table image page_1_table_image_0_1.png (Figure S6, caption [p2.2])",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "PEF",
+     "settings": "PEF; settings not stated",
+     "parent_value": -2.2,
+     "parent_unit": "ln(C/C0) of color at 120 min",
+     "carbon_value": -3.5,
+     "carbon_unit": "ln(C/C0) of COD at 120 min",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.1] SI table image page_1_table_image_0_1.png (Figure S6, caption [p2.2])",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.1] SI table image page_1_table_image_0_1.png (Figure S6, caption [p2.2])",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Apparent diclofenac (DCF) removal (UV-Vis signal, Fig. 10) vs COD at 120 min, EF / PEF / F / PF",
+   "varied": "oxidant system: EF, PEF, recovered-iron Fenton (F), recovered-iron photo-Fenton (PF)",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "spiked real water",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "EF",
+     "settings": "EF; operating settings for the Fig. 10 runs not stated",
+     "parent_value": 80,
+     "parent_unit": "% decrease of normalized UV-Vis response (approximately)",
+     "carbon_value": -2.4,
+     "carbon_unit": "ln(C/C0) of COD at 120 min (SI Fig. S6)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.1] SI table image page_1_table_image_0_1.png (Figure S6, caption [p2.2])",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "PEF",
+     "settings": "PEF; operating settings for the Fig. 10 runs not stated",
+     "parent_value": 0.0,
+     "parent_unit": "C/C0 of normalized UV-Vis response at 120 min (signal not distinguishable from background after 75 min)",
+     "carbon_value": -3.5,
+     "carbon_unit": "ln(C/C0) of COD at 120 min (SI Fig. S6)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.1] Fig. 10a, image page_13_chart_2.jpg",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.1] SI table image page_1_table_image_0_1.png (Figure S6, caption [p2.2])",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "F (recovered iron)",
+     "settings": "F (recovered iron); operating settings for the Fig. 10 runs not stated",
+     "parent_value": 40,
+     "parent_unit": "% decrease of normalized UV-Vis response (approximately)",
+     "carbon_value": 38,
+     "carbon_unit": "% COD removal at 120 min, reuse cycle 1",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p13.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PF (recovered iron)",
+     "settings": "PF (recovered iron); operating settings for the Fig. 10 runs not stated",
+     "parent_value": 60,
+     "parent_unit": "% decrease of normalized UV-Vis response (approximately)",
+     "carbon_value": 75,
+     "carbon_unit": "% COD removal at 120 min, reuse cycle 1",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p13.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Apparent carbamazepine (CBZ) removal (UV-Vis signal, Fig. 10) vs COD at 120 min, EF / PEF / F / PF",
+   "varied": "oxidant system: EF, PEF, recovered-iron Fenton (F), recovered-iron photo-Fenton (PF)",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "spiked real water",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "EF",
+     "settings": "EF; operating settings for the Fig. 10 runs not stated",
+     "parent_value": 91,
+     "parent_unit": "% decrease of normalized UV-Vis response (approximately)",
+     "carbon_value": -2.4,
+     "carbon_unit": "ln(C/C0) of COD at 120 min (SI Fig. S6)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.1] SI table image page_1_table_image_0_1.png (Figure S6, caption [p2.2])",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "PEF",
+     "settings": "PEF; operating settings for the Fig. 10 runs not stated",
+     "parent_value": 98,
+     "parent_unit": "% decrease of normalized UV-Vis response (approximately)",
+     "carbon_value": -3.5,
+     "carbon_unit": "ln(C/C0) of COD at 120 min (SI Fig. S6)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.1] SI table image page_1_table_image_0_1.png (Figure S6, caption [p2.2])",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "F (recovered iron)",
+     "settings": "F (recovered iron); operating settings for the Fig. 10 runs not stated",
+     "parent_value": 47,
+     "parent_unit": "% decrease of normalized UV-Vis response (approximately)",
+     "carbon_value": 38,
+     "carbon_unit": "% COD removal at 120 min, reuse cycle 1",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p13.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PF (recovered iron)",
+     "settings": "PF (recovered iron); operating settings for the Fig. 10 runs not stated",
+     "parent_value": 82,
+     "parent_unit": "% decrease of normalized UV-Vis response (approximately)",
+     "carbon_value": 75,
+     "carbon_unit": "% COD removal at 120 min, reuse cycle 1",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p13.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

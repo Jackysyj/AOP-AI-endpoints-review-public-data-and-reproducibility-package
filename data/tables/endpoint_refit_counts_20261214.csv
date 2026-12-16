@@ -1,0 +1,41 @@
+name,value,definition
+studies,12,"studies whose analyzed set of the endpoint test qualified for the refit (protocol section 2; section 14 recount on the 52 studies): planned design, printed settings, enough runs"
+same,3,"studies whose two optima (parent model, TOC or COD model) are the same (protocol section 7 item 2)"
+different,9,studies whose two optima differ
+same_cut_pct,5,"same optimum: no operating factor differs by more than 5% of its searched range (protocol section 7, fixed before any fit)"
+margin_runs,5,eligibility: runs minus model coefficients at least 5 (protocol section 2 item 4)
+margin_settings,3,eligibility: distinct settings minus model coefficients at least 3 (protocol section 2 item 4)
+near_top_pp,1,"near the parent top: predicted parent removal within 1 percentage point of min(maximum, 100) (protocol section 7 item 4)"
+cap,100,near the parent top: the maximum is capped at 100% (protocol section 7 item 4)
+boot_B,"2,000",residual bootstrap refits (protocol section 8; run_info.txt)
+fixed_conc,3,"studies with the initial target concentration among the design factors, fixed at the center of its range (protocol section 6): A668, A731, M081"
+small_cut,1,threshold used to describe the TOC or COD removal given up (less than 1 percentage point); the same 1 point as the near-tie threshold
+given_up_lt1,7,studies giving up less than 1 percentage point of predicted TOC or COD removal at the parent optimum
+given_up_ge1,5,studies giving up 1 percentage point or more
+given_up_ge1_min,2.8,"smallest TOC or COD removal given up among those, percentage points"
+given_up_max,7.6,"largest TOC or COD removal given up, percentage points"
+ge1_ci_above0,3,"of the studies giving up 1 percentage point or more, those whose 95% bootstrap interval printed in Table S16 starts above 0: A015, A405, M005"
+ge1_ci_lo_min,1.6,"lowest lower limit among those intervals, percentage points"
+ge1_ci_reach0,2,"of the same studies, those whose interval reaches 0"
+span_studies,11,studies with a removal (not a rate constant) as the parent measure
+span_min,0.8,"smallest span of predicted TOC or COD removal near the parent top, points"
+span_max,16.8,"largest span near the parent top, percentage points"
+span_cut,10,threshold used to describe the span (more than 10 percentage points)
+span_gt10,3,studies whose span near the parent top exceeds 10 points
+diff_close,4,studies with different optima whose largest factor difference is below 10% of its range
+diff_close_min,7.7,"smallest of those largest factor differences, % of range"
+diff_close_max,8.9,"largest of those largest factor differences, % of range"
+diff_far,5,the other studies with different optima
+diff_far_min,38.4,"smallest largest factor difference among them, % of range"
+diff_far_max,100,"largest factor difference among them, % of range"
+above100_n,4,studies whose parent model predicts more than 100% at its optimum (flag of results.csv)
+above100_min,101.6,"smallest such prediction, %"
+above100_max,116.5,"largest such prediction, %"
+excl_studies,11,post hoc: studies without the ciprofloxacin study
+excl_same,3,post hoc: same optima without it
+excl_different,8,post hoc: different optima without it
+table_rows,12,rows of Table S16
+poor_q2,0.5,"poor fit: leave-one-out Q2 below 0.5 for either measure (protocol section 4, fixed before any fit)"
+poor_fit,2,"studies with a poor fit for either measure: A354, A375"
+poor_same,1,"of those, studies with the same optima"
+poor_diff,1,"of those, studies with different optima"

@@ -1,0 +1,234 @@
+name,value,definition,source
+quotes_r1_ok,2466,round 1 quotes found verbatim at their page and block,data/coded_studies/check_report.json
+quotes_r1_figure_only,0,round 1 evidence items read only from a figure image (no text quote),data/coded_studies/check_report.json
+quotes_r1_records,63,round 1 records checked,data/coded_studies/check_report.json
+quotes_r2_ok,827,round 2 quotes found verbatim at their page and block,data/coded_studies/env_check_report.json
+quotes_r2_figure_only,3,round 2 evidence items read only from a figure image (no text quote),data/coded_studies/env_check_report.json
+quotes_r2_records,52,round 2 records checked,data/coded_studies/env_check_report.json
+screen_INC,733,records with decision include and reason INC,data/tables/wos_screening_20261122.csv
+screen_EX_REVIEW,701,records with decision exclude and reason EX_REVIEW,data/tables/wos_screening_20261122.csv
+screen_UNC_SCOPE,45,records with decision uncertain and reason UNC_SCOPE,data/tables/wos_screening_20261122.csv
+screen_UNC_WATER,12,records with decision uncertain and reason UNC_WATER,data/tables/wos_screening_20261122.csv
+screen_UNC_ML,47,records with decision uncertain and reason UNC_ML,data/tables/wos_screening_20261122.csv
+screen_EX_NOT_AOP,385,records with decision exclude and reason EX_NOT_AOP,data/tables/wos_screening_20261122.csv
+screen_EX_SCOPE_OTHER,45,records with decision exclude and reason EX_SCOPE_OTHER,data/tables/wos_screening_20261122.csv
+screen_EX_NO_ML,36,records with decision exclude and reason EX_NO_ML,data/tables/wos_screening_20261122.csv
+screen_UNC_AOP,19,records with decision uncertain and reason UNC_AOP,data/tables/wos_screening_20261122.csv
+screen_EX_ML_NOT_DEGRADATION,50,records with decision exclude and reason EX_ML_NOT_DEGRADATION,data/tables/wos_screening_20261122.csv
+screen_EX_AIR,1676,records with decision exclude and reason EX_AIR,data/tables/wos_screening_20261122.csv
+screen_EX_ENERGY,154,records with decision exclude and reason EX_ENERGY,data/tables/wos_screening_20261122.csv
+screen_EX_OTHER,1,records with decision exclude and reason EX_OTHER,data/tables/wos_screening_20261122.csv
+screen_EX_NONRESEARCH,2,records with decision exclude and reason EX_NONRESEARCH,data/tables/wos_screening_20261122.csv
+screen_EX_RETRACTED,1,records with decision exclude and reason EX_RETRACTED,data/tables/wos_screening_20261122.csv
+screen_UNC_TYPE,1,records with decision uncertain and reason UNC_TYPE,data/tables/wos_screening_20261122.csv
+screen_reread_n,391,records in the screening re-read sample,data/tables/wos_screening_20261122.csv
+stratum_N[<=2021|other],81,frame records in stratum <=2021|other,data/tables/wos_screening_20261122.csv
+stratum_main[<=2021|other],12,"studies drawn into the main sample, stratum <=2021|other",data/tables/sample100_20261122.csv
+stratum_reserve[<=2021|other],4,"reserves drawn, stratum <=2021|other",data/tables/sample100_20261122.csv
+stratum_read[<=2021|other],11,"drawn studies obtained and read, stratum <=2021|other",data/tables/sample100_coded_20261122.csv
+stratum_eligible[<=2021|other],11,"studies eligible on full text, stratum <=2021|other",data/tables/sample100_coded_20261122.csv
+stratum_N[<=2021|persulfate],18,frame records in stratum <=2021|persulfate,data/tables/wos_screening_20261122.csv
+stratum_main[<=2021|persulfate],2,"studies drawn into the main sample, stratum <=2021|persulfate",data/tables/sample100_20261122.csv
+stratum_reserve[<=2021|persulfate],1,"reserves drawn, stratum <=2021|persulfate",data/tables/sample100_20261122.csv
+stratum_read[<=2021|persulfate],2,"drawn studies obtained and read, stratum <=2021|persulfate",data/tables/sample100_coded_20261122.csv
+stratum_eligible[<=2021|persulfate],2,"studies eligible on full text, stratum <=2021|persulfate",data/tables/sample100_coded_20261122.csv
+stratum_N[<=2021|photocatalysis],79,frame records in stratum <=2021|photocatalysis,data/tables/wos_screening_20261122.csv
+stratum_main[<=2021|photocatalysis],11,"studies drawn into the main sample, stratum <=2021|photocatalysis",data/tables/sample100_20261122.csv
+stratum_reserve[<=2021|photocatalysis],3,"reserves drawn, stratum <=2021|photocatalysis",data/tables/sample100_20261122.csv
+stratum_read[<=2021|photocatalysis],9,"drawn studies obtained and read, stratum <=2021|photocatalysis",data/tables/sample100_coded_20261122.csv
+stratum_eligible[<=2021|photocatalysis],8,"studies eligible on full text, stratum <=2021|photocatalysis",data/tables/sample100_coded_20261122.csv
+stratum_N[2022-2024|other],74,frame records in stratum 2022-2024|other,data/tables/wos_screening_20261122.csv
+stratum_main[2022-2024|other],11,"studies drawn into the main sample, stratum 2022-2024|other",data/tables/sample100_20261122.csv
+stratum_reserve[2022-2024|other],3,"reserves drawn, stratum 2022-2024|other",data/tables/sample100_20261122.csv
+stratum_read[2022-2024|other],11,"drawn studies obtained and read, stratum 2022-2024|other",data/tables/sample100_coded_20261122.csv
+stratum_eligible[2022-2024|other],11,"studies eligible on full text, stratum 2022-2024|other",data/tables/sample100_coded_20261122.csv
+stratum_N[2022-2024|persulfate],26,frame records in stratum 2022-2024|persulfate,data/tables/wos_screening_20261122.csv
+stratum_main[2022-2024|persulfate],4,"studies drawn into the main sample, stratum 2022-2024|persulfate",data/tables/sample100_20261122.csv
+stratum_reserve[2022-2024|persulfate],1,"reserves drawn, stratum 2022-2024|persulfate",data/tables/sample100_20261122.csv
+stratum_read[2022-2024|persulfate],4,"drawn studies obtained and read, stratum 2022-2024|persulfate",data/tables/sample100_coded_20261122.csv
+stratum_eligible[2022-2024|persulfate],4,"studies eligible on full text, stratum 2022-2024|persulfate",data/tables/sample100_coded_20261122.csv
+stratum_N[2022-2024|photocatalysis],95,frame records in stratum 2022-2024|photocatalysis,data/tables/wos_screening_20261122.csv
+stratum_main[2022-2024|photocatalysis],14,"studies drawn into the main sample, stratum 2022-2024|photocatalysis",data/tables/sample100_20261122.csv
+stratum_reserve[2022-2024|photocatalysis],4,"reserves drawn, stratum 2022-2024|photocatalysis",data/tables/sample100_20261122.csv
+stratum_read[2022-2024|photocatalysis],13,"drawn studies obtained and read, stratum 2022-2024|photocatalysis",data/tables/sample100_coded_20261122.csv
+stratum_eligible[2022-2024|photocatalysis],13,"studies eligible on full text, stratum 2022-2024|photocatalysis",data/tables/sample100_coded_20261122.csv
+stratum_N[2025-2027|other],126,frame records in stratum 2025-2027|other,data/tables/wos_screening_20261122.csv
+stratum_main[2025-2027|other],18,"studies drawn into the main sample, stratum 2025-2027|other",data/tables/sample100_20261122.csv
+stratum_reserve[2025-2027|other],6,"reserves drawn, stratum 2025-2027|other",data/tables/sample100_20261122.csv
+stratum_read[2025-2027|other],18,"drawn studies obtained and read, stratum 2025-2027|other",data/tables/sample100_coded_20261122.csv
+stratum_eligible[2025-2027|other],18,"studies eligible on full text, stratum 2025-2027|other",data/tables/sample100_coded_20261122.csv
+stratum_N[2025-2027|persulfate],54,frame records in stratum 2025-2027|persulfate,data/tables/wos_screening_20261122.csv
+stratum_main[2025-2027|persulfate],8,"studies drawn into the main sample, stratum 2025-2027|persulfate",data/tables/sample100_20261122.csv
+stratum_reserve[2025-2027|persulfate],2,"reserves drawn, stratum 2025-2027|persulfate",data/tables/sample100_20261122.csv
+stratum_read[2025-2027|persulfate],8,"drawn studies obtained and read, stratum 2025-2027|persulfate",data/tables/sample100_coded_20261122.csv
+stratum_eligible[2025-2027|persulfate],7,"studies eligible on full text, stratum 2025-2027|persulfate",data/tables/sample100_coded_20261122.csv
+stratum_N[2025-2027|photocatalysis],135,frame records in stratum 2025-2027|photocatalysis,data/tables/wos_screening_20261122.csv
+stratum_main[2025-2027|photocatalysis],20,"studies drawn into the main sample, stratum 2025-2027|photocatalysis",data/tables/sample100_20261122.csv
+stratum_reserve[2025-2027|photocatalysis],6,"reserves drawn, stratum 2025-2027|photocatalysis",data/tables/sample100_20261122.csv
+stratum_read[2025-2027|photocatalysis],19,"drawn studies obtained and read, stratum 2025-2027|photocatalysis",data/tables/sample100_coded_20261122.csv
+stratum_eligible[2025-2027|photocatalysis],19,"studies eligible on full text, stratum 2025-2027|photocatalysis",data/tables/sample100_coded_20261122.csv
+si_files_partial,3,SI files of the coded studies read only in part (records files_read),data/coded_studies/records*/*.json
+comp_eligible[<=2021],187,eligible: records in <=2021,"wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_eligible_pct[<=2021],26,eligible: percent in <=2021 (printed rounded),computed from the count
+comp_eligible[2022-2024],207,eligible: records in 2022-2024,"wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_eligible_pct[2022-2024],28,eligible: percent in 2022-2024 (printed rounded),computed from the count
+comp_eligible[2025-2027],339,eligible: records in 2025-2027,"wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_eligible_pct[2025-2027],46,eligible: percent in 2025-2027 (printed rounded),computed from the count
+comp_eligible[persulfate],113,eligible: records in persulfate,"wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_eligible_pct[persulfate],15,eligible: percent in persulfate (printed rounded),computed from the count
+comp_eligible[photocatalysis],322,eligible: records in photocatalysis,"wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_eligible_pct[photocatalysis],44,eligible: percent in photocatalysis (printed rounded),computed from the count
+comp_eligible[other],298,eligible: records in other,"wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_eligible_pct[other],41,eligible: percent in other (printed rounded),computed from the count
+comp_eligible[four_journals],76,"eligible: records in four_journals (Water Research, ES&T, J. Hazard. Mater., Chem. Eng. J.)","wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_eligible_pct[four_journals],10,eligible: percent in four_journals (printed rounded),computed from the count
+comp_coded53[<=2021],12,coded studies: records in <=2021,"wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_coded53_pct[<=2021],23,coded studies: percent in <=2021 (printed rounded),computed from the count
+comp_coded53[2022-2024],13,coded studies: records in 2022-2024,"wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_coded53_pct[2022-2024],25,coded studies: percent in 2022-2024 (printed rounded),computed from the count
+comp_coded53[2025-2027],27,coded studies: records in 2025-2027,"wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_coded53_pct[2025-2027],52,coded studies: percent in 2025-2027 (printed rounded),computed from the count
+comp_coded53[persulfate],22,coded studies: records in persulfate,"wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_coded53_pct[persulfate],42,coded studies: percent in persulfate (printed rounded),computed from the count
+comp_coded53[photocatalysis],16,coded studies: records in photocatalysis,"wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_coded53_pct[photocatalysis],31,coded studies: percent in photocatalysis (printed rounded),computed from the count
+comp_coded53[other],14,coded studies: records in other,"wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_coded53_pct[other],27,coded studies: percent in other (printed rounded),computed from the count
+comp_coded53[four_journals],13,"coded studies: records in four_journals (Water Research, ES&T, J. Hazard. Mater., Chem. Eng. J.)","wos_screening_20261122.csv; coded studies: library catalog year and journal, record A3"
+comp_coded53_pct[four_journals],25,coded studies: percent in four_journals (printed rounded),computed from the count
+abstract_toc_cod[no],532,eligible abstracts coded no on toc_cod,data/tables/abstract_six_checks_734_20261122.csv
+abstract_toc_cod[yes],170,eligible abstracts coded yes on toc_cod,data/tables/abstract_six_checks_734_20261122.csv
+abstract_toc_cod[unclear],31,eligible abstracts coded unclear on toc_cod,data/tables/abstract_six_checks_734_20261122.csv
+abstract_products[no],605,eligible abstracts coded no on products,data/tables/abstract_six_checks_734_20261122.csv
+abstract_products[unclear],40,eligible abstracts coded unclear on products,data/tables/abstract_six_checks_734_20261122.csv
+abstract_products[yes],88,eligible abstracts coded yes on products,data/tables/abstract_six_checks_734_20261122.csv
+abstract_toxicity_bioassay[no],661,eligible abstracts coded no on toxicity_bioassay,data/tables/abstract_six_checks_734_20261122.csv
+abstract_toxicity_bioassay[yes],44,eligible abstracts coded yes on toxicity_bioassay,data/tables/abstract_six_checks_734_20261122.csv
+abstract_toxicity_bioassay[unclear],28,eligible abstracts coded unclear on toxicity_bioassay,data/tables/abstract_six_checks_734_20261122.csv
+abstract_real_water[no],559,eligible abstracts coded no on real_water,data/tables/abstract_six_checks_734_20261122.csv
+abstract_real_water[yes],104,eligible abstracts coded yes on real_water,data/tables/abstract_six_checks_734_20261122.csv
+abstract_real_water[unclear],70,eligible abstracts coded unclear on real_water,data/tables/abstract_six_checks_734_20261122.csv
+abstract_byproducts_concern[no],714,eligible abstracts coded no on byproducts_concern,data/tables/abstract_six_checks_734_20261122.csv
+abstract_byproducts_concern[yes],13,eligible abstracts coded yes on byproducts_concern,data/tables/abstract_six_checks_734_20261122.csv
+abstract_byproducts_concern[unclear],6,eligible abstracts coded unclear on byproducts_concern,data/tables/abstract_six_checks_734_20261122.csv
+abstract_metal_leaching[no],521,eligible abstracts coded no on metal_leaching,data/tables/abstract_six_checks_734_20261122.csv
+abstract_metal_leaching[not_applicable],191,eligible abstracts coded not_applicable on metal_leaching,data/tables/abstract_six_checks_734_20261122.csv
+abstract_metal_leaching[yes],17,eligible abstracts coded yes on metal_leaching,data/tables/abstract_six_checks_734_20261122.csv
+abstract_metal_leaching[unclear],4,eligible abstracts coded unclear on metal_leaching,data/tables/abstract_six_checks_734_20261122.csv
+abstract_treatment_claim[yes],650,eligible abstracts coded yes on treatment_claim,data/tables/abstract_six_checks_734_20261122.csv
+abstract_treatment_claim[no],47,eligible abstracts coded no on treatment_claim,data/tables/abstract_six_checks_734_20261122.csv
+abstract_treatment_claim[unclear],36,eligible abstracts coded unclear on treatment_claim,data/tables/abstract_six_checks_734_20261122.csv
+pilot_reread_all_papers,9,"papers re-read, protocol set plus the added paper",data/pilot/second_reader_compare.json
+pilot_reread_all_agree,53,"coded items agreeing, all re-read papers",data/pilot/second_reader_compare.json
+pilot_reread_all_items,57,"coded items compared, all re-read papers",data/pilot/second_reader_compare.json
+further_sources,11,sources read in the first pass for citation checks only,data/tables/recode_counts_20261122.csv (papers_read minus studies_coded)
+roster_n,131,"sources in the roster, all read in full",data/tables/review_source_roster_20261122.csv
+roster_cited,107,roster sources cited in the main text,data/tables/review_source_roster_20261122.csv
+roster_own,6,roster sources by the authors' group,data/tables/review_source_roster_20261122.csv
+roster_si,47,roster sources with an SI file available to us,data/tables/review_source_roster_20261122.csv
+roster_own_coded,4,coded studies by the authors' group (A9),data/tables/review_source_roster_20261122.csv
+roster_role[AOP chemistry and evaluation],25,roster sources with role AOP chemistry and evaluation,data/tables/review_source_roster_20261122.csv
+roster_role[AI application to an AOP],54,roster sources with role AI application to an AOP,data/tables/review_source_roster_20261122.csv
+roster_role[Review of AI in AOPs],11,roster sources with role Review of AI in AOPs,data/tables/review_source_roster_20261122.csv
+roster_role[Validation in water-treatment machine learning],2,roster sources with role Validation in water-treatment machine learning,data/tables/review_source_roster_20261122.csv
+roster_role[Extraction and evidence-synthesis method],7,roster sources with role Extraction and evidence-synthesis method,data/tables/review_source_roster_20261122.csv
+roster_role[Prediction of transformation products and toxicity],4,roster sources with role Prediction of transformation products and toxicity,data/tables/review_source_roster_20261122.csv
+roster_role[Machine-learning practice],5,roster sources with role Machine-learning practice,data/tables/review_source_roster_20261122.csv
+roster_role[Machine learning for reaction kinetics],3,roster sources with role Machine learning for reaction kinetics,data/tables/review_source_roster_20261122.csv
+roster_role[AI method outside AOPs],13,roster sources with role AI method outside AOPs,data/tables/review_source_roster_20261122.csv
+roster_role[Regulation],1,roster sources with role Regulation,data/tables/review_source_roster_20261122.csv
+roster_role[Machine learning in adjacent water treatment],6,roster sources with role Machine learning in adjacent water treatment,data/tables/review_source_roster_20261122.csv
+pilot_reserve_used,1,reserves used in the analysis set,data/tables/pms531_pilot30_20261122_coded.csv
+pilot_no_degradation,2,papers with own experiments but no degradation run,data/tables/pms531_pilot30_20261122_coded.csv
+pilot_toc_only,11,"papers reporting TOC itself (not only DOC, COD or unspecified)",data/tables/pms531_pilot30_20261122_coded.csv
+pilot_two_or_more,4,papers reporting carbon removal for two or more conditions,data/tables/pms531_pilot30_20261122_coded.csv
+pilot_choice_excl_control,3,choice sets left when system controls are not counted,data/tables/pms531_pilot30_20261122_coded.csv
+pilot_choice_excl_control_matrix,2,choice sets left when system controls and water-matrix changes are not counted,data/tables/pms531_pilot30_20261122_coded.csv
+pilot_any_min_pct,43,"papers reporting any carbon measure, percent of 30 (printed rounded)",data/tables/pms531_pilot30_20261122_coded.csv
+pilot_any_min_ci_low,27.4,"same, Wilson 95% interval, low (%)",data/tables/pms531_pilot30_20261122_coded.csv
+pilot_any_min_ci_high,60.8,"same, Wilson 95% interval, high (%)",data/tables/pms531_pilot30_20261122_coded.csv
+pilot_toc_pct,36.7,"papers reporting TOC itself, percent of 30",data/tables/pms531_pilot30_20261122_coded.csv
+pilot_toc_ci_low,21.9,"same, Wilson 95% interval, low (%)",data/tables/pms531_pilot30_20261122_coded.csv
+pilot_toc_ci_high,54.5,"same, Wilson 95% interval, high (%)",data/tables/pms531_pilot30_20261122_coded.csv
+meta_toc_pct,58.6,"papers of the meta-analysis with a TOC removal value, 311 of 531 (%)",manuscript_sources/factsheet (doi 10.1016/j.jhazmat.2026.142422: 311 studies with TOC; 531 studies)
+pairs_n,11,coded studies and kinetics-context sources reporting both a parent (or color) and a TOC or COD removal,manuscript_sources/endpoint_pairs.json
+census_claimants,39,"census studies that claim treatment (sample100 estimates, census_n)",data/tables/sample100_estimates_10strata_20261207.csv
+census_ft_eligible,44,census studies meeting the screening criteria on their full texts (judged 12-02),data/tables/census_fulltext_eligibility_20261202.csv
+census_ft_none_pct,49.1,"none of the six, all eligible, census without the study not eligible on full text (population_pct)",data/tables/census_fulltext_sensitivity_20261202.csv (scripts/sample100_20261122/census_fulltext_check_20261202.py)
+census_ft_none_ci_low,40.6,"none of the six, all eligible, census without the study not eligible on full text (pop_ci_low)",data/tables/census_fulltext_sensitivity_20261202.csv (scripts/sample100_20261122/census_fulltext_check_20261202.py)
+census_ft_none_ci_high,57.7,"none of the six, all eligible, census without the study not eligible on full text (pop_ci_high)",data/tables/census_fulltext_sensitivity_20261202.csv (scripts/sample100_20261122/census_fulltext_check_20261202.py)
+census_ft_max_shift,0.1,largest change of a Table S7 field estimate or interval limit when the census study not eligible on full text is left out (points),data/tables/census_fulltext_sensitivity_20261202.csv (scripts/sample100_20261122/census_fulltext_check_20261202.py)
+pairs_n_original,10,"of these, found by the search of the original layer (11-22)",manuscript_sources/endpoint_pairs.json
+pairs_added,1,"of these, found among the coded studies outside the original layer (12-02)",manuscript_sources/endpoint_pairs.json
+coded_outside_search,10,coded studies outside the search of the original layer: those added in revision and the methods comparator [7],data/tables/review_source_roster_20261122.csv
+pairs_near_complete,6,studies with both endpoints for the same target and system whose parent removal is 95% or more for every target (Table 2 data),figures/supporting/data/fig2a_endpoint_pairs_same_solution.csv
+pairs_same_solution,7,"of these, both endpoints for the same target and water",manuscript_sources/endpoint_pairs.json
+pairs_same_run,4,"of those, both under the same stated conditions (same_conditions yes)",manuscript_sources/endpoint_pairs.json
+pairs_run_unclear,3,"of those, the carbon run not described",manuscript_sources/endpoint_pairs.json
+halide_bromide,3,"studies with a halide in the test water, group bromide",data/tables/halide_sources_20261201.csv (scripts/checks/halide_sources_20261201.py)
+halide_chloride_deliberate,10,"studies with a halide in the test water, group chloride_deliberate",data/tables/halide_sources_20261201.csv (scripts/checks/halide_sources_20261201.py)
+halide_chloride_ph_only,11,"studies with a halide in the test water, group chloride_ph_only",data/tables/halide_sources_20261201.csv (scripts/checks/halide_sources_20261201.py)
+halide_compiled_only,2,"studies with a halide in the test water, group compiled_only",data/tables/halide_sources_20261201.csv (scripts/checks/halide_sources_20261201.py)
+halide_catalyst_only,1,"studies with a halide in the test water, group catalyst_only",data/tables/halide_sources_20261201.csv (scripts/checks/halide_sources_20261201.py)
+halide_own_deliberate,13,"bromide, or chloride added on purpose or native to a real water, in the authors' own test water",data/tables/halide_sources_20261201.csv
+halide_own_water,25,studies with a halide in the water of their own experiments (all groups but compiled data only),data/tables/halide_sources_20261201.csv
+leach_dissolved,4,studies measuring leaching as a dissolved concentration,data/coded_studies/env_records (H6)
+read53_none_of_six,29,"of the coded studies, studies reporting none of the six checks",figures/data/fig4_left_in_water.csv
+claim_own_none,16,claimants modeling own data with none of the six checks,figures/data/fig4_left_in_water.csv
+claim_own_n,32,claimants modeling own data,figures/data/fig4_left_in_water.csv
+claim_lit_none,10,claimants modeling literature data with none of the six checks,figures/data/fig4_left_in_water.csv
+claim_lit_n,13,claimants modeling literature data,figures/data/fig4_left_in_water.csv
+fig4a_oxidant_partial,8,coded studies that added a quencher before analysis and did not measure the residual oxidant,figures/data/fig4_left_in_water.csv
+fig4a_energy_indirect,25,coded studies giving applied power or current only,figures/data/fig4_left_in_water.csv
+fig4a_products_indirect,3,coded studies that predicted transformation products only,figures/data/fig4_left_in_water.csv
+leach_limit_wt,1,studies comparing leaching with a named limit from weight percentages only,data/coded_studies/env_records (H6)
+leach_limit_dissolved,3,studies comparing a dissolved concentration with a named limit (Figure S2c),data/coded_studies/env_records (H6)
+quotes_r1_other_records,11,round 1 records of sources that are not coded studies (read with the same scheme),data/coded_studies/check_report.json
+pilot_borderline_if_counted,4,choice-set papers if the borderline batch-and-flow paper were counted (sensitivity),data/pilot/adjudication.md
+pilot_drawn,40,"papers drawn in the pilot (30 main, then reserves in draw order)",protocols/pms531_pilot30_protocol_20261122.md
+pilot_reserves,10,reserves drawn in the pilot,protocols/pms531_pilot30_protocol_20261122.md
+pilot_gate,4,choice-set papers needed to read all 531,protocols/pms531_pilot30_protocol_20261122.md
+pilot_random_extra,5,papers re-read at random besides the choice-set papers,protocols/pms531_pilot30_protocol_20261122.md
+seed_pilot,20261122,seed of the pilot draw (Python random.Random),protocols/pms531_pilot30_protocol_20261122.md
+seed_pilot_reread,20261123,seed of the pilot re-read draw,protocols/pms531_pilot30_protocol_20261122.md
+seed_sample,20261122,seed of the stratified draw (numpy default_rng),protocols/sample100_protocol_20261122.md
+seed_reread,2026112215,seed of the sample re-read draw,protocols/sample100_scheme_20261122.md
+seed_uncertain,2026120124,seed of the draw of the uncertain records (Python random.Random),protocols/groupB_reading_20261201.md
+boot_reps,2000,bootstrap replicates,protocols/sample100_scheme_20261122.md
+quote_max_words,50,maximum words in a quote,protocols/recode_coding_scheme_20261122.md
+slice_max_chars,6000,maximum characters in a reading slice,SKILL.md
+coded53_in_wos,48,"of the coded studies, records in the 3,908",data/tables/wos_screening_20261122.csv
+coded53_wos_include,45,"of those, screened include",data/tables/wos_screening_20261122.csv
+coded53_wos_uncertain,3,"of those, screened uncertain",data/tables/wos_screening_20261122.csv
+wos_with_doi,3882,records with a DOI,data/tables/wos_screening_20261122.csv
+sample_vor,95,sample studies read in the version of record,data/tables/sample100_coded_20261122.csv
+sample_si_missing,0,sample studies with a listed SI not obtained,data/tables/sample100_coded_20261122.csv
+abs_rel_n,74,abstracts read a second time (random 10%),data/abstract_codes/reliability.json
+abs_rel_agree_min,70,"abstracts coded identically, lowest across the six checks",data/abstract_codes/reliability.json
+abs_rel_agree_max,74,"abstracts coded identically, highest across the six checks",data/abstract_codes/reliability.json
+abs_rel_kappa_min,0.83,"Cohen's kappa, lowest across the six checks",data/abstract_codes/reliability.json
+abs_rel_kappa_max,1.00,"Cohen's kappa, highest across the six checks",data/abstract_codes/reliability.json
+abs_author_n,40,abstracts whose model codes the authors checked,data/human_second_reader/abstract_check_40_20261122_owner.csv
+abs_author_yes_stratum,20,"of these, drawn among abstracts with at least one check coded yes",data/human_second_reader/abstract_check_40_20261122_owner.csv
+abs_author_no_stratum,20,"of these, drawn among abstracts with no check coded yes",data/human_second_reader/abstract_check_40_20261122_owner.csv
+abs_author_items,9,"codes checked per abstract (six checks, solid, treatment claim, environmental claims)",data/human_second_reader/abstract_check_40_20261122_owner.csv
+abs_author_correct,360,codes the authors judged correct,data/human_second_reader/abstract_check_40_20261122_owner.csv
+abs_author_codes,360,codes checked in all,data/human_second_reader/abstract_check_40_20261122_owner.csv
+seed_abs_owner,4040,seed of the draw of the 40 abstracts,data/tables/abstract_six_checks_734_20261122.md
+pilot_rank_units,7,catalysts in the largest choice set (rate constant and TOC at 60 min),data/tables/pms531_pilot30_20261122.md
+pilot_rank_rho,0.964,Spearman rank correlation of the two orders in that set,data/tables/pms531_pilot30_20261122.md
+coded53_not_eligible,7,"of the coded studies, those not among the eligible records (not in the 3,908, or screened uncertain)",data/tables/wos_screening_20261122.csv
+model_target_loss,39,"of the coded studies, studies modeling the loss of a target (parent compound, color, or rate constant)",figures/data/fig2_endpoint_gap.csv
+model_tocod,6,"of the coded studies, studies whose modeled endpoints include TOC, COD or a bulk measure (Figure 2a)",figures/data/fig2_endpoint_gap.csv
+model_tocod_no_target,6,"of these, studies that do not also model a target loss (Figure 2a row)",figures/data/fig2_endpoint_gap.csv
+pairs_same_solution_toc,5,"of the studies with both endpoints for the same target and water, those measuring TOC",manuscript_sources/endpoint_pairs.json
+pairs_same_solution_cod,2,"of the studies with both endpoints for the same target and water, those measuring COD",manuscript_sources/endpoint_pairs.json
+pairs_not_same_solution,4,"of the studies reporting both endpoints, those not for the same target and water (tiers B and C)",manuscript_sources/endpoint_pairs.json
+pairs_other_matrix,2,"of those, TOC or COD measured only in a real wastewater, not in the parent-compound solution (tier B)",manuscript_sources/endpoint_pairs.json
+pairs_lumped,2,"of those, the parent measure a lumped class or a minor constituent of a real wastewater (tier C)",manuscript_sources/endpoint_pairs.json
+products_tentative_ms,6,"studies identifying products tentatively from mass spectra, without standards (H8 tentative_ms; Figure 4a, partial)",figures/data/fig4_left_in_water.csv
+realwater_wastewater,6,"studies using a real wastewater (A6 real_wastewater; Figure 4a, direct)",figures/data/fig4_left_in_water.csv
+realwater_spiked,6,"studies using a real water dosed with the target and no real wastewater (Figure 4a, partial)",figures/data/fig4_left_in_water.csv
+pilot_top_tie,1,choice-set papers in which the first choice by parent removal shared first place by carbon removal,data/tables/pms531_pilot30_20261122_coded.csv
+oxyhalide_modeled,1,coded studies whose modeled endpoint is chlorate or perchlorate (record C1),"data/coded_studies/coded_studies.csv (C1), read by Claude 2026-12-01"
+leach_sacrificial_not_measured,3,studies with sacrificial iron or steel electrodes in which dissolved metal was not measured (H6 value; electrodes read in the records),"data/coded_studies/env_records (H6), read by Claude 2026-12-01"

@@ -1,0 +1,18 @@
+{
+ "id": "A043",
+ "doi": "10.1016/j.surfin.2026.109003",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "4ff4274788d3ca2cb179c3bb1ba04f6ae056017b0be52664d84300cc7edfb22c",
+   "slices_total": 25
+  },
+  {
+   "label": "si1",
+   "sha256": "e1fd322b4b3f6f88c977aa78c261fb42c8a7e51646253a119e49e9f61c7992f0",
+   "slices_total": 5
+  }
+ ],
+ "paired_sets": []
+}

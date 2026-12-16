@@ -1,0 +1,18 @@
+{
+ "id": "A149",
+ "doi": "10.1021/acs.langmuir.6c01840",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "7bf800413491a5777959aae15240c8a45e3017800b38a4fd56e83903d12c4a27",
+   "slices_total": 14
+  },
+  {
+   "label": "si1",
+   "sha256": "cb663e25c1aacf6f0c4155850e08812ce83c9ef3eeccd6e6d31700c3f80032c7",
+   "slices_total": 9
+  }
+ ],
+ "paired_sets": []
+}

@@ -1,0 +1,15 @@
+domain,outcome,census_k,census_n,population_pct,pop_ci_low,pop_ci_high
+all,TOC or COD,11,44,34.1,26.6,42.6
+all,Products identified,7,44,21.9,15.4,30.2
+all,Toxicity bioassay,3,44,14.8,9.7,22.0
+all,Real water,9,44,24.9,18.1,33.2
+all,By-products of concern,0,44,3.1,1.1,8.3
+all,Metal leaching,4,44,8.0,4.6,13.4
+all,None of the six,27,44,49.1,40.6,57.7
+claims treatment,TOC or COD,10,39,31.2,23.2,40.5
+claims treatment,Products identified,5,39,16.4,10.3,25.2
+claims treatment,Toxicity bioassay,2,39,9.7,5.3,17.1
+claims treatment,Real water,6,39,21.0,14.0,30.2
+claims treatment,By-products of concern,0,39,2.6,0.8,8.6
+claims treatment,Metal leaching,3,39,3.7,1.5,8.8
+claims treatment,None of the six,25,39,54.8,45.2,64.1

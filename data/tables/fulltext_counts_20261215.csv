@@ -1,0 +1,11 @@
+name,value,definition
+ft_total,321,"full texts examined, the five batches together without double counting (data/tables/fulltext_list_20261215.csv)"
+ft_detail,52,"coded studies, examined in detail (headline_the53_20261214.csv)"
+ft_sampled,108,"records drawn for the field estimate, obtained and examined: main sample and uncertain records"
+ft_sample,95,"main sample, obtained and examined (sample100_coded_20261122.csv)"
+ft_uncertain,13,"uncertain records drawn, obtained and examined (uncertain15_coded_20261207.csv)"
+ft_endpoint,161,further eligible records of the search examined for the endpoint comparison (steps 2a and 2b)
+ft_endpoint_open,39,"of these, open access (data/endpoint_comparison/step2/records)"
+ft_endpoint_closed,122,"of these, not open access (data/endpoint_comparison/step2b/records)"
+ft_eligible,147,judged eligible on the full text; the endpoint batches were screened on abstracts only
+ft_outside_search,4,coded studies not among the records of the search

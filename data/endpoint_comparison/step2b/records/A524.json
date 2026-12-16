@@ -1,0 +1,211 @@
+{
+ "id": "A524",
+ "doi": "10.1016/j.seppur.2024.127431",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "bb64a2bb487c96ab65d869b608c7092d7c20520e93999e985e59df3a523c1bc0",
+   "slices_total": 16
+  },
+  {
+   "label": "si1",
+   "sha256": "47a39a9a89bf923a72c45230b28e53ef1719bacaf7dc98c2e1ba10d0f3374eac",
+   "slices_total": 20
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Oxygen injection methods W-O2 / A-O2 / N-O2 / M-O2: decolorization (Fig. 3a) and TOC removal (text 3.4, Fig. 7a)",
+   "varied": "oxygen injection method in the LGDP reactor: none, aeration disk only, needle at the anode only, needle + aeration disk",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "W-O2 (without oxygen)",
+     "settings": "LGDP without oxygen injection; input voltage 550 V, initial conductivity 2.62 mS/cm (2.0 g/L KCl), BV16 20 mg/L, 200 mL, room temperature 25 ± 2 °C",
+     "parent_value": 28,
+     "parent_unit": "% decolorization at 10 min (about; read from Fig. 3a)",
+     "carbon_value": 9.55,
+     "carbon_unit": "% TOC removal at 10 min (inset bar label printed in main Fig. 7a; the text [p8.11] gives 23.77 % for this device)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "A-O2 (oxygen aeration disk only)",
+     "settings": "oxygen through the bottom aeration disk only, oxygen flow rate 0.1 L/min; input voltage 550 V, initial conductivity 2.62 mS/cm (2.0 g/L KCl), BV16 20 mg/L, 200 mL, room temperature 25 ± 2 °C",
+     "parent_value": 34,
+     "parent_unit": "% decolorization at 10 min (about; read from Fig. 3a)",
+     "carbon_value": 17.93,
+     "carbon_unit": "% TOC removal at 10 min (inset bar label printed in main Fig. 7a; the text [p8.11] gives 15.39 % for this device)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "N-O2 (oxygen needle only)",
+     "settings": "oxygen through the microporous needle at the anode only, oxygen flow rate 0.1 L/min; input voltage 550 V, initial conductivity 2.62 mS/cm (2.0 g/L KCl), BV16 20 mg/L, 200 mL, room temperature 25 ± 2 °C",
+     "parent_value": 97,
+     "parent_unit": "% decolorization at 10 min (about; read from Fig. 3a)",
+     "carbon_value": 22.92,
+     "carbon_unit": "% TOC removal at 10 min (inset bar label printed in main Fig. 7a; the text [p8.11] gives 10.4 % for this device)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "M-O2 (multistage oxygen: needle + aeration disk)",
+     "settings": "oxygen through needle and aeration disk, equal flow in both, oxygen flow rate 0.1 L/min; input voltage 550 V, initial conductivity 2.62 mS/cm (2.0 g/L KCl), BV16 20 mg/L, 200 mL, room temperature 25 ± 2 °C",
+     "parent_value": 97,
+     "parent_unit": "% decolorization at 10 min (about; read from Fig. 3a; text [p4.11] for the 550 V M-O2 runs: 'more than 97.39 % within 10 min')",
+     "carbon_value": 33.32,
+     "carbon_unit": "% TOC removal at 10 min (text; Fig. 7a inset labels 33.32 %)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Oxygen injection methods W-O2 / A-O2 / N-O2 / M-O2: pseudo-first-order k of decolorization (Fig. 3a inset, SI Fig. S8) and TOC removal at 10 min (text 3.4)",
+   "varied": "oxygen injection method in the LGDP reactor: none, aeration disk only, needle at the anode only, needle + aeration disk",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "rate_constant"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "W-O2 (without oxygen)",
+     "settings": "LGDP without oxygen injection; input voltage 550 V, initial conductivity 2.62 mS/cm (2.0 g/L KCl), BV16 20 mg/L, 200 mL, room temperature 25 ± 2 °C",
+     "parent_value": 0.03,
+     "parent_unit": "min-1, pseudo-first-order k of decolorization (absorbance at 549 nm)",
+     "carbon_value": 9.55,
+     "carbon_unit": "% TOC removal at 10 min (inset bar label printed in main Fig. 7a; the text [p8.11] gives 23.77 % for this device)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.79]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "A-O2 (oxygen aeration disk only)",
+     "settings": "oxygen through the bottom aeration disk only, oxygen flow rate 0.1 L/min; input voltage 550 V, initial conductivity 2.62 mS/cm (2.0 g/L KCl), BV16 20 mg/L, 200 mL, room temperature 25 ± 2 °C",
+     "parent_value": 0.04,
+     "parent_unit": "min-1, pseudo-first-order k of decolorization (absorbance at 549 nm)",
+     "carbon_value": 17.93,
+     "carbon_unit": "% TOC removal at 10 min (inset bar label printed in main Fig. 7a; the text [p8.11] gives 15.39 % for this device)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.79]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "N-O2 (oxygen needle only)",
+     "settings": "oxygen through the microporous needle at the anode only, oxygen flow rate 0.1 L/min; input voltage 550 V, initial conductivity 2.62 mS/cm (2.0 g/L KCl), BV16 20 mg/L, 200 mL, room temperature 25 ± 2 °C",
+     "parent_value": 0.33,
+     "parent_unit": "min-1, pseudo-first-order k of decolorization (absorbance at 549 nm)",
+     "carbon_value": 22.92,
+     "carbon_unit": "% TOC removal at 10 min (inset bar label printed in main Fig. 7a; the text [p8.11] gives 10.4 % for this device)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.79]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "M-O2 (multistage oxygen: needle + aeration disk)",
+     "settings": "oxygen through needle and aeration disk, equal flow in both, oxygen flow rate 0.1 L/min; input voltage 550 V, initial conductivity 2.62 mS/cm (2.0 g/L KCl), BV16 20 mg/L, 200 mL, room temperature 25 ± 2 °C",
+     "parent_value": 0.56,
+     "parent_unit": "min-1, pseudo-first-order k of decolorization (absorbance at 549 nm)",
+     "carbon_value": 33.32,
+     "carbon_unit": "% TOC removal at 10 min (text; Fig. 7a inset labels 33.32 %)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.79]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

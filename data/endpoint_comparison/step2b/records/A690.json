@@ -1,0 +1,18 @@
+{
+ "id": "A690",
+ "doi": "10.1021/acs.est.0c05836",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "11ff797aefa6585a950c12d7f68445d0382bd65e09c542d37bd6fb7e547a5a51",
+   "slices_total": 12
+  },
+  {
+   "label": "si1",
+   "sha256": "6354b735e9a1c6cd63535bc52f2e7af30c76c4a08608810e1bec31b5ebb5e3cd",
+   "slices_total": 10
+  }
+ ],
+ "paired_sets": []
+}

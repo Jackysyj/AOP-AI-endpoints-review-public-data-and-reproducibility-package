@@ -1,0 +1,21 @@
+label,Current density [A/m2],Initial pH [],Time [min],coded_1,coded_2,coded_3,parent,parent_kind,carbon,parent_figure_read,carbon_figure_read
+run 1,100,10.36,90,0.000000,1.680000,0.000000,88.61,removal,52.89,False,False
+run 2,15.91,7,90,-1.681800,0.000000,0.000000,81.92,removal,8.26,False,False
+run 3,100,7,90,0.000000,0.000000,0.000000,88.34,removal,59.8,False,False
+run 4,100,7,90,0.000000,0.000000,0.000000,88.4,removal,62.81,False,False
+run 5,50,5,120,-1.000000,-1.000000,1.000000,88.39,removal,43.18,False,False
+run 6,100,7,90,0.000000,0.000000,0.000000,88.32,removal,62.81,False,False
+run 7,150,9,60,1.000000,1.000000,-1.000000,89.38,removal,62,False,False
+run 8,50,5,60,-1.000000,-1.000000,-1.000000,82.83,removal,44.63,False,False
+run 9,150,5,120,1.000000,-1.000000,1.000000,96.6,removal,77.69,False,False
+run 10,150,5,60,1.000000,-1.000000,-1.000000,90.06,removal,67.98,False,False
+run 11,100,7,39.55,0.000000,0.000000,-1.681667,82.91,removal,58.68,False,False
+run 12,184.09,7,90,1.681800,0.000000,0.000000,92.91,removal,59.71,False,False
+run 13,100,7,90,0.000000,0.000000,0.000000,88.36,removal,64.81,False,False
+run 14,100,3.64,90,0.000000,-1.680000,0.000000,88.79,removal,63.84,False,False
+run 15,50,9,60,-1.000000,1.000000,-1.000000,82.83,removal,28.72,False,False
+run 16,50,9,120,-1.000000,1.000000,1.000000,88.48,removal,40.29,False,False
+run 17,100,7,90,0.000000,0.000000,0.000000,88.34,removal,62.81,False,False
+run 18,100,7,140.45,0.000000,0.000000,1.681667,92.5,removal,69.42,False,False
+run 19,150,9,120,1.000000,1.000000,1.000000,92.77,removal,71.07,False,False
+run 20,100,7,90,0.000000,0.000000,0.000000,89.75,removal,62.81,False,False

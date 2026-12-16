@@ -1,0 +1,16 @@
+name,value,definition
+pilot_frame_papers,531,"PMS studies in the group's meta-analysis list (P001-P531), the sampling frame"
+pilot_sample_papers,30,"papers in the analysis set (30 main draws, P064 replaced by reserve 1)"
+pilot_any_mineralization,13,"papers reporting TOC, DOC, COD or unspecified mineralization for any condition"
+pilot_single_condition,9,"of those, papers reporting it for one condition only"
+pilot_choice_set,3,papers with a choice set: parent removal or rate and carbon removal for >=2 units differing in one design choice
+pilot_choice_set_pct,10,"choice-set papers, percent of 30 (printed rounded)"
+ci_pilot_choice_set_low,3.5,"choice-set papers, Wilson 95% interval, low (%)"
+ci_pilot_choice_set_high,25.6,"choice-set papers, Wilson 95% interval, high (%)"
+pilot_top_choice_changed,0,choice-set papers in which the first choice by parent removal was not first by carbon removal
+pilot_second_reader_papers,8,papers re-read independently as the protocol set (3 choice-set papers + 5 random)
+pilot_second_reader_agree,48,"coded items on which the two readers agreed, protocol set"
+pilot_second_reader_items,49,"coded items compared, protocol set"
+pilot_no_carbon_main,17,"papers with no TOC, DOC or COD value in the main text, whose SI was read in 2026-12"
+pilot_si_carbon_added,0,"of these, papers whose SI gives a TOC, DOC or COD value"
+pilot_choice_set_main_si,3,papers with a choice set on main text plus SI (gate: at least 4 of 30)

@@ -1,0 +1,17 @@
+name,value,definition
+ref_total,86,"studies tabulated in Table S1 of Farooq 2026 (10.1016/j.jenvman.2026.131436), read in full from its SI file (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)"
+doi_replaced,1,DOIs printed in Farooq Table S1 that resolve to another paper (Crossref) and were replaced by the DOI found by Crossref title search for the cited title (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)
+retrieved,69,"Farooq Table S1 studies among the 3,908 records of the rerun search (DOI match) (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)"
+retrieved_eligible,67,"of the retrieved, screened as eligible (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)"
+retrieved_uncertain,2,"of the retrieved, screened as uncertain (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)"
+missed,17,Farooq Table S1 studies not among the records; all published online before 22 November 2026 (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)
+missed_abstract,11,"of the missed, abstract found in OpenAlex or Semantic Scholar (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)"
+missed_block_absent,10,"of the missed with an abstract, title and abstract with no term of one of the three blocks of the query (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)"
+missed_absent_process,6,"of those, no term of the process block (AOP terms) (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)"
+missed_absent_ai,1,"of those, no term of the AI block (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)"
+missed_absent_water,3,"of those, no term of the water block (water, wastewater, aqueous, environmental, pollut*) (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)"
+missed_all_blocks,1,"of the missed with an abstract, terms of all three blocks in the title (published in Chemosphere in 2024) (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)"
+missed_title_only,6,"of the missed, no abstract in either source (title only) (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)"
+chem_2022,12,records of the search published in Chemosphere in 2022 (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)
+chem_2023,7,records of the search published in Chemosphere in 2023 (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)
+chem_from_2024,0,records of the search published in Chemosphere from 2024 (scripts/checks/farooq_recall_20261214/build_counts_recall_20261214.py)

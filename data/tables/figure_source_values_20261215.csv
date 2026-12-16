@@ -1,0 +1,16 @@
+panel,name,item,value,unit,doi,locator,read_from_figure,definition
+3b,k_oh,•OH,7.1e9,M-1 s-1,10.1021/acs.est.3c05153,[p5.2],,"second-order rate constant with acetaminophen, hydroxyl radical"
+3b,k_so4,SO4•−,1.3e9,M-1 s-1,10.1021/acs.est.3c05153,[p5.2],,"second-order rate constant with acetaminophen, sulfate radical"
+3b,k_1o2,1O2,3.4e5,M-1 s-1,10.1021/acs.est.3c05153,[p5.2],,"second-order rate constant with acetaminophen, singlet oxygen"
+3c,nonradical_early,Early period,35.0,%,10.1016/j.jhazmat.2026.142422,[p5.7],,"share of PMS studies reporting a nonradical pathway as dominant, 2019–2022 (n = 120)"
+3c,nonradical_recent,Recent period,46.0,%,10.1016/j.jhazmat.2026.142422,[p5.7],,"share of PMS studies reporting a nonradical pathway as dominant, 2023–2025 (n = 400)"
+3c,nonradical_sac,Single-atom,71.1,%,10.1016/j.jhazmat.2026.142422,[p1.18],,"share of PMS studies reporting a nonradical pathway as dominant, single-atom catalysts (n = 90 in the source's Figure 4, [p6.14])"
+3c,nonradical_oxide,Metal oxides,31.1,%,10.1016/j.jhazmat.2026.142422,[p6.3],,"share of PMS studies reporting a nonradical pathway as dominant, metal oxides (n = 119)"
+S3c,fe_cat1_cycle1,"Fe, catalyst 1",0.23,mg/L,10.1021/acs.est.6c04918,[p15.2],,"dissolved iron by ICP-MS in a naproxen reuse test, catalyst 1, cycle 1"
+S3c,fe_cat1_cycle2,"Fe, catalyst 1",0.022,mg/L,10.1021/acs.est.6c04918,[p15.2],,"dissolved iron by ICP-MS in a naproxen reuse test, catalyst 1, cycle 2"
+S3c,fe_cat2_cycle1,"Fe, catalyst 2",0.39,mg/L,10.1021/acs.est.6c04918,[p15.2],,"dissolved iron by ICP-MS in a naproxen reuse test, catalyst 2, cycle 1"
+S3c,fe_cat2_cycle2,"Fe, catalyst 2",0.14,mg/L,10.1021/acs.est.6c04918,[p15.2],,"dissolved iron by ICP-MS in a naproxen reuse test, catalyst 2, cycle 2"
+S3c,fe_limit,"Fe, cited limit",0.3,mg/L,10.1021/acs.est.6c04918,[p15.2],,limit for iron in surface water that the paper cites (GB 3838-2002)
+S3c,co_flow_start,"Co, flow reactor",0.41,mg/L,10.1038/s44221-026-00634-9,[p8.8],yes,"cobalt in the treated water of the flow-through reactor at the start (Figure 5h, estimate)"
+S3c,co_limit,"Co, cited limit",0.3,mg/L,10.1038/s44221-026-00634-9,[p7.8],,drinking-water guideline value that the paper cites for iron and cobalt
+S3c,zn_cycle5,"Zn, reuse test",2.81,mg/L,10.1016/j.envres.2020.109367,[p16.4],,"zinc released from ZnO, cycle 5, the highest of five reuse cycles; the cited limit is not printed"

@@ -1,0 +1,13 @@
+{
+ "id": "A046",
+ "doi": "10.1016/j.chemosphere.2021.132810",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "bb51ec0f578c0a0ad37956d9a1f7416c8468a663b3d6e09b58592932e2ec2078",
+   "slices_total": 14
+  }
+ ],
+ "paired_sets": []
+}

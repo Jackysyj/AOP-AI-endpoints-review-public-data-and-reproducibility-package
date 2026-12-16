@@ -1,0 +1,53 @@
+id,class,operating_factors,other_factors,reason,blind_class,near_tie_label,first_choice,given_up_pp
+M068,operating,"pH, current, H2O2 dose, time (designed runs)",,,operating,,no,3.0
+A015,operating,"pH, catalyst dose, temperature, H2O2 dose, shaking speed, time (designed runs)",,,operating,,yes,0.0
+A354,operating,catalyst preparation (five factors),,,operating,"operating: catalyst preparation (SrFexZr1-xO3-d, SI Table S3 rows)",no,9.6
+M005,operating,"temperature, O2 pressure, time, catalyst dose, pH (designed runs)",,,operating,operating: designed runs of five operating factors,no,7.6
+A555,operating,"pH, current density, retention time, NaCl dose (designed runs)",,,operating,,no,1.9
+M081,mixed,"catalyst loading, H2O2 dose, pH (designed runs)","initial concentration, set by dilution",,mixed,,yes,0.0
+A668,mixed,"catalyst dose, time, pH (designed runs)",initial dye concentration,"whole set classed: the designed factors include the initial dye concentration, so mixed; the near-tie label counted the two near-tied runs as operating because they also differ in pH",mixed,"operating: BBD runs Std 6 and Std 19 differ in pH (2 vs 7) and in initial dye concentration (52.5 vs 5 ppm): mixed, counted as operating because pH is an operating choice",no,9.8
+A731,mixed,"pH, irradiation time, catalyst dose (designed runs)",initial ciprofloxacin concentration,,mixed,,yes,0.0
+M013,operating,"H2O2, Fe(II), oxalic acid and persulfate doses (designed runs)",,,operating,,yes,0.0
+A267,mixed,with and without light,catalyst reuse cycle,"whole set classed: it varies light (with and without) as well as catalyst reuse, so mixed; the near-tie label looked at the near-tied conditions, which differ in reuse cycle only",mixed,"not: catalyst reuse cycle: all eight near-tie conditions are heterogeneous photo-Fenton, uses 1-9",no,7.8
+A315,operating,"current density, pH, time (designed runs)",,,operating,,yes,0.0
+M026,operating,Fe2+ dose,,,operating,,yes,0.0
+A405,operating,"catalyst dose, pH, irradiation time (designed runs)",,,operating,,no,4.8
+A308,operating,"oxidant system, Fe(II) and its dose, oxidant dose, pH",,,operating,,yes,0.0
+A375,operating,"flow, current density, NaCl dose (designed runs)",,,operating,"operating: CCD runs 7 and 8: flow, current density, NaCl",no,2.5
+A550,operating,activated-carbon type and dose,,,operating,operating: carbon type and dose,tied,1.0
+A663,mixed,"process (persulfate, Fe(II), solar light, combined)",season of the solar runs,,mixed,,yes,0.0
+A094,operating,current,,,operating,,no,5.5
+A135,mixed,"NaCl dose, current density (designed runs)",initial dye concentration,"whole set classed: the designed factors include the initial dye concentration, so mixed; the near-tie label looked at the current density of the two near-tied runs only",mixed,operating: current density 6.5 vs 12.38 mA cm-2 (CCD Tests 18 and 14),no,9.0
+A417,operating,"reaction time, activated-carbon type",,,operating,operating: reaction time and activated-carbon type,tied,3.0
+A082,operating,"pH, time, H2O2/COD and H2O2/Fe2+ ratios (designed runs)",,,operating,,yes,0.0
+A268,operating,"pH, H2O2 and Fe2+ doses",,,operating,,yes,0.0
+A295,operating,oxalate to Fe3+ ratio,,,operating,operating: oxalate/Fe3+ molar ratio R 9.4-10.2 (GA optimum runs),no,2.5
+A578,mixed,ozonation pH,leachate; radical scavenger added or not,,mixed,,yes,0.0
+A718,operating,nZVI dose with H2O2 at five times the nZVI dose,,,operating,operating: nZVI dose 60-190 mg/L,no,19.0
+A041,operating,H2O2 dose,,,operating,operating: H2O2 dose 200-700 mg/L,no,7.0
+S53_09321,operating,H2O2 dose,,,operating,,yes,0.0
+A172,operating,H2O2 dose (UV alone at 0),,,operating,operating: H2O2 dose 300 vs 400 mg/L,yes,0.0
+A275,operating,pH of the ozonation step,,,operating,,no,4.0
+A345,operating,"electrode, including the Fe loading of the anode",,,operating,"operating: electrode: Fe loading of the Fe-ZBC anode 100, 150, 200 mM",no,5.9
+A427,operating,catalyst dose,,,operating,,yes,0.0
+A478,operating,"current, with and without sepiolite",,,operating,,no,31.6
+A525,not,,initial dye concentration,,not,,yes,0.0
+A564,operating,metal ion added as activator,,"metal ions (15 uM) added as PMS activators; the chosen Fe3+ is part of the treatment system in the next set (Fe3+/DOM/PMS/solar) and is dosed into the real effluent, so a catalyst choice (rule section 2); 'added ions' among the factors that are not operating choices read as constituents of the water. Claude's first reading was undecided; settled from the record after the blind class (operating) was seen",operating,,yes,0.0
+M064,mixed,catalyst,quencher added or not,"whole set classed: it varies the catalyst as well as whether a quencher is added, so mixed; the near-tie label looked at the quencher",mixed,not: quencher added or not,tied,3.0
+M065,operating,ozone dose,,,operating,,yes,0.0
+M067,operating,"Fe2+ dose, with and without UV",,,operating,operating: Fe2+ dose with and without UV,no,7.2
+A141,not,,initial sulfamethazine concentration,,not,"not: initial SMT concentration 10, 30, 50 mg/L",yes,0.0
+A239,operating,"pretreatment before ultrafiltration (none, VUV, VUV with H2O2, chlorine or persulfate)",,,operating,operating: pretreatment oxidant: VUV/chlorine vs VUV/PS before UF,tied,2.4
+A274,operating,pH,,,operating,,no,5.0
+A446,not,,catalyst reuse cycle,,not,not: catalyst reuse cycles 1-4,tied,1.0
+A683,operating,catalyst,,,operating,,yes,0.0
+A524,operating,oxygen injection,,,operating,operating: oxygen injection method N-O2 vs M-O2,tied,5.2
+A530,operating,catalyst,,,operating,,yes,0.0
+M077,operating,catalyst,,,operating,,yes,0.0
+M086,operating,catalyst,,,operating,,yes,0.0
+A072,not,,initial dye concentration,,not,,yes,0.0
+A107,operating,PMS dose,,,operating,operating: PMS dose (L-PMS vs H-PMS),tied,13.7
+A113,not,,water matrix,,not,not: water matrix,yes,0.0
+A368,operating,"retention time, Fe3O4 dose, baffle angle",,,operating,,yes,0.0
+A477,not,,wastewater (three effluents treated alike),,not,,no,10.7
+A572,not,,catalyst reuse cycle,,not,,no,6.7

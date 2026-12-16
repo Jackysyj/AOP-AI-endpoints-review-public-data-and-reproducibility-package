@@ -1,0 +1,13 @@
+id,set,n,parent_type,carbon_type,solution,parent_best,carbon_best,same_choice,parent_best_tied_n,carbon_given_up_pp,carbon_at_parent_best_min,carbon_at_parent_best_max,spearman,first_choice_class
+A015,"CCD design runs (6 factors, 83 runs), SI Table S5",83,color,COD,real water or wastewater,run 51,run 51,True,1,0.0,88.0,88.0,0.921,yes
+A315,"CCD design runs, Table 8 (experimental columns)",20,color,COD,real water or wastewater,run 9,run 9,True,1,0.0,77.69,77.69,0.653,yes
+A354,"Table S3 (SI): experimental data sets for ANN training and testing, 64 rows",64,named_compound,TOC,synthetic solution of the target,Table S3 row 45; Table S3 row 55; Table S3 row 56; Table S3 row 60; Table S3 row 61; Table S3 row 62; Table S3 row 63; Table S3 row 64,Table S3 row 41,False,8,9.58,12.38,24.57,0.132,no
+A375,"CCD design runs (2^3 factorial + 4 centre-point repeats, 12 runs), Table 1",12,lumped_class,COD,synthetic solution of the target,run 8,run 7,False,1,2.47,57.77,57.77,0.972,no
+A405,"BBD design runs, Table 2 (17 runs), plus optimum validation run, Table 5",17,color,COD,real water or wastewater,Run 10,Run 11,False,1,4.78,85.65,85.65,0.337,no
+A555,"CCD design runs, Table 2 (31 runs)",31,color,COD,synthetic solution of the target,run 9,run 20,False,1,1.88,60.12,60.12,0.976,no
+A668,"BBD design runs, Table 5 (RSM-Experimental Results for Eosin Dye Degradation and COD Reduction)",29,color,COD,synthetic solution of the target,Std 19 (run order 26),Std 6 (run order 16),False,1,9.8,81.3,81.3,0.849,no
+A731,"Box-Behnken design runs (BBD-RSM), Table 2",29,named_compound,TOC,synthetic solution of the target,run 17,run 17,True,1,0.0,96.36,96.36,0.99,yes
+M005,"CWAO central composite rotatable design, 50 runs, Table S2 (SI)",50,named_compound,TOC,synthetic solution of the target,run 41,run 16; run 34,False,1,7.6,66.6,66.6,0.907,no
+M013,"4-factor central composite design, experiments 1-27, plus additional experiment 28a at optimal conditions, Table 1 (main)",28,rate_constant,TOC,synthetic solution of the target,"experiment 28a (additional experiment, optimal conditions)","experiment 28a (additional experiment, optimal conditions)",True,1,0.0,93.0,93.0,0.624,yes
+M068,"Table S2, complete 100-run dataset (Part A: 27-run CCD; Part B: 73 additional runs), electro-Fenton (EF) process",100,color,COD,spiked real water,Part B run 38 (EF),Part B run 45 (EF); Part B run 57 (EF),False,1,3.0,90.0,90.0,0.979,no
+M081,"CCD design runs, Table 1 (30 runs), visible-light BTNs/H2O2 photocatalysis",30,lumped_class,COD,real water or wastewater,Run 17,Run 17,True,1,0.0,93.27,93.27,0.978,yes

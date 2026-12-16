@@ -1,0 +1,18 @@
+{
+ "id": "A081",
+ "doi": "10.1002/cem.3434",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "8d15d073fe360c30fc4183f6153eb25af42afdaefb7e9f8f2c84d7b55b981868",
+   "slices_total": 15
+  },
+  {
+   "label": "si1",
+   "sha256": "286ec42618cee2004ec5511f6f22e7bda0117330a2f8c6e7f488c8024f538878",
+   "slices_total": 4
+  }
+ ],
+ "paired_sets": []
+}

@@ -1,0 +1,15 @@
+check,item,studies,entries,agree,disagree,cannot_verify,agree_pct
+full,W1,24,36,34,0,2,94.4
+full,W2,24,36,36,0,0,100.0
+full,W3.material,23,34,34,0,0,100.0
+full,W3.pollutant,21,30,29,0,1,96.7
+full,W3.scale,14,20,20,0,0,100.0
+full,W3.water,14,19,19,0,0,100.0
+full,W4,13,19,19,0,0,100.0
+full,W5.pair,18,91,91,0,0,100.0
+full,W6,24,36,36,0,0,100.0
+targeted,W3.material,7,16,15,0,1,93.8
+targeted,W3.pollutant,7,9,8,0,1,88.9
+targeted,W3.scale,1,1,1,0,0,100.0
+targeted,W3.water,4,4,3,0,1,75.0
+targeted,W4,6,8,8,0,0,100.0

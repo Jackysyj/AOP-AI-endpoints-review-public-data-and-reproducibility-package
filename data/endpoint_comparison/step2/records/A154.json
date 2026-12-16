@@ -1,0 +1,13 @@
+{
+ "id": "A154",
+ "doi": "10.1016/j.mtnano.2026.100868",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "f59e428aaee22ae87b7eb8e5a597181026f5f0e1a1ca41a82a12c13f82ada3b0",
+   "slices_total": 16
+  }
+ ],
+ "paired_sets": []
+}

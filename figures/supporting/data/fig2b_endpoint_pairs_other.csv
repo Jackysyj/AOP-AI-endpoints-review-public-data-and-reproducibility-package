@@ -1,0 +1,8 @@
+label,doi,parent_pct,parent_condition,mineral_pct,metric,mineral_condition,locators
+Naproxen (ozonation),10.1007/s11356-021-17285-w,90,distilled water; 90 min,65,COD,industrial wastewater; 150 min,[p13.6]; [p12.4]
+AB113 dye,10.1016/j.envres.2020.109367,98.5,25 min (measured at the model optimum; 98.7 predicted),97.1,TOC,textile wastewater; 7 h,Table 6 [p16.1]; [p15.18]
+AB113 dye,10.1016/j.envres.2020.109367,98.5,25 min (measured at the model optimum; 98.7 predicted),96.6,COD,textile wastewater; 5 h,Table 6 [p16.1]; [p15.18]
+Total phenols,10.1007/s11270-026-09321-7,80,pistachio wastewater; 90 min,41,TOC,same samples,[p9.4]
+Total phenols,10.1007/s11270-026-09321-7,80,pistachio wastewater; 90 min,59.7,COD,same samples,[p9.4]
+Phenol (ZnO),10.5004/dwt.2017.21501,75,spent caustic,80,COD,model optimum,[p15.5]; [p12.12]
+Phenol (ZnO–Fe3O4),10.5004/dwt.2017.21501,87,spent caustic,88,COD,model optimum,[p15.5]; [p12.12]

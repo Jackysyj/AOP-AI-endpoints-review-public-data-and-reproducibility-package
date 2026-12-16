@@ -1,0 +1,157 @@
+doi,field,scheme_field,status,value,locator,october_status
+10.1021/acs.est.2c08771,aop_type,A3,reported,electrochemical,main [p1.11],reported
+10.1021/acs.est.2c08771,pollutant_name,A4,reported,multiple_heterogeneous;phenolic,main [p2.5] | main [p4.4],reported
+10.1021/acs.est.2c08771,catalyst_or_electrode,A5,reported,many_materials,main [p4.8] | si1 [p22.1],ambiguous
+10.1021/acs.est.2c08771,water_matrix,A6,reported,compiled_mixed,main [p2.5],ambiguous
+10.1021/acs.est.2c08771,data_basis,B1,reported,literature_compiled,main [p2.3],reported
+10.1021/acs.est.2c08771,model_family,B3,reported,linear_or_regularized;ann_mlp;tree_ensemble;kernel_or_gp;optimizer,main [p3.3] | main [p4.3],reported
+10.1021/acs.est.2c08771,model_task,B4,reported,predict;optimize_conditions;interpret,main [p2.3] | main [p3.7],reported
+10.1021/acs.est.2c08771,removal_percent,C2,not_reported_in_checked_text,,,not_reported_in_checked_text
+10.1021/acs.est.2c08771,apparent_rate_constant,C3,reported,"0.0068 s-1 (phenol); 0.0021 s-1 (2,4-DCP)",main [p8.3] | si1 [p15.1],reported
+10.1021/acs.est.2c08771,validation_scheme,D1,reported,random_split;k_fold_cv,main [p3.3] | main [p3.3],reported
+10.1021/acs.est.2c08771,external_or_experimental_validation,D3,reported,confirmation_at_optimum,main [p8.3] | main [p7.3] | main [p8.4],reported
+10.1021/acs.est.2c08771,reported_ros_or_mechanism,E1,reported,dft_or_computation,si1 [p3.2] | si1 [p14.1],not_reported_in_checked_text
+10.1016/j.jclepro.2018.05.267,aop_type,A3,reported,persulfate;electrochemical,main [p1.12],reported
+10.1016/j.jclepro.2018.05.267,pollutant_name,A4,reported,pharmaceutical_or_pcp,main [p2.8],reported
+10.1016/j.jclepro.2018.05.267,catalyst_or_electrode,A5,reported,named_material,main [p2.8] | main [p1.12],reported
+10.1016/j.jclepro.2018.05.267,water_matrix,A6,reported,synthetic_or_pure,main [p2.6],reported
+10.1016/j.jclepro.2018.05.267,data_basis,B1,reported,own_experiments,main [p3.24],reported
+10.1016/j.jclepro.2018.05.267,model_family,B3,reported,rsm_polynomial;ann_mlp;optimizer;other,main [p1.12] | main [p4.7] | main [p3.30] | main [p5.6],reported
+10.1016/j.jclepro.2018.05.267,model_task,B4,reported,predict;optimize_conditions;interpret,main [p1.12],reported
+10.1016/j.jclepro.2018.05.267,removal_percent,C2,reported,84.45,main [p5.11],reported
+10.1016/j.jclepro.2018.05.267,apparent_rate_constant,C3,reported,1.81-2.96 x 10^-2 min^-1,si1 [p1.13] | si1 [p1.14] | main [p2.17],reported
+10.1016/j.jclepro.2018.05.267,validation_scheme,D1,reported,other,main [p5.8] | main [p4.6],reported
+10.1016/j.jclepro.2018.05.267,external_or_experimental_validation,D3,reported,confirmation_at_optimum;new_conditions_prospective,main [p4.3] | main [p4.1] | main [p4.1] | main [p1.12],reported
+10.1016/j.jclepro.2018.05.267,reported_ros_or_mechanism,E1,not_reported_in_checked_text,none_found,,ambiguous
+10.1016/j.cej.2024.152081,aop_type,A3,reported,persulfate,main [p1.11] | main [p2.11],reported
+10.1016/j.cej.2024.152081,pollutant_name,A4,reported,pharmaceutical_or_pcp,main [p2.4],reported
+10.1016/j.cej.2024.152081,catalyst_or_electrode,A5,reported,homogeneous_no_catalyst,main [p4.3],reported
+10.1016/j.cej.2024.152081,water_matrix,A6,reported,synthetic_or_pure;spiked_real_water,main [p2.8] | main [p2.13] | main [p2.11],reported
+10.1016/j.cej.2024.152081,data_basis,B1,reported,own_experiments,main [p2.16],reported
+10.1016/j.cej.2024.152081,model_family,B3,reported,tree_ensemble;kernel_or_gp,main [p1.11] | main [p3.2],reported
+10.1016/j.cej.2024.152081,model_task,B4,reported,predict;interpret,main [p2.5],reported
+10.1016/j.cej.2024.152081,removal_percent,C2,reported,>95% SMX degradation,main [p1.11] | main [p4.14] | main [p11.11],reported
+10.1016/j.cej.2024.152081,apparent_rate_constant,C3,reported,"kobs 0.06447 min-1 (PB, no urea) to 0.01975 min-1 (236 mM urea); real urine 0.01143-0.03700 min-1",main [p4.4] | main [p4.4] | si1 [p3.1],reported
+10.1016/j.cej.2024.152081,validation_scheme,D1,reported,random_split;k_fold_cv,main [p3.5] | main [p3.5],reported
+10.1016/j.cej.2024.152081,external_or_experimental_validation,D3,not_reported_in_checked_text,none_found,main [p10.14] | main [p12.2],reported
+10.1016/j.cej.2024.152081,reported_ros_or_mechanism,E1,ambiguous,none_found,main [p4.8],reported
+10.1016/j.cej.2026.178937,aop_type,A3,reported,plasma;persulfate,main [p6.6] | main [p1.14],reported
+10.1016/j.cej.2026.178937,pollutant_name,A4,reported,pharmaceutical_or_pcp;pesticide;other_micropollutant,main [p3.9] | main [p2.7],reported
+10.1016/j.cej.2026.178937,catalyst_or_electrode,A5,reported,named_material,main [p2.10],reported
+10.1016/j.cej.2026.178937,water_matrix,A6,reported,synthetic_or_pure;spiked_real_water,main [p7.3],ambiguous
+10.1016/j.cej.2026.178937,data_basis,B1,reported,simulated,main [p4.7] | si1 [p2.7],reported
+10.1016/j.cej.2026.178937,model_family,B3,reported,tree_ensemble;other,main [p4.7] | main [p4.9],reported
+10.1016/j.cej.2026.178937,model_task,B4,reported,predict;interpret,main [p4.7] | main [p4.10],reported
+10.1016/j.cej.2026.178937,removal_percent,C2,reported,approximately 94% MNZ degradation in 10 min,main [p12.4] | main [p6.6],reported
+10.1016/j.cej.2026.178937,apparent_rate_constant,C3,reported,0.22 min-1,main [p4.6],reported
+10.1016/j.cej.2026.178937,validation_scheme,D1,reported,k_fold_cv,main [p4.7],reported
+10.1016/j.cej.2026.178937,external_or_experimental_validation,D3,not_reported_in_checked_text,none_found,,reported
+10.1016/j.cej.2026.178937,reported_ros_or_mechanism,E1,reported,quenching;epr;dft_or_computation;electrochemical_analysis;spectroscopy,main [p9.6] | main [p9.10] | main [p9.8] | main [p7.9] | main [p9.3],reported
+10.1016/j.materresbull.2026.114379,aop_type,A3,reported,photocatalysis,main [p4.9],reported
+10.1016/j.materresbull.2026.114379,pollutant_name,A4,reported,dye;multiple_heterogeneous,main [p4.9] | main [p14.1] | si1 [p1.16],reported
+10.1016/j.materresbull.2026.114379,catalyst_or_electrode,A5,reported,named_material,main [p4.9] | si1 [p1.12],reported
+10.1016/j.materresbull.2026.114379,water_matrix,A6,reported,synthetic_or_pure;compiled_mixed,main [p2.8],ambiguous
+10.1016/j.materresbull.2026.114379,data_basis,B1,reported,literature_compiled,main [p13.7],reported
+10.1016/j.materresbull.2026.114379,model_family,B3,reported,tree_ensemble;ann_mlp,main [p16.4] | main [p15.6],reported
+10.1016/j.materresbull.2026.114379,model_task,B4,reported,predict;interpret,main [p14.1] | main [p20.5],reported
+10.1016/j.materresbull.2026.114379,removal_percent,C2,reported,92.57,main [p8.7] | main [p11.3],reported
+10.1016/j.materresbull.2026.114379,apparent_rate_constant,C3,reported,0.01247,main [p8.9],not_reported_in_checked_text
+10.1016/j.materresbull.2026.114379,validation_scheme,D1,reported,random_split;k_fold_cv;external_dataset,main [p16.4] | main [p16.4] | main [p20.3] | si1 [p1.1111],reported
+10.1016/j.materresbull.2026.114379,external_or_experimental_validation,D3,reported,new_conditions_prospective;other_lab_or_scale,main [p19.3] | main [p19.4] | si1 [p1.1113],ambiguous
+10.1016/j.materresbull.2026.114379,reported_ros_or_mechanism,E1,reported,quenching;spectroscopy;electrochemical_analysis,main [p8.12] | main [p6.8] | main [p8.4],not_reported_in_checked_text
+10.1016/j.jwpe.2025.107014,aop_type,A3,reported,persulfate,main [p1.13],reported
+10.1016/j.jwpe.2025.107014,pollutant_name,A4,reported,pharmaceutical_or_pcp,main [p1.13],reported
+10.1016/j.jwpe.2025.107014,catalyst_or_electrode,A5,reported,named_material,main [p2.5] | main [p2.8],reported
+10.1016/j.jwpe.2025.107014,water_matrix,A6,reported,synthetic_or_pure,main [p2.6] | main [p2.14],reported
+10.1016/j.jwpe.2025.107014,data_basis,B1,reported,own_experiments,main [p6.10],reported
+10.1016/j.jwpe.2025.107014,model_family,B3,reported,tree_ensemble;kernel_or_gp;linear_or_regularized;other,main [p1.13] | main [p4.4] | main [p4.7],reported
+10.1016/j.jwpe.2025.107014,model_task,B4,reported,predict;interpret,main [p1.13] | main [p9.7],reported
+10.1016/j.jwpe.2025.107014,removal_percent,C2,reported,99% ACT degradation after 20 min,main [p10.11] | main [p1.13],reported
+10.1016/j.jwpe.2025.107014,apparent_rate_constant,C3,not_reported_in_checked_text,,,reported
+10.1016/j.jwpe.2025.107014,validation_scheme,D1,reported,k_fold_cv,main [p4.19],reported
+10.1016/j.jwpe.2025.107014,external_or_experimental_validation,D3,not_reported_in_checked_text,none_found,main [p9.4] | main [p12.6],reported
+10.1016/j.jwpe.2025.107014,reported_ros_or_mechanism,E1,reported,spectroscopy,main [p2.18] | main [p5.18] | main [p2.14],ambiguous
+10.1016/j.fuel.2021.120967,aop_type,A3,reported,other,main [p2.3] | main [p4.2],reported
+10.1016/j.fuel.2021.120967,pollutant_name,A4,reported,phenolic,main [p3.4] | main [p4.2],reported
+10.1016/j.fuel.2021.120967,catalyst_or_electrode,A5,reported,homogeneous_no_catalyst,main [p1.13],reported
+10.1016/j.fuel.2021.120967,water_matrix,A6,reported,synthetic_or_pure,main [p3.7],reported
+10.1016/j.fuel.2021.120967,data_basis,B1,reported,own_experiments,main [p7.4],reported
+10.1016/j.fuel.2021.120967,model_family,B3,reported,rsm_polynomial;ann_mlp;other,main [p1.13] | main [p6.5] | main [p7.3],reported
+10.1016/j.fuel.2021.120967,model_task,B4,reported,predict;optimize_conditions;interpret,main [p7.2] | main [p3.1],reported
+10.1016/j.fuel.2021.120967,removal_percent,C2,reported,>99% phenol degradation (TOC conversion >30%),main [p1.13] | main [p14.9],reported
+10.1016/j.fuel.2021.120967,apparent_rate_constant,C3,not_reported_in_checked_text,,,not_reported_in_checked_text
+10.1016/j.fuel.2021.120967,validation_scheme,D1,ambiguous,random_split,main [p7.4],reported
+10.1016/j.fuel.2021.120967,external_or_experimental_validation,D3,reported,confirmation_at_optimum,main [p12.5] | main [p12.2],reported
+10.1016/j.fuel.2021.120967,reported_ros_or_mechanism,E1,reported,dft_or_computation,main [p11.2],ambiguous
+10.1016/j.jenvman.2026.130684,aop_type,A3,reported,other,main [p1.12] | main [p5.3] | main [p1.14],reported
+10.1016/j.jenvman.2026.130684,pollutant_name,A4,reported,multiple_heterogeneous,main [p2.9] | si1 [p1.26],reported
+10.1016/j.jenvman.2026.130684,catalyst_or_electrode,A5,not_applicable,,,not_applicable
+10.1016/j.jenvman.2026.130684,water_matrix,A6,reported,compiled_mixed,main [p2.9],reported
+10.1016/j.jenvman.2026.130684,data_basis,B1,reported,literature_compiled,main [p2.9],reported
+10.1016/j.jenvman.2026.130684,model_family,B3,reported,deep_network;ann_mlp,main [p2.11] | main [p2.11] | main [p3.2] | main [p8.5],reported
+10.1016/j.jenvman.2026.130684,model_task,B4,reported,predict;interpret,main [p1.12] | main [p3.13],reported
+10.1016/j.jenvman.2026.130684,removal_percent,C2,not_applicable,,,not_applicable
+10.1016/j.jenvman.2026.130684,apparent_rate_constant,C3,not_applicable,,,reported
+10.1016/j.jenvman.2026.130684,validation_scheme,D1,reported,k_fold_cv;random_split,main [p3.8] | main [p3.8] | si1 [p1.33] | main [p3.6] | main [p4.13],reported
+10.1016/j.jenvman.2026.130684,external_or_experimental_validation,D3,not_reported_in_checked_text,none_found,,not_reported_in_checked_text
+10.1016/j.jenvman.2026.130684,reported_ros_or_mechanism,E1,not_reported_in_checked_text,none_found,,reported
+10.1016/j.cej.2023.147266,aop_type,A3,reported,sonochemical;electrochemical,main [p1.8],reported
+10.1016/j.cej.2023.147266,pollutant_name,A4,reported,pharmaceutical_or_pcp,main [p1.8],reported
+10.1016/j.cej.2023.147266,catalyst_or_electrode,A5,reported,named_material,main [p2.10] | main [p2.10],ambiguous
+10.1016/j.cej.2023.147266,water_matrix,A6,reported,synthetic_or_pure,si1 [p1.9] | main [p2.10],reported
+10.1016/j.cej.2023.147266,data_basis,B1,reported,mixed,main [p3.8],reported
+10.1016/j.cej.2023.147266,model_family,B3,reported,tree_ensemble,main [p3.8],reported
+10.1016/j.cej.2023.147266,model_task,B4,reported,predict;interpret,main [p1.8],reported
+10.1016/j.cej.2023.147266,removal_percent,C2,not_reported_in_checked_text,,,not_reported_in_checked_text
+10.1016/j.cej.2023.147266,apparent_rate_constant,C3,reported,0.016 min-1,main [p1.8],reported
+10.1016/j.cej.2023.147266,validation_scheme,D1,reported,random_split;k_fold_cv,main [p7.11] | main [p9.7],reported
+10.1016/j.cej.2023.147266,external_or_experimental_validation,D3,reported,new_conditions_prospective,main [p10.7] | main [p11.1] | main [p11.1] | si1 [p3.10],reported
+10.1016/j.cej.2023.147266,reported_ros_or_mechanism,E1,reported,quenching;chemical_probe;electrochemical_analysis,main [p3.13] | si1 [p1.30] | si1 [p1.32] | si1 [p1.26] | si1 [p1.48],reported
+10.1016/j.dwt.2024.100721,aop_type,A3,reported,sonochemical,main [p1.11] | main [p3.9],reported
+10.1016/j.dwt.2024.100721,pollutant_name,A4,reported,pharmaceutical_or_pcp,main [p4.1],reported
+10.1016/j.dwt.2024.100721,catalyst_or_electrode,A5,reported,named_material,main [p4.15],reported
+10.1016/j.dwt.2024.100721,water_matrix,A6,reported,synthetic_or_pure,main [p3.9],reported
+10.1016/j.dwt.2024.100721,data_basis,B1,reported,own_experiments,main [p3.8],reported
+10.1016/j.dwt.2024.100721,model_family,B3,reported,ann_mlp,main [p4.4],reported
+10.1016/j.dwt.2024.100721,model_task,B4,reported,predict,main [p2.6],reported
+10.1016/j.dwt.2024.100721,removal_percent,C2,reported,91.5,main [p10.3],reported
+10.1016/j.dwt.2024.100721,apparent_rate_constant,C3,not_reported_in_checked_text,,,not_reported_in_checked_text
+10.1016/j.dwt.2024.100721,validation_scheme,D1,reported,random_split,main [p3.15] | main [p4.18],reported
+10.1016/j.dwt.2024.100721,external_or_experimental_validation,D3,not_reported_in_checked_text,none_found,main [p9.6],reported
+10.1016/j.dwt.2024.100721,reported_ros_or_mechanism,E1,not_reported_in_checked_text,none_found,main [p8.8],not_reported_in_checked_text
+10.1016/j.jwpe.2022.102759,aop_type,A3,reported,cavitation,main [p1.12] | main [p2.8],reported
+10.1016/j.jwpe.2022.102759,pollutant_name,A4,reported,dye,main [p1.12],reported
+10.1016/j.jwpe.2022.102759,catalyst_or_electrode,A5,reported,homogeneous_no_catalyst,main [p2.8],reported
+10.1016/j.jwpe.2022.102759,water_matrix,A6,reported,synthetic_or_pure,main [p2.10],reported
+10.1016/j.jwpe.2022.102759,data_basis,B1,reported,literature_compiled,main [p2.8] | si1 [p2.2],reported
+10.1016/j.jwpe.2022.102759,model_family,B3,reported,ann_mlp,main [p4.18],reported
+10.1016/j.jwpe.2022.102759,model_task,B4,reported,predict;optimize_conditions,main [p11.10] | main [p11.12],reported
+10.1016/j.jwpe.2022.102759,removal_percent,C2,reported,77% (model-predicted) at 260 passes,main [p11.5] | main [p6.13],reported
+10.1016/j.jwpe.2022.102759,apparent_rate_constant,C3,not_reported_in_checked_text,,,not_reported_in_checked_text
+10.1016/j.jwpe.2022.102759,validation_scheme,D1,reported,random_split;grouped_split,main [p6.4] | main [p6.4] | main [p8.1],reported
+10.1016/j.jwpe.2022.102759,external_or_experimental_validation,D3,not_reported_in_checked_text,none_found,main [p11.1],reported
+10.1016/j.jwpe.2022.102759,reported_ros_or_mechanism,E1,not_reported_in_checked_text,none_found,,ambiguous
+10.1016/j.envres.2021.112359,aop_type,A3,reported,photocatalysis;sonochemical;persulfate,main [p1.15] | main [p1.15] | main [p2.1],reported
+10.1016/j.envres.2021.112359,pollutant_name,A4,reported,dye,main [p2.9],reported
+10.1016/j.envres.2021.112359,catalyst_or_electrode,A5,reported,named_material,main [p1.15],reported
+10.1016/j.envres.2021.112359,water_matrix,A6,ambiguous,real_wastewater,main [p4.9] | main [p8.21],reported
+10.1016/j.envres.2021.112359,data_basis,B1,reported,literature_compiled,main [p2.9],reported
+10.1016/j.envres.2021.112359,model_family,B3,reported,ann_mlp,main [p2.9] | main [p2.11],reported
+10.1016/j.envres.2021.112359,model_task,B4,reported,predict;optimize_conditions;interpret,main [p1.15] | main [p1.15],reported
+10.1016/j.envres.2021.112359,removal_percent,C2,reported,94.35,main [p8.7] | main [p8.5],reported
+10.1016/j.envres.2021.112359,apparent_rate_constant,C3,not_reported_in_checked_text,,,not_reported_in_checked_text
+10.1016/j.envres.2021.112359,validation_scheme,D1,reported,random_split;k_fold_cv,main [p2.9] | main [p2.11] | main [p2.11] | si1 [p1.5],reported
+10.1016/j.envres.2021.112359,external_or_experimental_validation,D3,not_reported_in_checked_text,none_found,main [p7.3] | main [p8.5],reported
+10.1016/j.envres.2021.112359,reported_ros_or_mechanism,E1,not_reported_in_checked_text,none_found,,ambiguous
+10.1016/j.envres.2020.109367,aop_type,A3,reported,persulfate;photocatalysis;sonochemical,main [p1.9] | main [p3.10],reported
+10.1016/j.envres.2020.109367,pollutant_name,A4,reported,dye;bulk_wastewater,main [p3.1] | main [p15.15],reported
+10.1016/j.envres.2020.109367,catalyst_or_electrode,A5,reported,named_material,main [p3.6] | main [p13.3],reported
+10.1016/j.envres.2020.109367,water_matrix,A6,reported,synthetic_or_pure;real_wastewater,main [p3.4],reported
+10.1016/j.envres.2020.109367,data_basis,B1,reported,own_experiments,main [p7.8],reported
+10.1016/j.envres.2020.109367,model_family,B3,reported,rsm_polynomial;ann_mlp;optimizer,main [p1.9] | main [p11.6],reported
+10.1016/j.envres.2020.109367,model_task,B4,reported,predict;optimize_conditions,main [p4.15] | main [p4.7],reported
+10.1016/j.envres.2020.109367,removal_percent,C2,reported,98.7,main [p17.3] | main [p11.7] | main [p16.1],reported
+10.1016/j.envres.2020.109367,apparent_rate_constant,C3,ambiguous,0.1647 min-1;0.1458 min-1,main [p10.15] | main [p13.12],not_reported_in_checked_text
+10.1016/j.envres.2020.109367,validation_scheme,D1,reported,random_split,main [p7.8] | main [p4.7],reported
+10.1016/j.envres.2020.109367,external_or_experimental_validation,D3,reported,confirmation_at_optimum;new_conditions_prospective;real_water_challenge,main [p11.7] | main [p7.13] | main [p15.15],reported
+10.1016/j.envres.2020.109367,reported_ros_or_mechanism,E1,reported,quenching,main [p14.3],reported

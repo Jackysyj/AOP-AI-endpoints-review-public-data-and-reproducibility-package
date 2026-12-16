@@ -1,0 +1,690 @@
+{
+ "id": "A427",
+ "doi": "10.1039/d5ra04088d",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "8efd9c6eeb553bae9190503a47ba0e44ff357bbb82ae9321b8704e232d0b198c",
+   "slices_total": 18
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Catalyst composition and oxidant system comparison, Fig. 1a-b (Section 'Effect of composite ratio')",
+   "varied": "oxidant/catalyst system: O3 alone; O3/FA@TiO2 20% without PMS; O3/FA@TiO2 with PMS at TiO2 loading 10%, 20% and 30%",
+   "sampling_relation": "same_run_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "O3 alone",
+     "settings": "initial TOC 371 mg/L, pH 7.7, no catalyst, no PMS (reader's reading of 'O3 alone')",
+     "parent_value": 40.4,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 15.07,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3/FA@TiO2 20% (no PMS)",
+     "settings": "initial TOC 371 mg/L, pH 7.7, catalyst 0.5 g/L (20% TiO2), no PMS",
+     "parent_value": 47.59,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 21.35,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3/FA@TiO2 10%/PMS",
+     "settings": "initial TOC 371 mg/L, pH 7.7, catalyst 0.5 g/L (10% TiO2), PMS 300 mg/L",
+     "parent_value": 54.09,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 22,
+     "carbon_unit": "% TOC removal at 80 min (read from Fig. 1b, about 22%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3/FA@TiO2 20%/PMS",
+     "settings": "initial TOC 371 mg/L, pH 7.7, catalyst 0.5 g/L (20% TiO2), PMS 300 mg/L",
+     "parent_value": 59.96,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 32.41,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3/FA@TiO2 30%/PMS",
+     "settings": "initial TOC 371 mg/L, pH 7.7, catalyst 0.5 g/L (30% TiO2), PMS 300 mg/L",
+     "parent_value": 59.96,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 32.62,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Leachate pH series, Fig. 4a-b (Section 'Effect of leachate pH')",
+   "varied": "initial leachate pH 3, 5, 7, 9, 11",
+   "sampling_relation": "same_run_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "pH 3",
+     "settings": "pH 3, initial TOC 371 mg/L, catalyst FA@TiO2 (20% TiO2) 0.5 g/L, PMS 300 mg/L",
+     "parent_value": 35.44,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 16.07,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 5",
+     "settings": "pH 5, initial TOC 371 mg/L, catalyst FA@TiO2 (20% TiO2) 0.5 g/L, PMS 300 mg/L",
+     "parent_value": 42.57,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 19.81,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 7",
+     "settings": "pH 7, initial TOC 371 mg/L, catalyst FA@TiO2 (20% TiO2) 0.5 g/L, PMS 300 mg/L",
+     "parent_value": 50.76,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 27.48,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 9",
+     "settings": "pH 9, initial TOC 371 mg/L, catalyst FA@TiO2 (20% TiO2) 0.5 g/L, PMS 300 mg/L",
+     "parent_value": 61.86,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 38.19,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 11",
+     "settings": "pH 11, initial TOC 371 mg/L, catalyst FA@TiO2 (20% TiO2) 0.5 g/L, PMS 300 mg/L",
+     "parent_value": 63.78,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 40.11,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "PMS dosage series, Fig. 5a-b (Section 'Effect of PMS dosage')",
+   "varied": "PMS dosage 200, 250, 300, 350, 400 mg/L",
+   "sampling_relation": "same_run_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "PMS 200 mg/L",
+     "settings": "PMS 200 mg/L, initial TOC 371 mg/L, pH 9.0, catalyst FA@TiO2 0.5 g/L",
+     "parent_value": 45.13,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 21.5,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PMS 250 mg/L",
+     "settings": "PMS 250 mg/L, initial TOC 371 mg/L, pH 9.0, catalyst FA@TiO2 0.5 g/L",
+     "parent_value": 56.12,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 31.34,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PMS 300 mg/L",
+     "settings": "PMS 300 mg/L, initial TOC 371 mg/L, pH 9.0, catalyst FA@TiO2 0.5 g/L",
+     "parent_value": 61.86,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 38.68,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PMS 350 mg/L",
+     "settings": "PMS 350 mg/L, initial TOC 371 mg/L, pH 9.0, catalyst FA@TiO2 0.5 g/L",
+     "parent_value": 62.12,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 38.81,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PMS 400 mg/L",
+     "settings": "PMS 400 mg/L, initial TOC 371 mg/L, pH 9.0, catalyst FA@TiO2 0.5 g/L",
+     "parent_value": 62.38,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 40.29,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "FA@TiO2 catalyst dosage series, Fig. 6a-b (Section 'Effect of FA@TiO2 dosage')",
+   "varied": "catalyst dosage 0.25, 0.50, 0.75, 1.00, 1.25, 1.50 g/L",
+   "sampling_relation": "same_run_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "0.25 g/L",
+     "settings": "initial TOC 422 mg/L, pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 0.25 g/L",
+     "parent_value": 56.3,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 36.0,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.9]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "0.50 g/L",
+     "settings": "initial TOC 422 mg/L, pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 0.50 g/L",
+     "parent_value": 61.27,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 40,
+     "carbon_unit": "% TOC removal at 80 min (read from Fig. 6b, about 40%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.9]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.3]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "0.75 g/L",
+     "settings": "initial TOC 422 mg/L, pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 0.75 g/L",
+     "parent_value": 67.46,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 49,
+     "carbon_unit": "% TOC removal at 80 min (read from Fig. 6b, about 49%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.9]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.3]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "1.00 g/L",
+     "settings": "initial TOC 422 mg/L, pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 1.00 g/L",
+     "parent_value": 77.9,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 61.59,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.9]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p17.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "1.25 g/L",
+     "settings": "initial TOC 422 mg/L, pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 1.25 g/L",
+     "parent_value": 81.52,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 65.08,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.9]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "1.50 g/L",
+     "settings": "initial TOC 422 mg/L, pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 1.50 g/L",
+     "parent_value": 83.35,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 65.12,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.9]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Coexisting anion (scavenger) series, Fig. 9a-b (Section 'Degradation mechanisms')",
+   "varied": "water composition: no added anion; CO3^2- added; Cl- added (concentrations not printed)",
+   "sampling_relation": "same_run_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "no scavenger",
+     "settings": "initial TOC 422 mg/L, pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 1.00 g/L (as captioned)",
+     "parent_value": 81.52,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 65.23,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p16.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p16.17]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "+ CO3^2-",
+     "settings": "initial TOC 422 mg/L, pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 1.00 g/L (as captioned), carbonate added",
+     "parent_value": 50.84,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 41.78,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p16.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p16.17]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "+ Cl-",
+     "settings": "initial TOC 422 mg/L, pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 1.00 g/L (as captioned), chloride added",
+     "parent_value": 61.73,
+     "parent_unit": "% color removal at 80 min",
+     "carbon_value": 47.53,
+     "carbon_unit": "% TOC removal at 80 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p16.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p16.17]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Catalyst reuse cycles 1-5, Fig. 11 (Section 'Reusability of catalyst')",
+   "varied": "state of the catalyst: fresh (cycle 1) and reused in cycles 2-5; operating settings the same",
+   "sampling_relation": "same_run_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "cycle 1",
+     "settings": "cycle 1; initial TOC 432 mg/L (caption), pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 1.00 g/L",
+     "parent_value": 85.96,
+     "parent_unit": "% color removal",
+     "carbon_value": 66.33,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p17.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p17.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "cycle 2",
+     "settings": "cycle 2; initial TOC 432 mg/L (caption), pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 1.00 g/L",
+     "parent_value": 78.32,
+     "parent_unit": "% color removal",
+     "carbon_value": 51.71,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p17.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p17.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "cycle 3",
+     "settings": "cycle 3; initial TOC 432 mg/L (caption), pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 1.00 g/L",
+     "parent_value": 75.55,
+     "parent_unit": "% color removal",
+     "carbon_value": 45.0,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p17.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p17.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "cycle 4",
+     "settings": "cycle 4; initial TOC 432 mg/L (caption), pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 1.00 g/L",
+     "parent_value": 68.12,
+     "parent_unit": "% color removal",
+     "carbon_value": 43.16,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p17.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p17.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "cycle 5",
+     "settings": "cycle 5; initial TOC 432 mg/L (caption), pH 9.0, PMS 300 mg/L, catalyst FA@TiO2 1.00 g/L",
+     "parent_value": 67.52,
+     "parent_unit": "% color removal",
+     "carbon_value": 40.62,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p17.9]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p17.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

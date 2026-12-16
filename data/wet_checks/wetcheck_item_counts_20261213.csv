@@ -1,0 +1,188 @@
+group,unit,item,value,count
+sample,check set,W1,heldout_conditions,18
+sample,check set,W1,other,4
+sample,check set,W1,recommended_optimum,33
+sample,check set,W1 model_tested,ai_model,38
+sample,check set,W1 model_tested,both_separately,8
+sample,check set,W1 model_tested,non_ai_model_only,8
+sample,check set,W1 model_tested,not_stated,1
+sample,check set,W2 n_conditions,1,29
+sample,check set,W2 n_conditions,2-5,17
+sample,check set,W2 n_conditions,6 or more,6
+sample,check set,W2 n_conditions,not stated,3
+sample,check set,W2 replicates,no,1
+sample,check set,W2 replicates,not_stated,41
+sample,check set,W2 replicates,yes,13
+sample,check set,W3 material,different,4
+sample,check set,W3 material,not_stated,7
+sample,check set,W3 material,same,44
+sample,check set,W3 pollutant,different,5
+sample,check set,W3 pollutant,not_stated,8
+sample,check set,W3 pollutant,same,42
+sample,check set,W3 scale,not_stated,21
+sample,check set,W3 scale,same,34
+sample,check set,W3 water,different,3
+sample,check set,W3 water,not_stated,18
+sample,check set,W3 water,same,34
+sample,check set,W4,not_applicable,6
+sample,check set,W4,not_stated,21
+sample,check set,W4,outside,6
+sample,check set,W4,within,22
+sample,check set,W5 status,ambiguous,1
+sample,check set,W5 status,not_applicable,1
+sample,check set,W5 status,not_found,13
+sample,check set,W5 status,reported,40
+sample,check set,W6 endpoint,color,14
+sample,check set,W6 endpoint,other,13
+sample,check set,W6 endpoint,parent,25
+sample,check set,W6 endpoint,toc_cod,13
+sample,check set,W6 six_at_check,bioassay,3
+sample,check set,W6 six_at_check,leaching,1
+sample,check set,W6 six_at_check,none_found,35
+sample,check set,W6 six_at_check,products,1
+sample,check set,W6 six_at_check,real_water,11
+sample,check set,W6 six_at_check,toc_cod,15
+sample,check set,check sets,all,55
+sample,study,d3_original_note,consistent,36
+sample,study,d3_original_note,value_questionable,5
+sample,study,studies,all,41
+sample,study,study outcome O1,yes,41
+sample,study,study outcome O2,yes,8
+sample,study,study outcome O2m,yes,3
+sample,study,study outcome O2p,yes,4
+sample,study,study outcome O2s,yes,0
+sample,study,study outcome O2w,yes,3
+sample,study,study outcome O3,yes,19
+sample,study,study outcome O4,yes,14
+sample,study,study outcome O5,yes,5
+sample,study,study outcome O6,yes,27
+sample,study,study outcome O7,yes,4
+sample,study,study outcome O7m,yes,3
+sample,study,study outcome O7p,yes,1
+sample,study,study outcome O7s,yes,0
+sample,study,study outcome O7w,yes,0
+census,check set,W1,heldout_conditions,14
+census,check set,W1,other,4
+census,check set,W1,recommended_optimum,31
+census,check set,W1 model_tested,ai_model,31
+census,check set,W1 model_tested,both_separately,7
+census,check set,W1 model_tested,non_ai_model_only,9
+census,check set,W1 model_tested,not_stated,2
+census,check set,W2 n_conditions,1,18
+census,check set,W2 n_conditions,2-5,18
+census,check set,W2 n_conditions,6 or more,12
+census,check set,W2 n_conditions,not stated,1
+census,check set,W2 replicates,no,1
+census,check set,W2 replicates,not_stated,32
+census,check set,W2 replicates,yes,16
+census,check set,W3 material,different,9
+census,check set,W3 material,not_stated,12
+census,check set,W3 material,same,28
+census,check set,W3 pollutant,different,4
+census,check set,W3 pollutant,not_stated,16
+census,check set,W3 pollutant,same,29
+census,check set,W3 scale,different,2
+census,check set,W3 scale,not_stated,26
+census,check set,W3 scale,same,21
+census,check set,W3 water,different,2
+census,check set,W3 water,not_stated,27
+census,check set,W3 water,same,20
+census,check set,W4,not_applicable,7
+census,check set,W4,not_stated,23
+census,check set,W4,outside,5
+census,check set,W4,within,14
+census,check set,W5 status,ambiguous,2
+census,check set,W5 status,not_found,16
+census,check set,W5 status,reported,31
+census,check set,W6 endpoint,color,14
+census,check set,W6 endpoint,other,9
+census,check set,W6 endpoint,parent,29
+census,check set,W6 endpoint,toc_cod,6
+census,check set,W6 six_at_check,byproducts,1
+census,check set,W6 six_at_check,leaching,4
+census,check set,W6 six_at_check,none_found,34
+census,check set,W6 six_at_check,products,1
+census,check set,W6 six_at_check,real_water,8
+census,check set,W6 six_at_check,toc_cod,9
+census,check set,check sets,all,49
+census,study,d3_original_note,consistent,27
+census,study,d3_original_note,value_questionable,2
+census,study,studies,all,29
+census,study,study outcome O1,yes,29
+census,study,study outcome O2,yes,8
+census,study,study outcome O2m,yes,4
+census,study,study outcome O2p,yes,3
+census,study,study outcome O2s,yes,2
+census,study,study outcome O2w,yes,2
+census,study,study outcome O3,yes,12
+census,study,study outcome O4,yes,9
+census,study,study outcome O5,yes,4
+census,study,study outcome O6,yes,19
+census,study,study outcome O7,yes,3
+census,study,study outcome O7m,yes,2
+census,study,study outcome O7p,yes,0
+census,study,study outcome O7s,yes,1
+census,study,study outcome O7w,yes,0
+the 53,check set,W1,heldout_conditions,15
+the 53,check set,W1,other,4
+the 53,check set,W1,recommended_optimum,33
+the 53,check set,W1 model_tested,ai_model,32
+the 53,check set,W1 model_tested,both_separately,7
+the 53,check set,W1 model_tested,non_ai_model_only,11
+the 53,check set,W1 model_tested,not_stated,2
+the 53,check set,W2 n_conditions,1,20
+the 53,check set,W2 n_conditions,2-5,18
+the 53,check set,W2 n_conditions,6 or more,13
+the 53,check set,W2 n_conditions,not stated,1
+the 53,check set,W2 replicates,no,1
+the 53,check set,W2 replicates,not_stated,34
+the 53,check set,W2 replicates,yes,17
+the 53,check set,W3 material,different,9
+the 53,check set,W3 material,not_stated,13
+the 53,check set,W3 material,same,30
+the 53,check set,W3 pollutant,different,4
+the 53,check set,W3 pollutant,not_stated,17
+the 53,check set,W3 pollutant,same,31
+the 53,check set,W3 scale,different,2
+the 53,check set,W3 scale,not_stated,27
+the 53,check set,W3 scale,same,23
+the 53,check set,W3 water,different,2
+the 53,check set,W3 water,not_stated,28
+the 53,check set,W3 water,same,22
+the 53,check set,W4,not_applicable,7
+the 53,check set,W4,not_stated,24
+the 53,check set,W4,outside,5
+the 53,check set,W4,within,16
+the 53,check set,W5 status,ambiguous,2
+the 53,check set,W5 status,not_applicable,1
+the 53,check set,W5 status,not_found,17
+the 53,check set,W5 status,reported,32
+the 53,check set,W6 endpoint,color,15
+the 53,check set,W6 endpoint,other,11
+the 53,check set,W6 endpoint,parent,29
+the 53,check set,W6 endpoint,toc_cod,6
+the 53,check set,W6 six_at_check,byproducts,1
+the 53,check set,W6 six_at_check,leaching,4
+the 53,check set,W6 six_at_check,none_found,35
+the 53,check set,W6 six_at_check,products,2
+the 53,check set,W6 six_at_check,real_water,8
+the 53,check set,W6 six_at_check,toc_cod,10
+the 53,check set,check sets,all,52
+the 53,study,d3_original_note,consistent,30
+the 53,study,d3_original_note,value_questionable,2
+the 53,study,studies,all,32
+the 53,study,study outcome O1,yes,32
+the 53,study,study outcome O2,yes,8
+the 53,study,study outcome O2m,yes,4
+the 53,study,study outcome O2p,yes,3
+the 53,study,study outcome O2s,yes,2
+the 53,study,study outcome O2w,yes,2
+the 53,study,study outcome O3,yes,14
+the 53,study,study outcome O4,yes,10
+the 53,study,study outcome O5,yes,4
+the 53,study,study outcome O6,yes,19
+the 53,study,study outcome O7,yes,3
+the 53,study,study outcome O7m,yes,2
+the 53,study,study outcome O7p,yes,0
+the 53,study,study outcome O7s,yes,1
+the 53,study,study outcome O7w,yes,0

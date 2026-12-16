@@ -1,0 +1,13 @@
+{
+ "id": "A593",
+ "doi": "10.1016/j.ceja.2025.100886",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "959b5519090cf05972792f77f3934e306cde3d4aba20ddf778e52038665c934e",
+   "slices_total": 16
+  }
+ ],
+ "paired_sets": []
+}

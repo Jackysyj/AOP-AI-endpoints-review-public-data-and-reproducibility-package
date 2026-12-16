@@ -1,0 +1,942 @@
+{
+ "id": "S53_09321",
+ "doi": "10.1007/s11270-026-09321-7",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "d92c4dda86cfeb4a1626b74e140105a1455b5cd82d687aca44e6db86683473dd",
+   "slices_total": 17
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "H2O2 dose series, TPh vs COD (Fig. 2a/2b, Table 8)",
+   "varied": "H2O2 dose 94, 188, 282 (283 in Fig. 2 legend), 376, 470, 564, 658 mM; pH 5.2 (natural), CD 3 mA/cm2, 200 rpm, 25 C fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "94 mM",
+     "settings": "H2O2 94 mM, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 54,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 27.6,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 2a (panel block [p7.8]); caption [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "188 mM",
+     "settings": "H2O2 188 mM, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 58,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 36.5,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 2a (panel block [p7.8]); caption [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "282 mM",
+     "settings": "H2O2 282 mM (Table 8, [p7.1]; 283 in Fig. 2 legend), pH 5.2, CD 3 mA/cm2",
+     "parent_value": 63,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 43.1,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 2a (panel block [p7.8]); caption [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "376 mM",
+     "settings": "H2O2 376 mM, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 69,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 49.2,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 2a (panel block [p7.8]); caption [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "470 mM",
+     "settings": "H2O2 470 mM, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 74.5,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 55.8,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 2a (panel block [p7.8]); caption [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "564 mM",
+     "settings": "H2O2 564 mM, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 80,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 59.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "658 mM",
+     "settings": "H2O2 658 mM, pH 5.2, CD 3 mA/cm2 (not in Table 8)",
+     "parent_value": 82,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 60.5,
+     "carbon_unit": "% COD removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 2a (panel block [p7.8]); caption [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 2b (panel block [p7.9]); caption [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "H2O2 dose series, TPh vs TOC (Fig. 2a/2c)",
+   "varied": "H2O2 dose 94, 188, 282/283, 376, 470, 564, 658 mM; pH 5.2, CD 3 mA/cm2, 200 rpm, 25 C fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "94 mM",
+     "settings": "H2O2 94 mM, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 54,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 28,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 2a (panel block [p7.8]); caption [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 2c [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "188 mM",
+     "settings": "H2O2 188 mM, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 58,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 30,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 2a (panel block [p7.8]); caption [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 2c [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "282 mM",
+     "settings": "H2O2 282/283 mM, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 63,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 33.5,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 2a (panel block [p7.8]); caption [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 2c [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "376 mM",
+     "settings": "H2O2 376 mM, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 69,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 36,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 2a (panel block [p7.8]); caption [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 2c [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "470 mM",
+     "settings": "H2O2 470 mM, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 74.5,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 38.5,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 2a (panel block [p7.8]); caption [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 2c [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "564 mM",
+     "settings": "H2O2 564 mM, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 80,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 41,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "658 mM",
+     "settings": "H2O2 658 mM, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 82,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 40.5,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 2a (panel block [p7.8]); caption [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 2c [p7.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Current density series, TPh vs COD (Fig. 4a/4b, Table 8)",
+   "varied": "current density 1, 2, 3, 4, 5, 6 mA/cm2; H2O2 564 mM, natural pH 5.20, 25 C, 200 rpm fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "CD 1",
+     "settings": "CD 1 mA/cm2, H2O2 564 mM, pH 5.2",
+     "parent_value": 74,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 43.3,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 4a (panel block [p9.1]); caption [p9.3]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CD 2",
+     "settings": "CD 2 mA/cm2, H2O2 564 mM, pH 5.2",
+     "parent_value": 77,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 50.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 4a (panel block [p9.1]); caption [p9.3]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CD 3",
+     "settings": "CD 3 mA/cm2, H2O2 564 mM, pH 5.2",
+     "parent_value": 80,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 59.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CD 4",
+     "settings": "CD 4 mA/cm2, H2O2 564 mM, pH 5.2",
+     "parent_value": 85,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 70,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 4a (panel block [p9.1]); caption [p9.3]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CD 5",
+     "settings": "CD 5 mA/cm2, H2O2 564 mM, pH 5.2",
+     "parent_value": 90,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 77,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 4a (panel block [p9.1]); caption [p9.3]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CD 6",
+     "settings": "CD 6 mA/cm2, H2O2 564 mM, pH 5.2",
+     "parent_value": 93.1,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 80.5,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Current density series, TPh vs TOC (Fig. 4a/4c)",
+   "varied": "current density 1, 2, 3, 4, 5, 6 mA/cm2; H2O2 564 mM, pH 5.20, 25 C, 200 rpm fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "CD 1",
+     "settings": "CD 1 mA/cm2, H2O2 564 mM, pH 5.2",
+     "parent_value": 74,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 34,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 4a (panel block [p9.1]); caption [p9.3]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 4c [p9.3]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CD 2",
+     "settings": "CD 2 mA/cm2, H2O2 564 mM, pH 5.2",
+     "parent_value": 77,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 36.5,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 4a (panel block [p9.1]); caption [p9.3]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 4c [p9.3]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CD 3",
+     "settings": "CD 3 mA/cm2, H2O2 564 mM, pH 5.2",
+     "parent_value": 80,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 41,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CD 4",
+     "settings": "CD 4 mA/cm2, H2O2 564 mM, pH 5.2",
+     "parent_value": 85,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 42,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 4a (panel block [p9.1]); caption [p9.3]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 4c [p9.3]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CD 5",
+     "settings": "CD 5 mA/cm2, H2O2 564 mM, pH 5.2",
+     "parent_value": 90,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 44,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 4a (panel block [p9.1]); caption [p9.3]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 4c [p9.3]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CD 6",
+     "settings": "CD 6 mA/cm2, H2O2 564 mM, pH 5.2",
+     "parent_value": 93.1,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 45.6,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Initial pH series, TPh vs COD (Fig. 5a/5b, Table 8)",
+   "varied": "initial pH 2.0, 3.0, 4.0, 5.2, 6.0; CD 3 mA/cm2, H2O2 564 mM, 200 rpm, 25 C fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "pH 2.0",
+     "settings": "initial pH 2.0, CD 3 mA/cm2, H2O2 564 mM",
+     "parent_value": 84.5,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 74.2,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 5a (panel block [p10.1]); caption [p10.3]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 3.0",
+     "settings": "initial pH 3.0, CD 3 mA/cm2, H2O2 564 mM",
+     "parent_value": 88.9,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 80.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 4.0",
+     "settings": "initial pH 4.0, CD 3 mA/cm2, H2O2 564 mM",
+     "parent_value": 82.5,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 68,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 5a (panel block [p10.1]); caption [p10.3]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 5.2",
+     "settings": "natural pH 5.2, CD 3 mA/cm2, H2O2 564 mM",
+     "parent_value": 80,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 59.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 6.0",
+     "settings": "initial pH 6.0, CD 3 mA/cm2, H2O2 564 mM",
+     "parent_value": 74.2,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 51,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Table 8 [p16.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Initial pH series, TPh vs TOC (Fig. 5a/5c)",
+   "varied": "initial pH 2.0, 3.0, 4.0, 5.2, 6.0; CD 3 mA/cm2, H2O2 564 mM, 200 rpm, 25 C fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "pH 2.0",
+     "settings": "initial pH 2.0, CD 3 mA/cm2, H2O2 564 mM",
+     "parent_value": 84.5,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 57.5,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 5a (panel block [p10.1]); caption [p10.3]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5c [p10.3]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 3.0",
+     "settings": "initial pH 3.0, CD 3 mA/cm2, H2O2 564 mM",
+     "parent_value": 88.9,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 65,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 4.0",
+     "settings": "initial pH 4.0, CD 3 mA/cm2, H2O2 564 mM",
+     "parent_value": 82.5,
+     "parent_unit": "% TPh removal (about)",
+     "carbon_value": 48,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 5a (panel block [p10.1]); caption [p10.3]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5c [p10.3]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 5.2",
+     "settings": "natural pH 5.2, CD 3 mA/cm2, H2O2 564 mM",
+     "parent_value": 80,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 41,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4] (the word ηTOC continues in [p10.5])",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 6.0",
+     "settings": "initial pH 6.0, CD 3 mA/cm2, H2O2 564 mM",
+     "parent_value": 74.2,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 37.1,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "With vs without external H2O2 (EC vs PEC), TPh vs COD (Fig. 3, text [p8.2])",
+   "varied": "external H2O2 0 mM (no peroxide) vs 564 mM; pH 5.20, CD 3 mA/cm2, 200 rpm, 25 C, 90 min fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "0 mM H2O2",
+     "settings": "no external H2O2, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 75.9,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 34,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "564 mM H2O2",
+     "settings": "564 mM H2O2, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 80,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 59.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "With vs without external H2O2 (EC vs PEC), TPh vs TOC (Fig. 3, text [p8.2])",
+   "varied": "external H2O2 0 mM vs 564 mM; pH 5.20, CD 3 mA/cm2, 200 rpm, 25 C, 90 min fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "0 mM H2O2",
+     "settings": "no external H2O2, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 75.9,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 26,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "564 mM H2O2",
+     "settings": "564 mM H2O2, pH 5.2, CD 3 mA/cm2",
+     "parent_value": 80,
+     "parent_unit": "% TPh removal",
+     "carbon_value": 41,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+id,factor,unit,x_parent_opt,x_carbon_opt,difference,fraction_of_range,differs_over_5pct,parent_opt_at_bound,carbon_opt_at_bound
+A015,Initial pH,,2.5,2.5,0,0,False,True,True
+A015,Catalyst dose,g/L,1,1,0,0,False,True,True
+A015,Temperature,degC,60,60,0,0,False,True,True
+A015,H2O2,g/L,1.84736,0.2,-1.64736,0.915201,True,False,True
+A015,Shaking speed,rpm,245,245,0,0,False,True,True
+A015,Reaction time,min,63.0646,100,36.9354,0.410393,True,False,True
+A315,Current density,A/m2,150,133.5,-16.5,0.165,True,True,False
+A315,Initial pH,,5,5,0,0,False,True,True
+A315,Time,min,120,120,0,0,False,True,True
+A375,Volumetric flow rate Qv,L/h,85,85,0,0,False,True,True
+A375,Current density j,mA/cm2,15,15,0,0,False,True,True
+A375,NaCl,g/L,3,3,0,0,False,True,True
+A405,B-TiO2 dose,mg/L,400,453.522,53.522,0.356813,True,True,False
+A405,pH,,9,9,0,0,False,True,True
+A405,Irradiation time,h,5,4.66247,-0.337529,0.168765,True,True,False
+M068,Initial pH,,2.87585,2.90524,0.0293916,0.0293916,False,False,False
+M068,Current,A,0.4,0.4,0,0,False,True,True
+M068,H2O2,mM,132,118.75,-13.2503,0.207036,True,True,False
+M068,Time,min,55.5909,55.1457,-0.445218,0.0148406,False,False,False
+M081,BTNs loading,g/L,1.5,1.5,0,0,False,True,True
+M081,H2O2,mol/L,0.03,0.03,0,0,False,True,True
+M081,pH,,4,4,0,0,False,True,True

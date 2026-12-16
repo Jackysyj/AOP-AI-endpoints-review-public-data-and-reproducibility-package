@@ -1,0 +1,251 @@
+{
+ "id": "A564",
+ "doi": "10.1016/j.cej.2026.174778",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "12367a1b051b0ae7a2d59b29a78569d178f7d6ca7115909b400e0321ee4a5730",
+   "slices_total": 21
+  },
+  {
+   "label": "si1",
+   "sha256": "85bad7f3567ab7d91761b3430ad611c38fd18faf7727cdb9a4b7e732e5cfe409",
+   "slices_total": 8
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Metal-ion screening in the DOM/PMS/solar system, Fig. 1d (UV254 and DOC removal rate)",
+   "varied": "added metal ion (none, Zn2+, Ni2+, Cu2+, Fe2+, Fe3+; 15 uM each)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "DOC"
+   },
+   "conditions": [
+    {
+     "label": "no metal ions",
+     "settings": "[DOM] = 8 mgC/L (SRNOM), [PMS]0 = 1 mM, 300 W Xe lamp without cut-off filter, 900 W/m2; no metal ion",
+     "parent_value": 19.27,
+     "parent_unit": "% UV254 removal",
+     "carbon_value": 5.26,
+     "carbon_unit": "% DOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Zn2+",
+     "settings": "[DOM] = 8 mgC/L (SRNOM), [PMS]0 = 1 mM, 300 W Xe lamp without cut-off filter, 900 W/m2; 15 uM Zn2+",
+     "parent_value": 31.09,
+     "parent_unit": "% UV254 removal",
+     "carbon_value": 17.26,
+     "carbon_unit": "% DOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.13]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.13]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Ni2+",
+     "settings": "[DOM] = 8 mgC/L (SRNOM), [PMS]0 = 1 mM, 300 W Xe lamp without cut-off filter, 900 W/m2; 15 uM Ni2+",
+     "parent_value": 48.61,
+     "parent_unit": "% UV254 removal",
+     "carbon_value": 25.47,
+     "carbon_unit": "% DOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.13]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.13]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Cu2+",
+     "settings": "[DOM] = 8 mgC/L (SRNOM), [PMS]0 = 1 mM, 300 W Xe lamp without cut-off filter, 900 W/m2; 15 uM Cu2+",
+     "parent_value": 70.9,
+     "parent_unit": "% UV254 removal",
+     "carbon_value": 35.82,
+     "carbon_unit": "% DOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.13]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.13]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fe2+",
+     "settings": "[DOM] = 8 mgC/L (SRNOM), [PMS]0 = 1 mM, 300 W Xe lamp without cut-off filter, 900 W/m2; 15 uM Fe2+",
+     "parent_value": 78.08,
+     "parent_unit": "% UV254 removal",
+     "carbon_value": 51.8,
+     "carbon_unit": "% DOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.13]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.13]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fe3+",
+     "settings": "[DOM] = 8 mgC/L (SRNOM), [PMS]0 = 1 mM, 300 W Xe lamp without cut-off filter, 900 W/m2; 15 uM Fe3+ (Fe2(SO4)3)",
+     "parent_value": 87.9,
+     "parent_unit": "% UV254 removal",
+     "carbon_value": 68.05,
+     "carbon_unit": "% DOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Chloride series in the Fe3+/DOM/PMS/solar system, Fig. 8c (UV254 and DOC removal rate)",
+   "varied": "added chloride (0, 1, 10, 50 mM)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "DOC"
+   },
+   "conditions": [
+    {
+     "label": "0 mM Cl-",
+     "settings": "[DOM] = 8 mgC/L, [Fe(III)]0 = 15 uM, [PMS]0 = 1 mM, simulated solar light; 0 mM Cl-",
+     "parent_value": 87.9,
+     "parent_unit": "% UV254 removal",
+     "carbon_value": 68.05,
+     "carbon_unit": "% DOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p12.4]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.4]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "1 mM Cl-",
+     "settings": "[DOM] = 8 mgC/L, [Fe(III)]0 = 15 uM, [PMS]0 = 1 mM, simulated solar light; 1 mM Cl-",
+     "parent_value": 87.32,
+     "parent_unit": "% UV254 removal",
+     "carbon_value": 66.02,
+     "carbon_unit": "% DOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p12.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.4]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "10 mM Cl-",
+     "settings": "[DOM] = 8 mgC/L, [Fe(III)]0 = 15 uM, [PMS]0 = 1 mM, simulated solar light; 10 mM Cl-",
+     "parent_value": 85.55,
+     "parent_unit": "% UV254 removal",
+     "carbon_value": 63.3,
+     "carbon_unit": "% DOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p12.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "50 mM Cl-",
+     "settings": "[DOM] = 8 mgC/L, [Fe(III)]0 = 15 uM, [PMS]0 = 1 mM, simulated solar light; 50 mM Cl-",
+     "parent_value": 84.28,
+     "parent_unit": "% UV254 removal",
+     "carbon_value": 60.4,
+     "carbon_unit": "% DOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p12.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.4]",
+      "figure_read": true,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

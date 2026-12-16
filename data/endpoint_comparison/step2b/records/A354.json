@@ -1,0 +1,1667 @@
+{
+ "id": "A354",
+ "doi": "10.1016/j.chemosphere.2023.137825",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "3a1a1a21333421ed0f6c2264e1a72a58cae18d1a282d5a25d4bd13b21a508944",
+   "slices_total": 12
+  },
+  {
+   "label": "si1",
+   "sha256": "932e13ad4497b12faf3ffef137b7c049a67464e6287508615e3f2bc88e19e753",
+   "slices_total": 6
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Table S3 (SI): experimental data sets for ANN training and testing, 64 rows",
+   "varied": "catalyst preparation parameters of SrFexZr1-xO3-d (PEG addition, calcination time t, aging time T, ammonia addition NH3, iron doping Fe); ozonation conditions fixed",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Table S3 row 1",
+     "settings": "PEG 0.06; t 4.00; T 20.0; NH3 7.406; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 88.77,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 17.38,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 2",
+     "settings": "PEG 0.14; t 4.00; T 20.0; NH3 7.406; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 79.02,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 7.77,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 3",
+     "settings": "PEG 0.06; t 8.00; T 20.0; NH3 7.406; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 85.21,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 17.62,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 4",
+     "settings": "PEG 0.14; t 8.00; T 20.0; NH3 7.406; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 80.47,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 13.2,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 5",
+     "settings": "PEG 0.06; t 4.00; T 28.0; NH3 7.406; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 81.89,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 21.42,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 6",
+     "settings": "PEG 0.14; t 4.00; T 28.0; NH3 7.406; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 81.76,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 21.79,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 7",
+     "settings": "PEG 0.06; t 8.00; T 28.0; NH3 7.406; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 82.93,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 15.88,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 8",
+     "settings": "PEG 0.14; t 8.00; T 28.0; NH3 7.406; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 83.76,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 17.17,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 9",
+     "settings": "PEG 0.06; t 4.00; T 20.0; NH3 9.522; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 81.75,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 10.33,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 10",
+     "settings": "PEG 0.14; t 4.00; T 20.0; NH3 9.522; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 81.42,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 16.84,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 11",
+     "settings": "PEG 0.06; t 8.00; T 20.0; NH3 9.522; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 88.59,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 13.72,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 12",
+     "settings": "PEG 0.14; t 8.00; T 20.0; NH3 9.522; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 76.45,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 9.76,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 13",
+     "settings": "PEG 0.06; t 4.00; T 28.0; NH3 9.522; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 79.52,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 17.41,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 14",
+     "settings": "PEG 0.14; t 4.00; T 28.0; NH3 9.522; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 77.56,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 22.09,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 15",
+     "settings": "PEG 0.06; t 8.00; T 28.0; NH3 9.522; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 84.97,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 17.44,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 16",
+     "settings": "PEG 0.14; t 8.00; T 28.0; NH3 9.522; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 85.31,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 23.83,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 17",
+     "settings": "PEG 0.06; t 4.00; T 20.0; NH3 7.406; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 78.87,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 19.99,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 18",
+     "settings": "PEG 0.14; t 4.00; T 20.0; NH3 7.406; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 80.1,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 18.39,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 19",
+     "settings": "PEG 0.06; t 8.00; T 20.0; NH3 7.406; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 76.73,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 17.86,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 20",
+     "settings": "PEG 0.14; t 8.00; T 20.0; NH3 7.406; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 75.48,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 16.18,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 21",
+     "settings": "PEG 0.06; t 4.00; T 28.0; NH3 7.406; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 80.43,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 17.74,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 22",
+     "settings": "PEG 0.14; t 4.00; T 28.0; NH3 7.406; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 78.87,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 11.55,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 23",
+     "settings": "PEG 0.06; t 8.00; T 28.0; NH3 7.406; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 83.03,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 12.97,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 24",
+     "settings": "PEG 0.14; t 8.00; T 28.0; NH3 7.406; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 81.62,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 11.17,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 25",
+     "settings": "PEG 0.06; t 4.00; T 20.0; NH3 9.522; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 65.16,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 7.08,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 26",
+     "settings": "PEG 0.14; t 4.00; T 20.0; NH3 9.522; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 66.9,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 10.75,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 27",
+     "settings": "PEG 0.06; t 8.00; T 20.0; NH3 9.522; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 73.33,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 15.04,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 28",
+     "settings": "PEG 0.14; t 8.00; T 20.0; NH3 9.522; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 79.01,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 14.66,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 29",
+     "settings": "PEG 0.06; t 4.00; T 28.0; NH3 9.522; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 80.91,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 14.18,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 30",
+     "settings": "PEG 0.14; t 4.00; T 28.0; NH3 9.522; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 83.51,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 18.06,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 31",
+     "settings": "PEG 0.06; t 8.00; T 28.0; NH3 9.522; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 79.89,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 16.4,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 32",
+     "settings": "PEG 0.14; t 8.00; T 28.0; NH3 9.522; Fe 0.04 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 83.84,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 16.46,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 33",
+     "settings": "PEG 0.01; t 6.00; T 24.0; NH3 8.464; Fe 0.03 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 90.48,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 21.86,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 34",
+     "settings": "PEG 0.20; t 6.00; T 24.0; NH3 8.464; Fe 0.03 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 85.21,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 16.91,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 35",
+     "settings": "PEG 0.10; t 1.24; T 24.0; NH3 8.464; Fe 0.03 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 85.55,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 23.93,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 36",
+     "settings": "PEG 0.10; t 10.76; T 24.0; NH3 8.464; Fe 0.03 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 85.85,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 15.74,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 37",
+     "settings": "PEG 0.10; t 6.00; T 14.5; NH3 8.464; Fe 0.03 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 83.63,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 19.61,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 38",
+     "settings": "PEG 0.10; t 6.00; T 33.5; NH3 8.464; Fe 0.03 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 87.69,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 21.23,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 39",
+     "settings": "PEG 0.10; t 6.00; T 24.0; NH3 5.948; Fe 0.03 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 85.97,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 17.24,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 40",
+     "settings": "PEG 0.10; t 6.00; T 24.0; NH3 10.98; Fe 0.03 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 86.03,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 23.41,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 41",
+     "settings": "PEG 0.10; t 6.00; T 24.0; NH3 8.464; Fe 0.01 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 86.58,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 25.66,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 42",
+     "settings": "PEG 0.10; t 6.00; T 24.0; NH3 8.464; Fe 0.05 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 79.29,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 15.91,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 43",
+     "settings": "PEG 0.10; t 6.00; T 24.0; NH3 8.464; Fe 0.03 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 73.14,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 14.3,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 44",
+     "settings": "PEG 0.14; t 8.00; T 28.0; NH3 9.520; Fe 0.02 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 77.38,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 12.88,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 45",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 4.950; Fe 0.17 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 100.0,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 14.35,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 46",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 4.950; Fe 0.17 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 85.37,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 8.14,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 47",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 4.950; Fe 0.17 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 85.37,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 8.14,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 48",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 4.950; Fe 0.17 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 82.94,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 8.5,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 49",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.050; Fe 0.15 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 99.0,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 16.45,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 50",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.050; Fe 0.15 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 88.43,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 10.66,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 51",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.050; Fe 0.15 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 97.06,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 12.48,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 52",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.050; Fe 0.15 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 97.37,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 12.75,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 53",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.150; Fe 0.13 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 91.22,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 19.59,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 54",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.150; Fe 0.13 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 88.43,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 9.2,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 55",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.150; Fe 0.13 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 100.0,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 24.57,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 56",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.150; Fe 0.13 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 100.0,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 15.38,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 57",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.250; Fe 0.11 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 98.85,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 19.38,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 58",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.250; Fe 0.11 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 92.34,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 12.32,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 59",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.250; Fe 0.11 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 88.11,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 16.61,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 60",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.250; Fe 0.11 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 100.0,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 16.38,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 61",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.350; Fe 0.09 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 100.0,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 16.93,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 62",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.350; Fe 0.09 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 100.0,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 12.38,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 63",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.350; Fe 0.09 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 100.0,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 12.38,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Table S3 row 64",
+     "settings": "PEG 0.19; t 1.25; T 26.5; NH3 5.350; Fe 0.09 (column heads as printed: PEG, t, T, NH3, Fe)",
+     "parent_value": 100.0,
+     "parent_unit": "% m-cresol conversion rate",
+     "carbon_value": 16.25,
+     "carbon_unit": "% TOC removal rate",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "Table S3 [p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fig. 5: ozone alone vs non-reduced and reduced SrFexZr1-xO3-d (x = 0.09-0.17)",
+   "varied": "catalyst (none; Fe content x = 0.09, 0.11, 0.13, 0.15, 0.17; before vs after H2 reduction)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "O3 alone",
+     "settings": "ozone 130 mg/L, 37 mL/min, 200 mL of 100 ppm m-cresol, no catalyst",
+     "parent_value": 80,
+     "parent_unit": "% m-cresol conversion at 20 min",
+     "carbon_value": 6.9,
+     "carbon_unit": "% TOC removal (about; text: less than 10%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5a [p6.1]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3 + non-reduced x = 0.09",
+     "settings": "ozone as above + 1 g non-reduced SrFexZr1-xO3-d, x = 0.09",
+     "parent_value": 100,
+     "parent_unit": "% m-cresol conversion at 20 min (about)",
+     "carbon_value": 16.2,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 5b [p6.2]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5a [p6.1]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3 + non-reduced x = 0.11",
+     "settings": "ozone as above + 1 g non-reduced SrFexZr1-xO3-d, x = 0.11",
+     "parent_value": 88,
+     "parent_unit": "% m-cresol conversion at 20 min (about)",
+     "carbon_value": 16.4,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 5b [p6.2]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5a [p6.1]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3 + non-reduced SrFe0.13Zr0.87O3-d",
+     "settings": "ozone as above + 1 g non-reduced catalyst x = 0.13",
+     "parent_value": 100,
+     "parent_unit": "% m-cresol conversion at 20 min ('up to 100%')",
+     "carbon_value": 18,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3 + non-reduced x = 0.15",
+     "settings": "ozone as above + 1 g non-reduced SrFexZr1-xO3-d, x = 0.15",
+     "parent_value": 97,
+     "parent_unit": "% m-cresol conversion at 20 min (about)",
+     "carbon_value": 12.7,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 5b [p6.2]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5a [p6.1]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3 + non-reduced x = 0.17",
+     "settings": "ozone as above + 1 g non-reduced SrFexZr1-xO3-d, x = 0.17",
+     "parent_value": 85,
+     "parent_unit": "% m-cresol conversion at 20 min (about)",
+     "carbon_value": 8.5,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "Fig. 5b [p6.2]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5a [p6.1]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3 + reduced x = 0.09",
+     "settings": "ozone as above + 1 g reduced (8% H2/Ar, 800 C, 5 h) SrFexZr1-xO3-d, x = 0.09",
+     "parent_value": 100,
+     "parent_unit": "% m-cresol conversion at 20 min",
+     "carbon_value": 27.2,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5a [p6.1]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3 + reduced x = 0.11",
+     "settings": "ozone as above + 1 g reduced (8% H2/Ar, 800 C, 5 h) SrFexZr1-xO3-d, x = 0.11",
+     "parent_value": 100,
+     "parent_unit": "% m-cresol conversion at 20 min",
+     "carbon_value": 25.1,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5a [p6.1]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3 + reduced x = 0.13",
+     "settings": "ozone as above + 1 g reduced (8% H2/Ar, 800 C, 5 h) SrFexZr1-xO3-d, x = 0.13",
+     "parent_value": 100,
+     "parent_unit": "% m-cresol conversion at 20 min",
+     "carbon_value": 30,
+     "carbon_unit": "% TOC removal ('close to 30%')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3 + reduced x = 0.15",
+     "settings": "ozone as above + 1 g reduced (8% H2/Ar, 800 C, 5 h) SrFexZr1-xO3-d, x = 0.15",
+     "parent_value": 100,
+     "parent_unit": "% m-cresol conversion at 20 min",
+     "carbon_value": 15.5,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5a [p6.1]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3 + reduced x = 0.17",
+     "settings": "ozone as above + 1 g reduced (8% H2/Ar, 800 C, 5 h) SrFexZr1-xO3-d, x = 0.17",
+     "parent_value": 100,
+     "parent_unit": "% m-cresol conversion at 20 min",
+     "carbon_value": 12.7,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5a [p6.1]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Reduced catalysts: first-order rate (Table S6, SI) with TOC removal (Fig. 5a)",
+   "varied": "Fe content x = 0.09-0.17 of the reduced catalyst",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "rate_constant"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "O3 + reduced x = 0.09",
+     "settings": "ozone 130 mg/L, 37 mL/min + 1 g reduced SrFexZr1-xO3-d, x = 0.09, 200 mL of 100 ppm m-cresol",
+     "parent_value": 0.17157,
+     "parent_unit": "slope of -ln(C/C0) vs time ('Slope value indicates the reaction rate'; unit not printed, time axis in min)",
+     "carbon_value": 27.2,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S6 [p5.17]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5a [p6.1]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3 + reduced x = 0.11",
+     "settings": "ozone 130 mg/L, 37 mL/min + 1 g reduced SrFexZr1-xO3-d, x = 0.11, 200 mL of 100 ppm m-cresol",
+     "parent_value": 0.16916,
+     "parent_unit": "slope of -ln(C/C0) vs time ('Slope value indicates the reaction rate'; unit not printed, time axis in min)",
+     "carbon_value": 25.1,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S6 [p5.17]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5a [p6.1]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3 + reduced x = 0.13",
+     "settings": "ozone 130 mg/L, 37 mL/min + 1 g reduced SrFexZr1-xO3-d, x = 0.13, 200 mL of 100 ppm m-cresol",
+     "parent_value": 0.11355,
+     "parent_unit": "slope of -ln(C/C0) vs time ('Slope value indicates the reaction rate'; unit not printed, time axis in min)",
+     "carbon_value": 30,
+     "carbon_unit": "% TOC removal ('close to 30%')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S6 [p5.17]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3 + reduced x = 0.15",
+     "settings": "ozone 130 mg/L, 37 mL/min + 1 g reduced SrFexZr1-xO3-d, x = 0.15, 200 mL of 100 ppm m-cresol",
+     "parent_value": 0.22191,
+     "parent_unit": "slope of -ln(C/C0) vs time ('Slope value indicates the reaction rate'; unit not printed, time axis in min)",
+     "carbon_value": 15.5,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S6 [p5.17]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5a [p6.1]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3 + reduced x = 0.17",
+     "settings": "ozone 130 mg/L, 37 mL/min + 1 g reduced SrFexZr1-xO3-d, x = 0.17, 200 mL of 100 ppm m-cresol",
+     "parent_value": 0.21015,
+     "parent_unit": "slope of -ln(C/C0) vs time ('Slope value indicates the reaction rate'; unit not printed, time axis in min)",
+     "carbon_value": 12.7,
+     "carbon_unit": "% TOC removal (about)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "Table S6 [p5.17]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "Fig. 5a [p6.1]; caption [p6.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  }
+ ]
+}

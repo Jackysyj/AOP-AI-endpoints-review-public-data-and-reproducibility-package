@@ -1,0 +1,12 @@
+name,value,definition,source
+sr_items,19,values re-read: coded ambiguous or not found in twelve core fields,data/human_second_reader/second_reader_worksheet_20261122.csv; _returned_20261124.csv; _returned_20261126.csv
+sr_studies,11,studies these values come from,data/human_second_reader/second_reader_worksheet_20261122.csv; _returned_20261124.csv; _returned_20261126.csv
+sr_record_ambiguous,3,"of these values, coded ambiguous in the record",data/human_second_reader/second_reader_worksheet_20261122.csv; _returned_20261124.csv; _returned_20261126.csv
+sr_record_not_found,16,"of these values, coded not found in the record",data/human_second_reader/second_reader_worksheet_20261122.csv; _returned_20261124.csv; _returned_20261126.csv
+sr_status_agree,16,statuses the second reader and the record agree on,data/human_second_reader/second_reader_worksheet_20261122.csv; _returned_20261124.csv; _returned_20261126.csv
+sr_status_disagree,3,statuses they differ on,data/human_second_reader/second_reader_worksheet_20261122.csv; _returned_20261124.csv; _returned_20261126.csv
+sr_expert_kept,19,"of the reader's statuses, kept by the expert's check",data/human_second_reader/second_reader_worksheet_20261122.csv; _returned_20261124.csv; _returned_20261126.csv
+sr_ruled_for_record,2,differences settled for the record's status,data/human_second_reader/second_reader_worksheet_20261122.csv; _returned_20261124.csv; _returned_20261126.csv
+sr_record_corrected,1,differences in which neither status stood (record corrected to not reported),data/human_second_reader/second_reader_worksheet_20261122.csv; _returned_20261124.csv; _returned_20261126.csv
+sr_no_wet_check_if_reader,19,studies with no wet check of any kind if the reader's call on item 3 were taken,recode_counts no_wet_check minus item 3
+sr_no_wet_check_own_if_reader,14,own-data studies with no wet check if the reader's call on item 3 were taken,recode_counts no_wet_check_own minus item 3

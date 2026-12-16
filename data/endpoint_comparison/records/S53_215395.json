@@ -1,0 +1,182 @@
+{
+ "id": "S53_215395",
+ "doi": "10.12913/22998624/215395",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "6487eb66b4a1f6b6ff91efb349225607dd978c70efcccb03cec069d0c2d537c5",
+   "slices_total": 12
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Atrazine: homogeneous solar photo-Fenton vs heterogeneous solar TiO2/H2O2, best conditions (Fig. 3a, Fig. 7a, Table 1)",
+   "varied": "oxidant/catalyst system and its settings: homogeneous Fe2+ 20 mg/L + H2O2 1200 mg/L, pH 2.9 vs heterogeneous TiO2 300 mg/L + H2O2 2000 mg/L, pH 4.5; solar CPC pilot plant",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "homogeneous photo-Fenton",
+     "settings": "ATZ 20 mg/L, Fe2+ 20 mg/L, H2O2 1200 mg/L, pH 2.9, t30W 20.5 min",
+     "parent_value": 95.7,
+     "parent_unit": "% ATZ removal",
+     "carbon_value": 45,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "heterogeneous TiO2",
+     "settings": "TiO2 300 mg/L, H2O2 2000 mg/L, pH 4.5, t30W 45.3 min (initial ATZ concentration not found in the text)",
+     "parent_value": 92,
+     "parent_unit": "% ATZ removal",
+     "carbon_value": 43,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.9]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Alachlor: homogeneous solar photo-Fenton vs heterogeneous solar TiO2/H2O2, best conditions (Fig. 3b, Fig. 7b, Table 1)",
+   "varied": "oxidant/catalyst system: homogeneous Fe2+ 20 mg/L + H2O2 1600 mg/L, pH 2.9 vs heterogeneous TiO2 200 mg/L + H2O2 2000 mg/L, pH 4.5",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "homogeneous photo-Fenton",
+     "settings": "ALC 45 mg/L ([p8.3]), Fe2+ 20 mg/L, H2O2 1600 mg/L, pH 2.9, t30W 15.8 min",
+     "parent_value": 100,
+     "parent_unit": "% ALC removal",
+     "carbon_value": 74,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "heterogeneous TiO2",
+     "settings": "TiO2 200 mg/L, H2O2 2000 mg/L, pH 4.5, t30W 57.3 min (initial ALC concentration not found in the text)",
+     "parent_value": 96,
+     "parent_unit": "% ALC removal (text names DIZ; see notes)",
+     "carbon_value": 73,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.10]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.10]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Diazinon: homogeneous solar photo-Fenton vs heterogeneous solar TiO2/H2O2, best conditions (Fig. 3c, Fig. 7c, Table 1)",
+   "varied": "oxidant/catalyst system: homogeneous Fe2+ 20 mg/L + H2O2 1200 mg/L, pH 2.9 vs heterogeneous TiO2 200 mg/L + H2O2 1200 mg/L, pH 4.5",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "homogeneous photo-Fenton",
+     "settings": "DIZ 30 mg/L ([p8.5]), Fe2+ 20 mg/L, H2O2 1200 mg/L, pH 2.9, t30W 13.8 min",
+     "parent_value": 100,
+     "parent_unit": "% DIZ removal",
+     "carbon_value": 80,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "heterogeneous TiO2",
+     "settings": "TiO2 200 mg/L, H2O2 1200 mg/L, pH 4.5, t30W 55.1 min (initial DIZ concentration not found in the text)",
+     "parent_value": 100,
+     "parent_unit": "% DIZ removal",
+     "carbon_value": 76,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

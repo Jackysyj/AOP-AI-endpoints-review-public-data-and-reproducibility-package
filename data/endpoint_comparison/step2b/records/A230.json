@@ -1,0 +1,18 @@
+{
+ "id": "A230",
+ "doi": "10.1016/j.colsurfa.2025.138578",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "2cbbc291241632fcfdbbbff72b155624521d240d48d4a42973574227f62f6ed8",
+   "slices_total": 17
+  },
+  {
+   "label": "si1",
+   "sha256": "c7aa54d3e348224690ff44c317eed146f22e27d4f3310d33b22cd1b61be4cf63",
+   "slices_total": 1
+  }
+ ],
+ "paired_sets": []
+}

@@ -1,0 +1,83 @@
+name,value,definition
+field_rerun_year,2026,"year the frozen query was rerun (protocols/wos_rerun_20261122.md, run log)"
+field_rerun_day,22,day of month of the rerun (22 November)
+field_from_year,2014,first publication year of the rerun (PY limit)
+field_wos_reread_pct,10,"re-read sample, percent of records (printed rounded)"
+field_wos_records,"3,908","records returned by the frozen Topic-field query rerun on 22 November 2026 (Article or Review, 2014-2027)"
+field_wos_eligible,733,records screened as eligible AI studies of AOPs for water
+field_wos_uncertain,124,"records screened as uncertain (boundary cases, not decidable from the abstract)"
+field_wos_excluded,"3,051",records excluded
+field_wos_reread_agree,389,re-read records with the same screening decision
+field_wos_reread_n,391,records in the random 10% re-read
+field_coded_in_eligible,45,"of the coded studies, those among the eligible records"
+field_frame,688,"eligible records outside the coded studies, the sampling frame"
+field_strata,9,strata: three publication periods by three process groups
+field_sample_main,100,studies drawn for full-text reading
+field_sample_reread,15,studies drawn for an independent second reading
+field_ci_level,95,interval level of the field estimate (scheme section 8)
+field_abstract_any,282,eligible abstracts that report at least one of the six checks
+field_abstract_any_pct,38,"the same, percent of eligible abstracts (printed rounded)"
+field_abstract46_ftpos,37,checks the coded studies in the eligible set reported in full text (study-check pairs)
+field_abstract46_hit,21,"of those, checks their abstracts also report"
+field_sample_read,95,"drawn studies obtained and read (version of record, main text and SI)"
+field_sample_missing,5,"drawn studies not obtained, not replaced (printed as a word)"
+field_bound_n_missing,7,studies in the bounds: sample studies plus uncertain records not obtained (printed as a word)
+field_sample_ineligible,2,studies read that were not eligible on reading (printed as a word)
+field_sample_eligible,93,studies read that were eligible on reading (denominator of the abstract-against-full-text table; 12-11)
+field_reread_obtained,14,second-reading studies obtained and read twice; both readings agree on each of the six checks and on none
+field_reread_treat_agree,12,"of those, readings agreeing on the treatment claim"
+field_reread_elig_agree,13,"of those, readings agreeing on eligibility"
+field_none_pct,49.1,"eligible studies reporting none of the six checks, field estimate (%)"
+field_none_ci_low,40.6,"95% interval, lower (Wilson, effective n)"
+field_none_ci_high,57.6,"95% interval, upper"
+field_none_bound_low,45.4,bound: the missing studies all report at least one check
+field_none_bound_high,52.2,bound: the missing studies all report none
+field_none_treat_pct,54.8,"studies claiming to predict treatment performance reporting none, field estimate (%)"
+field_none_treat_ci_low,45.2,"95% interval, lower"
+field_none_treat_ci_high,64.1,"95% interval, upper"
+field_none_treat_bound_low,50.2,bound: the missing studies all report at least one check
+field_none_treat_bound_high,58.3,bound: the missing studies all report none
+field_none_diff_pp,7.4,"frame minus 53, none of the six, all studies; printed as 'points lower' (value is negative)"
+field_none_diff_ci_low,22.9,"95% interval of the difference, lower, printed with a minus sign"
+field_none_diff_ci_high,8.8,"95% interval of the difference, upper"
+field_none_treat_diff_pp,3.6,"frame minus 53, none of the six, claimants; printed as 'points lower' (value is negative)"
+field_none_treat_diff_ci_low,20.4,"95% interval of the difference, lower, printed with a minus sign"
+field_none_treat_diff_ci_high,13.9,"95% interval of the difference, upper"
+field_n_comparisons,14,"comparisons of the field (frame) with the coded studies: six checks and none of the six, all studies and claimants"
+field_abs_sens_min,25,"sample: lowest share of full-text checks that the abstract also reports, across the six checks (%)"
+field_abs_sens_max,65,"sample: highest share of full-text checks that the abstract also reports, across the six checks (%)"
+field_bioassay_frame_pct,15.3,"eligible studies outside the coded studies (the frame) with a toxicity bioassay, estimate (%)"
+field_bioassay_53_pct,5.8,the coded studies with a toxicity bioassay (%)
+field_bioassay_diff_pp,9.6,"frame minus 53, percentage points; the largest of the 14 differences"
+field_bioassay_diff_ci_low,1.7,"95% interval of the difference, lower (Newcombe-type: design-based frame limits with Wilson limits of the coded studies), printed with a minus sign"
+field_bioassay_diff_ci_high,18.1,"95% interval of the difference, upper"
+field9_none_pct,49.1,"nine-stratum estimate (screened-eligible frame only, SI): none of the six (%)"
+field9_none_ci_low,40.5,"nine-stratum estimate (screened-eligible frame only, SI): 95% interval, lower"
+field9_none_ci_high,57.6,"nine-stratum estimate (screened-eligible frame only, SI): 95% interval, upper"
+field9_none_bound_low,46.4,"nine-stratum estimate (screened-eligible frame only, SI): bound, low"
+field9_none_bound_high,51.2,"nine-stratum estimate (screened-eligible frame only, SI): bound, high"
+field9_none_treat_pct,54.8,"nine-stratum estimate (screened-eligible frame only, SI): none of the six (%)"
+field9_none_treat_ci_low,45.2,"nine-stratum estimate (screened-eligible frame only, SI): 95% interval, lower"
+field9_none_treat_ci_high,64.1,"nine-stratum estimate (screened-eligible frame only, SI): 95% interval, upper"
+field9_none_treat_bound_low,51.6,"nine-stratum estimate (screened-eligible frame only, SI): bound, low"
+field9_none_treat_bound_high,57.2,"nine-stratum estimate (screened-eligible frame only, SI): bound, high"
+field_none_readerE0,47.8,"ten strata with the readers' eligibility codes (U03, U09 eligible): none of the six, all (%)"
+field_none_treat_readerE0,54.8,"ten strata with the readers' eligibility codes (U03, U09 eligible): none of the six, claimants (%)"
+field_realwater_readerE0,26.9,"ten strata with the readers' eligibility codes (U03, U09 eligible): real water, all (%)"
+field_realwater_pct,25.0,"eligible studies with real water, field estimate (%)"
+field9_realwater_pct,24.3,"the same, nine strata (%)"
+unc_drawn,15,uncertain records drawn (protocol B4)
+unc_read,13,drawn records read and coded
+unc_not_obtained,2,drawn records not obtained or not coded (not replaced)
+unc_eligible,2,records read that are eligible on full text (adjudicated)
+unc_eligible_pct,15.4,share eligible among the records read (%)
+unc_eligible_ci_low,4.3,"Wilson 95% CI, lower (%)"
+unc_eligible_ci_high,42.2,"Wilson 95% CI, upper (%)"
+unc_eligible_bound_low,13.3,bound: records not obtained all not eligible (%)
+unc_eligible_bound_high,26.7,bound: records not obtained all eligible (%)
+unc_eligible_reader,4,eligible as the readers coded them (before adjudication)
+unc_borderline_changed,2,eligibility changed at adjudication
+unc_retracted,1,records read that carry a retraction notice
+unc_eligible_pct_no_retracted,16.7,share eligible without the retracted record (%)
+unc_eligible_claim_treat,0,eligible records claiming treatment-performance prediction
+unc_population_eligible_est,19,estimated eligible studies among the 124 uncertain records (rounded to a whole study)

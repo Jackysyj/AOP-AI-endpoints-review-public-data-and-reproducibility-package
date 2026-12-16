@@ -1,0 +1,1686 @@
+file,column,meaning
+data/abstract_codes/adjudication.csv,aid,record number A001-A734 of the eligible records (abstract reading)
+data/abstract_codes/adjudication.csv,field,item name
+data/abstract_codes/adjudication.csv,primary,code of the first reading
+data/abstract_codes/adjudication.csv,reread,code of the second reading
+data/abstract_codes/adjudication.csv,final_code,code after adjudication
+data/coded_studies/coded_evidence.csv,doi,DOI of the study
+data/coded_studies/coded_evidence.csv,field,item name
+data/coded_studies/coded_evidence.csv,status,"status of the value (reported, not_found, ambiguous, not_applicable; in the refit tables: whether the design or equation could be used)"
+data/coded_studies/coded_evidence.csv,value,value as coded or computed
+data/coded_studies/coded_evidence.csv,file,"file in which the evidence stands (main = main text, si1, si2 = SI files)"
+data/coded_studies/coded_evidence.csv,locator,"page and block of the evidence in the converted file, [page.block]"
+data/coded_studies/coded_evidence.csv,figure_read,whether a value was read from a figure
+data/coded_studies/coded_studies.csv,doi,DOI of the study
+data/coded_studies/coded_studies.csv,key,study key (DOI with underscores)
+data/coded_studies/coded_studies.csv,year,publication year
+data/coded_studies/coded_studies.csv,reader,reader instance (code)
+data/coded_studies/coded_studies.csv,A1_status,"field A1 (study design), status"
+data/coded_studies/coded_studies.csv,A1_value,"field A1 (study design), value"
+data/coded_studies/coded_studies.csv,A2_status,"field A2 (model proposed material made), status"
+data/coded_studies/coded_studies.csv,A2_value,"field A2 (model proposed material made), value"
+data/coded_studies/coded_studies.csv,A3_status,"field A3 (aop family), status"
+data/coded_studies/coded_studies.csv,A3_value,"field A3 (aop family), value"
+data/coded_studies/coded_studies.csv,A4_status,"field A4 (target), status"
+data/coded_studies/coded_studies.csv,A4_value,"field A4 (target), value"
+data/coded_studies/coded_studies.csv,A5_status,"field A5 (catalyst or electrode), status"
+data/coded_studies/coded_studies.csv,A5_value,"field A5 (catalyst or electrode), value"
+data/coded_studies/coded_studies.csv,A6_status,"field A6 (water matrix), status"
+data/coded_studies/coded_studies.csv,A6_value,"field A6 (water matrix), value"
+data/coded_studies/coded_studies.csv,A7_status,"field A7 (scale), status"
+data/coded_studies/coded_studies.csv,A7_value,"field A7 (scale), value"
+data/coded_studies/coded_studies.csv,B1_status,"field B1 (data basis), status"
+data/coded_studies/coded_studies.csv,B1_value,"field B1 (data basis), value"
+data/coded_studies/coded_studies.csv,B2_status,"field B2 (n records), status"
+data/coded_studies/coded_studies.csv,B2_value,"field B2 (n records), value"
+data/coded_studies/coded_studies.csv,B3_status,"field B3 (model family), status"
+data/coded_studies/coded_studies.csv,B3_value,"field B3 (model family), value"
+data/coded_studies/coded_studies.csv,B4_status,"field B4 (model task), status"
+data/coded_studies/coded_studies.csv,B4_value,"field B4 (model task), value"
+data/coded_studies/coded_studies.csv,C1_status,"field C1 (modeled endpoint), status"
+data/coded_studies/coded_studies.csv,C1_value,"field C1 (modeled endpoint), value"
+data/coded_studies/coded_studies.csv,C2_status,"field C2 (headline removal), status"
+data/coded_studies/coded_studies.csv,C2_value,"field C2 (headline removal), value"
+data/coded_studies/coded_studies.csv,C3_status,"field C3 (rate constant), status"
+data/coded_studies/coded_studies.csv,C3_value,"field C3 (rate constant), value"
+data/coded_studies/coded_studies.csv,C4_status,"field C4 (mineralization measured), status"
+data/coded_studies/coded_studies.csv,C4_value,"field C4 (mineralization measured), value"
+data/coded_studies/coded_studies.csv,C5_status,"field C5 (products measured), status"
+data/coded_studies/coded_studies.csv,C5_value,"field C5 (products measured), value"
+data/coded_studies/coded_studies.csv,C6_status,"field C6 (toxicity), status"
+data/coded_studies/coded_studies.csv,C6_value,"field C6 (toxicity), value"
+data/coded_studies/coded_studies.csv,D1_status,"field D1 (validation scheme), status"
+data/coded_studies/coded_studies.csv,D1_value,"field D1 (validation scheme), value"
+data/coded_studies/coded_studies.csv,D2_status,"field D2 (test metric), status"
+data/coded_studies/coded_studies.csv,D2_value,"field D2 (test metric), value"
+data/coded_studies/coded_studies.csv,D3_status,"field D3 (wet check), status"
+data/coded_studies/coded_studies.csv,D3_value,"field D3 (wet check), value"
+data/coded_studies/coded_studies.csv,D4_status,"field D4 (preprocessing before split), status"
+data/coded_studies/coded_studies.csv,D4_value,"field D4 (preprocessing before split), value"
+data/coded_studies/coded_studies.csv,E1_status,"field E1 (wet mechanism evidence), status"
+data/coded_studies/coded_studies.csv,E1_value,"field E1 (wet mechanism evidence), value"
+data/coded_studies/coded_studies.csv,E2_status,"field E2 (model attribution), status"
+data/coded_studies/coded_studies.csv,E2_value,"field E2 (model attribution), value"
+data/coded_studies/coded_studies.csv,E3_status,"field E3 (attribution used as mechanism), status"
+data/coded_studies/coded_studies.csv,E3_value,"field E3 (attribution used as mechanism), value"
+data/coded_studies/coded_studies.csv,E4_status,"field E4 (reuse or leaching), status"
+data/coded_studies/coded_studies.csv,E4_value,"field E4 (reuse or leaching), value"
+data/coded_studies/coded_studies.csv,F1_status,"field F1 (claim level), status"
+data/coded_studies/coded_studies.csv,F1_value,"field F1 (claim level), value"
+data/coded_studies/coded_studies.csv,F2_status,"field F2 (data availability), status"
+data/coded_studies/coded_studies.csv,F2_value,"field F2 (data availability), value"
+data/coded_studies/coded_studies.csv,F3_status,"field F3 (code availability), status"
+data/coded_studies/coded_studies.csv,F3_value,"field F3 (code availability), value"
+data/coded_studies/derived_fields.csv,key,study key (DOI with underscores)
+data/coded_studies/derived_fields.csv,score_basis,basis of the model score reported
+data/coded_studies/derived_fields.csv,heldout_r2,R2 on held-out data
+data/coded_studies/derived_fields.csv,r_reported_as_r2,whether a correlation coefficient is reported as R2
+data/coded_studies/derived_fields.csv,mineralization_relation,relation of the carbon measurement to the parent measurement
+data/coded_studies/derived_selectivity_saturation_20261210.csv,key,study key (DOI with underscores)
+data/coded_studies/derived_selectivity_saturation_20261210.csv,headline_class,class of the headline removal (rule of Section S3)
+data/coded_studies/derived_selectivity_saturation_20261210.csv,headline_value,"headline removal, %"
+data/coded_studies/derived_selectivity_saturation_20261210.csv,headline_note,remark on the headline value
+data/coded_studies/derived_selectivity_saturation_20261210.csv,selective,class of selective oxidant
+data/coded_studies/derived_selectivity_saturation_20261210.csv,selective_note,species named as the basis of the class
+data/coded_studies/env_studies.csv,key,study key (DOI with underscores)
+data/coded_studies/env_studies.csv,doi,DOI of the study
+data/coded_studies/env_studies.csv,label,"short label of the study, run, or estimate"
+data/coded_studies/env_studies.csv,H1_status,"field H1 (byproducts measured), status"
+data/coded_studies/env_studies.csv,H1_value,"field H1 (byproducts measured), value"
+data/coded_studies/env_studies.csv,H2_status,"field H2 (halides in test water), status"
+data/coded_studies/env_studies.csv,H2_value,"field H2 (halides in test water), value"
+data/coded_studies/env_studies.csv,H3_status,"field H3 (residual oxidant), status"
+data/coded_studies/env_studies.csv,H3_value,"field H3 (residual oxidant), value"
+data/coded_studies/env_studies.csv,H4_status,"field H4 (oxidant dose), status"
+data/coded_studies/env_studies.csv,H4_value,"field H4 (oxidant dose), value"
+data/coded_studies/env_studies.csv,H5_status,"field H5 (energy or cost metric), status"
+data/coded_studies/env_studies.csv,H5_value,"field H5 (energy or cost metric), value"
+data/coded_studies/env_studies.csv,H6_status,"field H6 (leaching vs limit), status"
+data/coded_studies/env_studies.csv,H6_value,"field H6 (leaching vs limit), value"
+data/coded_studies/env_studies.csv,H7_status,"field H7 (toxicity detail), status"
+data/coded_studies/env_studies.csv,H7_value,"field H7 (toxicity detail), value"
+data/coded_studies/env_studies.csv,H8_status,"field H8 (product identification), status"
+data/coded_studies/env_studies.csv,H8_value,"field H8 (product identification), value"
+data/coded_studies/env_studies.csv,H9_status,"field H9 (matrix constituents tested), status"
+data/coded_studies/env_studies.csv,H9_value,"field H9 (matrix constituents tested), value"
+data/coded_studies/env_studies.csv,H10_status,"field H10 (toc timing), status"
+data/coded_studies/env_studies.csv,H10_value,"field H10 (toc timing), value"
+data/coded_studies/env_studies.csv,H11_status,"field H11 (catalyst recovery and waste), status"
+data/coded_studies/env_studies.csv,H11_value,"field H11 (catalyst recovery and waste), value"
+data/coded_studies/env_studies.csv,H12_status,"field H12 (environmental claims), status"
+data/coded_studies/env_studies.csv,H12_value,"field H12 (environmental claims), value"
+data/coded_studies/study_labels.csv,key,study key (DOI with underscores)
+data/coded_studies/study_labels.csv,label,"short label of the study, run, or estimate"
+data/coded_studies/study_labels.csv,group,group of the row
+data/endpoint_comparison/step2/frame.csv,aid,record number A001-A734 of the eligible records (abstract reading)
+data/endpoint_comparison/step2/frame.csv,UT,Web of Science accession number
+data/endpoint_comparison/step2/frame.csv,DOI,DOI of the record (in the two full lists of records: printed for the coded studies only; use the accession number)
+data/endpoint_comparison/step2/frame.csv,toc_cod,"TOC, DOC, or COD reported (first of the six checks)"
+data/endpoint_comparison/step2/frame.csv,sample100_role,"role in the field sample (main, reserve, empty)"
+data/endpoint_comparison/triage.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/endpoint_comparison/triage.csv,doi,DOI of the study
+data/endpoint_comparison/triage.csv,decision,"decision (include, uncertain, exclude; not_retrieved = not found by the search)"
+data/endpoint_comparison/triage.csv,reason_from_earlier_record,reason taken from the coded record
+data/field_estimates/fieldest_A0_reproduction.csv,check,item or level of the check
+data/field_estimates/fieldest_A0_reproduction.csv,published,publication date or year
+data/field_estimates/fieldest_A0_reproduction.csv,recomputed,recomputed value
+data/field_estimates/fieldest_A0_reproduction.csv,match,True = the recomputed value equals the published one
+data/field_estimates/fieldest_A8_ladder_by_study.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/field_estimates/fieldest_A8_ladder_by_study.csv,doi,DOI of the study
+data/field_estimates/fieldest_A8_ladder_by_study.csv,rule,"rule set of the evidence ladder (S = items coded in all layers, F = all items, coded studies only)"
+data/field_estimates/fieldest_A8_ladder_by_study.csv,level,highest rung of the evidence ladder reached
+data/field_estimates/fieldest_A8_ladder_by_study.csv,next_rung,state of the next rung
+data/field_estimates/fieldest_A8_ladder_by_study.csv,level_category,"highest rung reached, with the state of the next"
+data/field_estimates/fieldest_A8_ladder_by_study.csv,rung2,state of rung 2
+data/field_estimates/fieldest_A8_ladder_by_study.csv,rung3,state of rung 3
+data/field_estimates/fieldest_A8_ladder_by_study.csv,rung4,state of rung 4
+data/field_estimates/fieldest_A8_ladder_by_study.csv,r2_run_at_choice,run at the setting chosen by the model
+data/field_estimates/fieldest_A8_ladder_by_study.csv,r3_carbon,TOC or COD measured
+data/field_estimates/fieldest_A8_ladder_by_study.csv,r3_oxidant,residual oxidant measured or removed
+data/field_estimates/fieldest_A8_ladder_by_study.csv,r3_products,products identified
+data/field_estimates/fieldest_A8_ladder_by_study.csv,r3_bioassay,bioassay
+data/field_estimates/fieldest_A8_ladder_by_study.csv,r3_real_water,real water
+data/field_estimates/fieldest_A8_ladder_by_study.csv,r3_byproducts_if_halide,by-products measured where halide is present
+data/field_estimates/fieldest_A8_ladder_by_study.csv,r4_metal_limit,leaching compared with a limit
+data/field_estimates/fieldest_A8_ladder_by_study.csv,r4_energy_chem_per_volume,energy and chemicals per volume treated
+data/field_estimates/fieldest_A8_ladder_by_study.csv,r4_heldout_or_other_lab,model or treatment tested on held-out sources or in another laboratory
+data/field_estimates/fieldest_A8_ladder_by_study.csv,D3,"field D3 (wet check), coded value"
+data/field_estimates/fieldest_A8_ladder_by_study.csv,D1,"field D1 (validation scheme), coded value"
+data/field_estimates/fieldest_A8_ladder_by_study.csv,H6,"field H6 (leaching vs limit), coded value"
+data/field_estimates/fieldest_A8_ladder_by_study.csv,H2_halide,halide in the test water
+data/field_estimates/fieldest_A8_ladder_by_study.csv,six_checks,"the six checks as a string of 0 and 1 (TOC or COD, products, bioassay, real water, by-products, leaching)"
+data/field_estimates/fieldest_A8_ladder_by_study.csv,H3,"field H3 (residual oxidant), coded value"
+data/field_estimates/fieldest_A8_ladder_by_study.csv,H4,"field H4 (oxidant dose), coded value"
+data/field_estimates/fieldest_A8_ladder_by_study.csv,H5,"field H5 (energy or cost metric), coded value"
+data/field_estimates/fieldest_A8_ladder_by_study.csv,H10,"field H10 (toc timing), coded value"
+data/field_estimates/fieldest_A8_ladder_counts.csv,rule,"rule set of the evidence ladder (S = items coded in all layers, F = all items, coded studies only)"
+data/field_estimates/fieldest_A8_ladder_counts.csv,level_category,"highest rung reached, with the state of the next"
+data/field_estimates/fieldest_A8_ladder_counts.csv,studies,number of studies
+data/field_estimates/fieldest_A8_ladder_item_counts.csv,rule,"rule set of the evidence ladder (S = items coded in all layers, F = all items, coded studies only)"
+data/field_estimates/fieldest_A8_ladder_item_counts.csv,item,item counted or shown
+data/field_estimates/fieldest_A8_ladder_item_counts.csv,state,"state of the item (met, not_met, undetermined, na; in the replicate table: first-choice class)"
+data/field_estimates/fieldest_A8_ladder_item_counts.csv,studies,number of studies
+data/field_estimates/fieldest_A_components_by_stratum.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/field_estimates/fieldest_A_components_by_stratum.csv,part,"layer of the study (sample, census or coded53, uncertain) or part of the table"
+data/field_estimates/fieldest_A_components_by_stratum.csv,stratum,"sampling stratum (census, nine period-by-process strata, uncertain)"
+data/field_estimates/fieldest_A_components_by_stratum.csv,N_h,number of records in the stratum
+data/field_estimates/fieldest_A_components_by_stratum.csv,n_h_read,number of studies read in the stratum
+data/field_estimates/fieldest_A_components_by_stratum.csv,weight,sampling weight N_h / n_h
+data/field_estimates/fieldest_A_components_by_stratum.csv,domain_n,1 = number of studies in the group
+data/field_estimates/fieldest_A_components_by_stratum.csv,outcome_k,number of studies with the outcome
+data/field_estimates/fieldest_A_components_by_stratum.csv,weighted_domain,weighted number in the group
+data/field_estimates/fieldest_A_components_by_stratum.csv,weighted_outcome,weighted number with the outcome
+data/field_estimates/fieldest_A_estimates.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/field_estimates/fieldest_A_estimates.csv,item,item counted or shown
+data/field_estimates/fieldest_A_estimates.csv,domain_feature,column that defines the group
+data/field_estimates/fieldest_A_estimates.csv,outcome_feature,column that defines the outcome
+data/field_estimates/fieldest_A_estimates.csv,label,"short label of the study, run, or estimate"
+data/field_estimates/fieldest_A_estimates.csv,combined_pct,"estimate for all eligible records, %"
+data/field_estimates/fieldest_A_estimates.csv,combined_ci_low,"estimate for all eligible records: 95% confidence interval, lower end"
+data/field_estimates/fieldest_A_estimates.csv,combined_ci_high,"estimate for all eligible records: 95% confidence interval, upper end"
+data/field_estimates/fieldest_A_estimates.csv,boot_low,"bootstrap interval, lower end"
+data/field_estimates/fieldest_A_estimates.csv,boot_high,"bootstrap interval, upper end"
+data/field_estimates/fieldest_A_estimates.csv,bound_low_pct,"lower bound with the studies not obtained, %"
+data/field_estimates/fieldest_A_estimates.csv,bound_high_pct,"upper bound with the studies not obtained, %"
+data/field_estimates/fieldest_A_estimates.csv,bound_low_ci_low,"bounds with the studies not obtained: lower bound, lower end of its interval"
+data/field_estimates/fieldest_A_estimates.csv,bound_high_ci_high,"bounds with the studies not obtained: upper bound, upper end of its interval"
+data/field_estimates/fieldest_A_estimates.csv,bound_missing_in_domain,studies not obtained that enter the bounds
+data/field_estimates/fieldest_A_estimates.csv,bound_membership_rule,how studies not obtained were assigned to the group
+data/field_estimates/fieldest_A_estimates.csv,n_eff,effective sample size
+data/field_estimates/fieldest_A_estimates.csv,population_domain_size_est,all eligible records: estimated number of records in the group
+data/field_estimates/fieldest_A_estimates.csv,frame_pct,"estimate from the sampling frame alone, %"
+data/field_estimates/fieldest_A_estimates.csv,frame_ci_low,"sampling frame alone: 95% confidence interval, lower end"
+data/field_estimates/fieldest_A_estimates.csv,frame_ci_high,"sampling frame alone: 95% confidence interval, upper end"
+data/field_estimates/fieldest_A_estimates.csv,frame_domain_size_est,sampling frame alone: estimated number of records in the group
+data/field_estimates/fieldest_A_estimates.csv,census_k,census stratum: number with the outcome
+data/field_estimates/fieldest_A_estimates.csv,census_n,census stratum: number in the group
+data/field_estimates/fieldest_A_estimates.csv,sample_k,sampled studies: number with the outcome
+data/field_estimates/fieldest_A_estimates.csv,sample_n,sampled studies: number in the group
+data/field_estimates/fieldest_A_estimates.csv,studies_read_combined,studies read behind the estimate
+data/field_estimates/fieldest_A_estimates.csv,studies_read_frame,sampled studies read behind the estimate
+data/field_estimates/fieldest_A_estimates.csv,combined_counts_only,"True = too few studies, counts only"
+data/field_estimates/fieldest_A_estimates.csv,frame_counts_only,"True = too few studies, counts only"
+data/field_estimates/fieldest_A_estimates.csv,census_definition,source of the codes in the census stratum
+data/field_estimates/fieldest_A_estimates.csv,interval_note,remark on the interval
+data/field_estimates/fieldest_A_status_counts.csv,field,item name
+data/field_estimates/fieldest_A_status_counts.csv,kind,kind of the counted value
+data/field_estimates/fieldest_A_status_counts.csv,value,value as coded or computed
+data/field_estimates/fieldest_A_status_counts.csv,studies,number of studies
+data/field_estimates/fieldest_A_study_features.csv,layer,"layer of the study (sample, census, uncertain)"
+data/field_estimates/fieldest_A_study_features.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/field_estimates/fieldest_A_study_features.csv,doi,DOI of the study
+data/field_estimates/fieldest_A_study_features.csv,stratum,"sampling stratum (census, nine period-by-process strata, uncertain)"
+data/field_estimates/fieldest_A_study_features.csv,eligible,1 = eligible on full text
+data/field_estimates/fieldest_A_study_features.csv,N_h,number of records in the stratum
+data/field_estimates/fieldest_A_study_features.csv,n_h_read,number of studies read in the stratum
+data/field_estimates/fieldest_A_study_features.csv,weight,sampling weight N_h / n_h
+data/field_estimates/fieldest_A_study_features.csv,all,1 for every study
+data/field_estimates/fieldest_A_study_features.csv,toc_cod,"TOC, DOC, or COD reported (first of the six checks)"
+data/field_estimates/fieldest_A_study_features.csv,products,transformation products identified (1/0 or yes/no/unclear)
+data/field_estimates/fieldest_A_study_features.csv,bioassay,toxicity or bioactivity measured by a bioassay
+data/field_estimates/fieldest_A_study_features.csv,real_water,run in real water
+data/field_estimates/fieldest_A_study_features.csv,byproducts,"halogenated, oxyhalide, or nitrogenous by-products measured"
+data/field_estimates/fieldest_A_study_features.csv,leaching,metal leaching measured
+data/field_estimates/fieldest_A_study_features.csv,none,1 = none of the six checks reported
+data/field_estimates/fieldest_A_study_features.csv,treat,1 = the abstract or conclusions claim treatment
+data/field_estimates/fieldest_A_study_features.csv,six_eq_0,1 = exactly 0 of the six checks
+data/field_estimates/fieldest_A_study_features.csv,six_eq_1,1 = exactly 1 of the six checks
+data/field_estimates/fieldest_A_study_features.csv,six_eq_2,1 = exactly 2 of the six checks
+data/field_estimates/fieldest_A_study_features.csv,six_eq_3,1 = exactly 3 of the six checks
+data/field_estimates/fieldest_A_study_features.csv,six_eq_4,1 = exactly 4 of the six checks
+data/field_estimates/fieldest_A_study_features.csv,six_eq_5,1 = exactly 5 of the six checks
+data/field_estimates/fieldest_A_study_features.csv,six_eq_6,1 = exactly 6 of the six checks
+data/field_estimates/fieldest_A_study_features.csv,ep_target_loss,1 = models the loss of the target
+data/field_estimates/fieldest_A_study_features.csv,ep_tocod_bulk,"1 = models TOC, COD, or another bulk measure"
+data/field_estimates/fieldest_A_study_features.csv,ep_target_no_tocod,1 = models target loss but not TOC or COD
+data/field_estimates/fieldest_A_study_features.csv,ep_target_and_tocod,1 = models both
+data/field_estimates/fieldest_A_study_features.csv,ep_tocod_no_target,1 = models TOC or COD but not target loss
+data/field_estimates/fieldest_A_study_features.csv,ep_other_only,1 = models another endpoint only
+data/field_estimates/fieldest_A_study_features.csv,val_random_cv_only,1 = random split or cross-validation only
+data/field_estimates/fieldest_A_study_features.csv,val_grouped,1 = grouped split or whole sources held out
+data/field_estimates/fieldest_A_study_features.csv,val_external,1 = external data
+data/field_estimates/fieldest_A_study_features.csv,val_grouped_or_external,1 = grouped split or external data
+data/field_estimates/fieldest_A_study_features.csv,val_none_of_three,1 = none of the three
+data/field_estimates/fieldest_A_study_features.csv,val_status_ambiguous,1 = validation coded as ambiguous
+data/field_estimates/fieldest_A_study_features.csv,wet_any,1 = any wet check of the model
+data/field_estimates/fieldest_A_study_features.csv,wet_prospective,1 = new conditions tested
+data/field_estimates/fieldest_A_study_features.csv,wet_optimum_only,1 = only the optimum re-run
+data/field_estimates/fieldest_A_study_features.csv,wet_at_model_choice,1 = run at a condition or material chosen by the model
+data/field_estimates/fieldest_A_study_features.csv,wet_none,1 = no wet check
+data/field_estimates/fieldest_A_study_features.csv,halide,1 = halide in the test water
+data/field_estimates/fieldest_A_study_features.csv,claim_practical_application,1 = claims practical application
+data/field_estimates/fieldest_A_study_features.csv,claim_environmentally_friendly,1 = claims to be environmentally friendly
+data/field_estimates/fieldest_A_study_features.csv,claim_safe_or_detoxified,1 = claims safe or detoxified water
+data/field_estimates/fieldest_A_study_features.csv,claim_any,1 = any of the three environmental claims
+data/field_estimates/fieldest_A_study_features.csv,src_own_experiments,1 = data from own experiments
+data/field_estimates/fieldest_A_study_features.csv,src_mixed,1 = mixed data
+data/field_estimates/fieldest_A_study_features.csv,src_literature_compiled,1 = data compiled from the literature
+data/field_estimates/fieldest_A_study_features.csv,src_simulated,1 = simulated data
+data/field_estimates/fieldest_A_study_features.csv,src_plant_operation,1 = plant data
+data/field_estimates/fieldest_A_study_features.csv,src_more_than_one,1 = more than one source coded
+data/field_estimates/fieldest_A_study_features.csv,src_not_coded,1 = data source not coded
+data/field_estimates/fieldest_A_study_features.csv,s_own,1 = own experiments only
+data/field_estimates/fieldest_A_study_features.csv,s_lit,1 = literature data only
+data/field_estimates/fieldest_A_study_features.csv,s_other,1 = other sources
+data/field_estimates/fieldest_A_study_features.csv,p_le2021,1 = published to 2021
+data/field_estimates/fieldest_A_study_features.csv,p_2022_2024,1 = published 2022-2024
+data/field_estimates/fieldest_A_study_features.csv,p_2025_2027,1 = published 2025-2027
+data/field_estimates/fieldest_A_study_features.csv,g_persulfate,1 = persulfate process
+data/field_estimates/fieldest_A_study_features.csv,g_photocatalysis,1 = photocatalysis
+data/field_estimates/fieldest_A_study_features.csv,g_other,1 = other process
+data/field_estimates/fieldest_A_study_features.csv,j_four,"1 = in one of four journals (ES&T, Water Research, J. Hazard. Mater., Chem. Eng. J.)"
+data/field_estimates/fieldest_A_study_features.csv,j_other,1 = in another journal
+data/field_estimates/fieldest_A_study_features.csv,lad_L1,1 = rung 1 only
+data/field_estimates/fieldest_A_study_features.csv,lad_L2_rung3_not_met,"1 = rung 2, an item of rung 3 not met"
+data/field_estimates/fieldest_A_study_features.csv,lad_L2_rung3_undetermined,"1 = rung 2, rung 3 undetermined"
+data/field_estimates/fieldest_A_study_features.csv,lad_rung3_items_no_not_met,1 = no item of rung 3 not met
+data/field_sample/disagreements.csv,sid,"study number in the field sample (M main, R reserve)"
+data/field_sample/disagreements.csv,item,item counted or shown
+data/field_sample/disagreements.csv,reader_a,code of the first reader
+data/field_sample/disagreements.csv,reader_b,code of the second reader
+data/field_sample/ids.csv,sid,"study number in the field sample (M main, R reserve)"
+data/field_sample/ids.csv,UT,Web of Science accession number
+data/field_sample/ids.csv,DOI,DOI of the record (in the two full lists of records: printed for the coded studies only; use the accession number)
+data/field_sample/ids.csv,role,role of the row (main or reserve; for files main or si; for sources the use in the review)
+data/field_sample/ids.csv,stratum,"sampling stratum (census, nine period-by-process strata, uncertain)"
+data/field_sample/ids.csv,order_in_stratum,order of the draw within the stratum
+data/headline_removal/headline_calibration_compare_20261213.csv,key,study key (DOI with underscores)
+data/headline_removal/headline_calibration_compare_20261213.csv,doi,DOI of the study
+data/headline_removal/headline_calibration_compare_20261213.csv,census,1 = study of the census stratum
+data/headline_removal/headline_calibration_compare_20261213.csv,record,1 = full record available
+data/headline_removal/headline_calibration_compare_20261213.csv,old_C2_status,"field C2 (headline removal), status"
+data/headline_removal/headline_calibration_compare_20261213.csv,old_class,class of the headline under the rule of Section S3
+data/headline_removal/headline_calibration_compare_20261213.csv,old_value,value before the change
+data/headline_removal/headline_calibration_compare_20261213.csv,new_HR_status,rule of Section S11: status of the headline removal
+data/headline_removal/headline_calibration_compare_20261213.csv,new_source,"rule of Section S11: where the headline stands (abstract, conclusions, none)"
+data/headline_removal/headline_calibration_compare_20261213.csv,new_metric,rule of Section S11: class of the headline metric
+data/headline_removal/headline_calibration_compare_20261213.csv,new_in_domain,rule of Section S11: 1 = the headline is a parent or color removal
+data/headline_removal/headline_calibration_compare_20261213.csv,new_value,value after the change
+data/headline_removal/headline_calibration_compare_20261213.csv,new_sel_printed,rule of Section S11: headline number as printed
+data/headline_removal/headline_calibration_compare_20261213.csv,new_sel_form,"rule of Section S11: form of the number (exact, at least, range, words)"
+data/headline_removal/headline_calibration_compare_20261213.csv,new_sel_basis,"rule of Section S11: measured, predicted, or not stated"
+data/headline_removal/headline_calibration_compare_20261213.csv,new_sel_target,rule of Section S11: target of the headline
+data/headline_removal/headline_calibration_compare_20261213.csv,new_sel_water,rule of Section S11: water of the headline value
+data/headline_removal/headline_calibration_compare_20261213.csv,new_sel_locator,rule of Section S11: page and block of the headline value
+data/headline_removal/headline_calibration_compare_20261213.csv,status_agree,1 = statuses agree
+data/headline_removal/headline_calibration_compare_20261213.csv,domain_agree,1 = classes agree
+data/headline_removal/headline_calibration_compare_20261213.csv,value_diff_pp,"difference of the two values, percentage points"
+data/headline_removal/headline_calibration_compare_20261213.csv,value_cat,class of the difference
+data/headline_removal/headline_calibration_compare_20261213.csv,old_ge90,rule of Section S3: 1 = headline at 90% or more
+data/headline_removal/headline_calibration_compare_20261213.csv,new_ge90,rule of Section S11: 1 = headline at 90% or more
+data/headline_removal/headline_calibration_compare_20261213.csv,agree_ge90,1 = same side of 90%
+data/headline_removal/headline_calibration_compare_20261213.csv,old_ge95,rule of Section S3: 1 = headline at 95% or more
+data/headline_removal/headline_calibration_compare_20261213.csv,new_ge95,rule of Section S11: 1 = headline at 95% or more
+data/headline_removal/headline_calibration_compare_20261213.csv,agree_ge95,1 = same side of 95%
+data/headline_removal/headline_calibration_compare_20261213.csv,old_ge99,rule of Section S3: 1 = headline at 99% or more
+data/headline_removal/headline_calibration_compare_20261213.csv,new_ge99,rule of Section S11: 1 = headline at 99% or more
+data/headline_removal/headline_calibration_compare_20261213.csv,agree_ge99,1 = same side of 99%
+data/headline_removal/headline_calibration_compare_20261213.csv,new_conc_status,rule of Section S11: status of the initial concentration
+data/headline_removal/headline_calibration_compare_20261213.csv,new_conc_class,rule of Section S11: class of the initial concentration
+data/headline_removal/headline_calibration_compare_20261213.csv,new_conc_printed,rule of Section S11: initial concentration as printed
+data/headline_removal/headline_calibration_compare_20261213.csv,new_mg_L_low,"rule of Section S11: initial concentration, mg/L, lower end"
+data/headline_removal/headline_calibration_compare_20261213.csv,new_mg_L_high,"rule of Section S11: initial concentration, mg/L, upper end"
+data/headline_removal/headline_calibration_compare_20261213.csv,new_conc_target,rule of Section S11: target of the initial concentration
+data/headline_removal/headline_calibration_compare_20261213.csv,old_H4_status,"field H4 (oxidant dose), status"
+data/headline_removal/headline_calibration_compare_20261213.csv,rule_problems,problems found with the rule
+data/headline_removal/headline_calibration_compare_20261213.csv,cause,cause of a difference between the rules
+data/headline_removal/headline_coded_cal_20261213.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/headline_removal/headline_coded_cal_20261213.csv,doi,DOI of the study
+data/headline_removal/headline_coded_cal_20261213.csv,hr_status,status of the headline removal
+data/headline_removal/headline_coded_cal_20261213.csv,hr_source,"where the headline stands (abstract, conclusions, none)"
+data/headline_removal/headline_coded_cal_20261213.csv,metric_cat,class of the headline metric
+data/headline_removal/headline_coded_cal_20261213.csv,in_domain,1 = the headline is a parent or color removal
+data/headline_removal/headline_coded_cal_20261213.csv,value,value as coded or computed
+data/headline_removal/headline_coded_cal_20261213.csv,sel_printed,headline number as printed
+data/headline_removal/headline_coded_cal_20261213.csv,sel_form,"form of the number (exact, at least, range, words)"
+data/headline_removal/headline_coded_cal_20261213.csv,sel_basis,"measured, predicted, or not stated"
+data/headline_removal/headline_coded_cal_20261213.csv,sel_target,target of the headline
+data/headline_removal/headline_coded_cal_20261213.csv,sel_time,time of the headline value
+data/headline_removal/headline_coded_cal_20261213.csv,sel_water,water of the headline value
+data/headline_removal/headline_coded_cal_20261213.csv,sel_locator,page and block of the headline value
+data/headline_removal/headline_coded_cal_20261213.csv,tocod_pairs,"TOC, DOC, or COD value given at the same place"
+data/headline_removal/headline_coded_cal_20261213.csv,conc_status,status of the initial concentration
+data/headline_removal/headline_coded_cal_20261213.csv,conc_class,class of the initial concentration
+data/headline_removal/headline_coded_cal_20261213.csv,conc_printed,initial concentration as printed
+data/headline_removal/headline_coded_cal_20261213.csv,mg_L_low,"initial concentration, mg/L, lower end"
+data/headline_removal/headline_coded_cal_20261213.csv,mg_L_high,"initial concentration, mg/L, upper end"
+data/headline_removal/headline_coded_cal_20261213.csv,conc_locator,page and block of the concentration
+data/headline_removal/headline_coded_cal_20261213.csv,all_values,all candidate headline values with their class
+data/headline_removal/headline_coded_sample_20261213.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/headline_removal/headline_coded_sample_20261213.csv,doi,DOI of the study
+data/headline_removal/headline_coded_sample_20261213.csv,hr_status,status of the headline removal
+data/headline_removal/headline_coded_sample_20261213.csv,hr_source,"where the headline stands (abstract, conclusions, none)"
+data/headline_removal/headline_coded_sample_20261213.csv,metric_cat,class of the headline metric
+data/headline_removal/headline_coded_sample_20261213.csv,in_domain,1 = the headline is a parent or color removal
+data/headline_removal/headline_coded_sample_20261213.csv,value,value as coded or computed
+data/headline_removal/headline_coded_sample_20261213.csv,sel_printed,headline number as printed
+data/headline_removal/headline_coded_sample_20261213.csv,sel_form,"form of the number (exact, at least, range, words)"
+data/headline_removal/headline_coded_sample_20261213.csv,sel_basis,"measured, predicted, or not stated"
+data/headline_removal/headline_coded_sample_20261213.csv,sel_target,target of the headline
+data/headline_removal/headline_coded_sample_20261213.csv,sel_time,time of the headline value
+data/headline_removal/headline_coded_sample_20261213.csv,sel_water,water of the headline value
+data/headline_removal/headline_coded_sample_20261213.csv,sel_locator,page and block of the headline value
+data/headline_removal/headline_coded_sample_20261213.csv,tocod_pairs,"TOC, DOC, or COD value given at the same place"
+data/headline_removal/headline_coded_sample_20261213.csv,conc_status,status of the initial concentration
+data/headline_removal/headline_coded_sample_20261213.csv,conc_class,class of the initial concentration
+data/headline_removal/headline_coded_sample_20261213.csv,conc_printed,initial concentration as printed
+data/headline_removal/headline_coded_sample_20261213.csv,mg_L_low,"initial concentration, mg/L, lower end"
+data/headline_removal/headline_coded_sample_20261213.csv,mg_L_high,"initial concentration, mg/L, upper end"
+data/headline_removal/headline_coded_sample_20261213.csv,conc_locator,page and block of the concentration
+data/headline_removal/headline_coded_sample_20261213.csv,all_values,all candidate headline values with their class
+data/headline_removal/headline_estimates_20261213_v2.csv,output,output of the estimate script
+data/headline_removal/headline_estimates_20261213_v2.csv,version,version of the estimate (main or sensitivity)
+data/headline_removal/headline_estimates_20261213_v2.csv,domain,group of studies in the denominator
+data/headline_removal/headline_estimates_20261213_v2.csv,outcome,outcome counted
+data/headline_removal/headline_estimates_20261213_v2.csv,field_pct,"field estimate, % (census and weighted sample)"
+data/headline_removal/headline_estimates_20261213_v2.csv,ci_low,"95% confidence interval, lower end"
+data/headline_removal/headline_estimates_20261213_v2.csv,ci_high,"95% confidence interval, upper end"
+data/headline_removal/headline_estimates_20261213_v2.csv,boot_low,"bootstrap interval, lower end"
+data/headline_removal/headline_estimates_20261213_v2.csv,boot_high,"bootstrap interval, upper end"
+data/headline_removal/headline_estimates_20261213_v2.csv,bound_low_pct,"lower bound with the studies not obtained, %"
+data/headline_removal/headline_estimates_20261213_v2.csv,bound_high_pct,"upper bound with the studies not obtained, %"
+data/headline_removal/headline_estimates_20261213_v2.csv,bound_low_ci_low,"bounds with the studies not obtained: lower bound, lower end of its interval"
+data/headline_removal/headline_estimates_20261213_v2.csv,bound_high_ci_high,"bounds with the studies not obtained: upper bound, upper end of its interval"
+data/headline_removal/headline_estimates_20261213_v2.csv,domain_size_est,estimated number of eligible records in the group
+data/headline_removal/headline_estimates_20261213_v2.csv,n_eff,effective sample size
+data/headline_removal/headline_estimates_20261213_v2.csv,census_k,census stratum: number with the outcome
+data/headline_removal/headline_estimates_20261213_v2.csv,census_n,census stratum: number in the group
+data/headline_removal/headline_estimates_20261213_v2.csv,sample_k,sampled studies: number with the outcome
+data/headline_removal/headline_estimates_20261213_v2.csv,sample_n,sampled studies: number in the group
+data/headline_removal/headline_estimates_20261213_v2.csv,sample_only_pct,sampled studies alone: %
+data/headline_removal/headline_estimates_20261213_v2.csv,sample_only_ci_low,"sampled studies alone: 95% confidence interval, lower end"
+data/headline_removal/headline_estimates_20261213_v2.csv,sample_only_ci_high,"sampled studies alone: 95% confidence interval, upper end"
+data/headline_removal/headline_estimates_20261213_v2.csv,sample_only_domain_size_est,sampled studies alone: estimated number of records in the group
+data/headline_removal/headline_estimates_20261213_v2.csv,the53_codes,codes used for the studies coded in detail (new or old rule)
+data/headline_removal/headline_estimates_20261213_v2.csv,the53_k,studies coded in detail: number with the outcome
+data/headline_removal/headline_estimates_20261213_v2.csv,the53_n,studies coded in detail: number in the group
+data/headline_removal/headline_estimates_20261213_v2.csv,the53_pct,studies coded in detail: %
+data/headline_removal/headline_estimates_20261213_v2.csv,the53_ci_low,"studies coded in detail: 95% confidence interval, lower end"
+data/headline_removal/headline_estimates_20261213_v2.csv,the53_ci_high,"studies coded in detail: 95% confidence interval, upper end"
+data/headline_removal/headline_estimates_20261213_v2.csv,cell_count_est,estimated number of records in the cell
+data/headline_removal/headline_the53_old_new_20261213.csv,group,group of the row
+data/headline_removal/headline_the53_old_new_20261213.csv,n,number of cases
+data/headline_removal/headline_the53_old_new_20261213.csv,old_value_ge90,headlines at 90% or more under the old rule
+data/headline_removal/headline_the53_old_new_20261213.csv,new_value_ge90,the same under the new rule
+data/headline_removal/headline_the53_old_new_20261213.csv,ids,studies
+data/headline_removal/headline_tocod_pairs_20261213.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/headline_removal/headline_tocod_pairs_20261213.csv,part,"layer of the study (sample, census or coded53, uncertain) or part of the table"
+data/headline_removal/headline_tocod_pairs_20261213.csv,headline,headline value
+data/headline_removal/headline_tocod_pairs_20261213.csv,headline_target,target of the headline
+data/headline_removal/headline_tocod_pairs_20261213.csv,tocod_same_place,"TOC, DOC, or COD value given at the same place"
+data/headline_removal/headline_tocod_pairs_20261213.csv,locator,"page and block of the evidence in the converted file, [page.block]"
+data/headline_removal/headline_weights_20261213_v2.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/headline_removal/headline_weights_20261213_v2.csv,part,"layer of the study (sample, census or coded53, uncertain) or part of the table"
+data/headline_removal/headline_weights_20261213_v2.csv,stratum,"sampling stratum (census, nine period-by-process strata, uncertain)"
+data/headline_removal/headline_weights_20261213_v2.csv,N_h,number of records in the stratum
+data/headline_removal/headline_weights_20261213_v2.csv,n_h,number of studies read in the stratum
+data/headline_removal/headline_weights_20261213_v2.csv,weight,sampling weight N_h / n_h
+data/headline_removal/headline_weights_20261213_v2.csv,eligible,1 = eligible on full text
+data/headline_removal/headline_weights_20261213_v2.csv,practical,1 = claims practical application
+data/headline_removal/headline_weights_20261213_v2.csv,dom_old,1 = in the group under the old rule
+data/headline_removal/headline_weights_20261213_v2.csv,dom,1 = in the group under the new rule
+data/headline_removal/headline_weights_20261213_v2.csv,ge90_old,1 = headline at 90% or more (rule of Section S3)
+data/headline_removal/headline_weights_20261213_v2.csv,ge95_old,1 = headline at 95% or more (rule of Section S3)
+data/headline_removal/headline_weights_20261213_v2.csv,ge99_old,1 = headline at 99% or more (rule of Section S3)
+data/headline_removal/headline_weights_20261213_v2.csv,ge90,1 = headline at 90% or more
+data/headline_removal/headline_weights_20261213_v2.csv,ge95,1 = headline at 95% or more
+data/headline_removal/headline_weights_20261213_v2.csv,ge99,1 = headline at 99% or more
+data/headline_removal/headline_weights_20261213_v2.csv,complete_words,1 = headline given in words such as complete
+data/headline_removal/headline_weights_20261213_v2.csv,metric_cat,class of the headline metric
+data/headline_removal/headline_weights_20261213_v2.csv,conc_cat,class of the initial concentration
+data/headline_removal/headline_weights_20261213_v2.csv,water_synthetic,1 = synthetic water
+data/headline_removal/headline_weights_20261213_v2.csv,tocod_same_place,"TOC, DOC, or COD value given at the same place"
+data/headline_removal/headline_weights_20261213_v2.csv,value_old,headline value under the old rule
+data/headline_removal/headline_weights_20261213_v2.csv,value,value as coded or computed
+data/headline_removal/headline_weights_20261213_v2.csv,was_amb,1 = coded as ambiguous
+data/headline_removal/headline_weights_20261213_v2.csv,dom_amb,1 = in the group under the new rule (ambiguous studies included)
+data/headline_removal/headline_weights_20261213_v2.csv,ge90_amb,1 = headline at 90% or more (ambiguous studies included)
+data/headline_removal/headline_weights_20261213_v2.csv,ge95_amb,1 = headline at 95% or more (ambiguous studies included)
+data/headline_removal/headline_weights_20261213_v2.csv,ge99_amb,1 = headline at 99% or more (ambiguous studies included)
+data/headline_removal/headline_weights_20261213_v2.csv,value_amb,value as coded or computed (ambiguous studies included)
+data/human_second_reader/second_reader_returned_20261124.csv,item_no,number of the checked value
+data/human_second_reader/second_reader_returned_20261124.csv,doi,DOI of the study
+data/human_second_reader/second_reader_returned_20261124.csv,field_name,coded field that was checked
+data/human_second_reader/second_reader_returned_20261124.csv,reviewer_status,status given by the reader (24 November) or the expert (26 November)
+data/human_second_reader/second_reader_returned_20261126.csv,item_no,number of the checked value
+data/human_second_reader/second_reader_returned_20261126.csv,doi,DOI of the study
+data/human_second_reader/second_reader_returned_20261126.csv,field_name,coded field that was checked
+data/human_second_reader/second_reader_returned_20261126.csv,reviewer_status,status given by the reader (24 November) or the expert (26 November)
+data/human_second_reader/second_reader_statuses.csv,item_no,number of the checked value
+data/human_second_reader/second_reader_statuses.csv,doi,DOI of the study
+data/human_second_reader/second_reader_statuses.csv,field_name,coded field that was checked
+data/human_second_reader/second_reader_statuses.csv,record_status,status in the record of the model
+data/human_second_reader/second_reader_statuses.csv,second_reader_status,status given by the human second reader
+data/human_second_reader/second_reader_statuses.csv,expert_status,status given by the expert on the returned sheet
+data/human_second_reader/second_reader_statuses.csv,final_status,status after the rulings
+data/human_second_reader/second_reader_worksheet_20261122.csv,item_no,number of the checked value
+data/human_second_reader/second_reader_worksheet_20261122.csv,doi,DOI of the study
+data/human_second_reader/second_reader_worksheet_20261122.csv,field_name,coded field that was checked
+data/human_second_reader/second_reader_worksheet_20261122.csv,claude_status,status in the record of the model
+data/human_second_reader/second_reader_worksheet_20261122.csv,claude_locator,page and block in the record of the model
+data/tables/abstract_six_checks_734_20261122.csv,aid,record number A001-A734 of the eligible records (abstract reading)
+data/tables/abstract_six_checks_734_20261122.csv,UT,Web of Science accession number
+data/tables/abstract_six_checks_734_20261122.csv,DOI,DOI of the record (in the two full lists of records: printed for the coded studies only; use the accession number)
+data/tables/abstract_six_checks_734_20261122.csv,aop_family,process family
+data/tables/abstract_six_checks_734_20261122.csv,known_coded53,yes = one of the studies coded in detail
+data/tables/abstract_six_checks_734_20261122.csv,sample100_role,"role in the field sample (main, reserve, empty)"
+data/tables/abstract_six_checks_734_20261122.csv,toc_cod,"TOC, DOC, or COD reported (first of the six checks)"
+data/tables/abstract_six_checks_734_20261122.csv,products,transformation products identified (1/0 or yes/no/unclear)
+data/tables/abstract_six_checks_734_20261122.csv,toxicity_bioassay,bioassay mentioned in the abstract
+data/tables/abstract_six_checks_734_20261122.csv,real_water,run in real water
+data/tables/abstract_six_checks_734_20261122.csv,byproducts_concern,"by-products of concern measured, in the abstract"
+data/tables/abstract_six_checks_734_20261122.csv,byproduct_species,species named
+data/tables/abstract_six_checks_734_20261122.csv,solid_material,solid catalyst or electrode
+data/tables/abstract_six_checks_734_20261122.csv,metal_leaching,metal leaching in the abstract
+data/tables/abstract_six_checks_734_20261122.csv,n_checks_yes,number of checks coded yes
+data/tables/abstract_six_checks_734_20261122.csv,n_checks_yes_or_unclear,number coded yes or unclear
+data/tables/abstract_six_checks_734_20261122.csv,treatment_claim,treatment claim in the abstract
+data/tables/abstract_six_checks_734_20261122.csv,treatment_claim_types,kinds of claim
+data/tables/abstract_six_checks_734_20261122.csv,claim_practical_application,1 = claims practical application
+data/tables/abstract_six_checks_734_20261122.csv,claim_environmentally_friendly,1 = claims to be environmentally friendly
+data/tables/abstract_six_checks_734_20261122.csv,claim_safe_or_detoxified,1 = claims safe or detoxified water
+data/tables/abstract_six_checks_734_20261122.csv,data_source,source of the data modeled
+data/tables/abstract_six_checks_734_20261122.csv,reliability_sample,1 = record read by two screening readers
+data/tables/abstract_six_checks_734_20261122.csv,adjudicated_fields,fields changed by adjudication
+data/tables/census_fulltext_eligibility_20261202.csv,doi,DOI of the study
+data/tables/census_fulltext_eligibility_20261202.csv,eligible_on_full_text,eligibility after reading the full text
+data/tables/census_fulltext_eligibility_20261202.csv,model_family_record_B3,model family in the coded record
+data/tables/census_fulltext_sensitivity_20261202.csv,domain,group of studies in the denominator
+data/tables/census_fulltext_sensitivity_20261202.csv,outcome,outcome counted
+data/tables/census_fulltext_sensitivity_20261202.csv,census_k,census stratum: number with the outcome
+data/tables/census_fulltext_sensitivity_20261202.csv,census_n,census stratum: number in the group
+data/tables/census_fulltext_sensitivity_20261202.csv,population_pct,"estimate for all eligible records, %"
+data/tables/census_fulltext_sensitivity_20261202.csv,pop_ci_low,"estimate for all eligible records: 95% confidence interval, lower end"
+data/tables/census_fulltext_sensitivity_20261202.csv,pop_ci_high,"estimate for all eligible records: 95% confidence interval, upper end"
+data/tables/ci_wilson_20261122.csv,name,name of the number in the build
+data/tables/ci_wilson_20261122.csv,value,value as coded or computed
+data/tables/ci_wilson_20261122.csv,definition,definition of the number
+data/tables/diagnostic20_redo_20261122.csv,doi,DOI of the study
+data/tables/diagnostic20_redo_20261122.csv,internal_partition_or_cv,internal split or cross-validation
+data/tables/diagnostic20_redo_20261122.csv,same_system_experimental_check,experimental check on the same system
+data/tables/diagnostic20_redo_20261122.csv,new_condition_or_added_wet_check,new condition or added wet check
+data/tables/diagnostic20_redo_20261122.csv,D1,"field D1 (validation scheme), coded value"
+data/tables/diagnostic20_redo_20261122.csv,D3,"field D3 (wet check), coded value"
+data/tables/endpoint_refit_counts_20261214.csv,name,name of the number in the build
+data/tables/endpoint_refit_counts_20261214.csv,value,value as coded or computed
+data/tables/endpoint_refit_counts_20261214.csv,definition,definition of the number
+data/tables/endpoint_refit_table_s16_20261214.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/tables/endpoint_refit_table_s16_20261214.csv,doi,DOI of the study
+data/tables/endpoint_refit_table_s16_20261214.csv,process_target,process; target
+data/tables/endpoint_refit_table_s16_20261214.csv,process_target_zh,the same in Chinese (used for the Chinese reading copy)
+data/tables/endpoint_refit_table_s16_20261214.csv,design,design of the runs
+data/tables/endpoint_refit_table_s16_20261214.csv,design_zh,the same in Chinese
+data/tables/endpoint_refit_table_s16_20261214.csv,runs,number of runs
+data/tables/endpoint_refit_table_s16_20261214.csv,model,response-surface model fitted
+data/tables/endpoint_refit_table_s16_20261214.csv,model_zh,the same in Chinese
+data/tables/endpoint_refit_table_s16_20261214.csv,q2_parent,"cross-validated Q2, parent"
+data/tables/endpoint_refit_table_s16_20261214.csv,q2_carbon,"cross-validated Q2, carbon"
+data/tables/endpoint_refit_table_s16_20261214.csv,same,same or different optimum
+data/tables/endpoint_refit_table_s16_20261214.csv,distance,"distance between the two optima, fraction of the coded range"
+data/tables/endpoint_refit_table_s16_20261214.csv,carbon_given_up,"carbon removal given up at the parent optimum, percentage points"
+data/tables/endpoint_refit_table_s16_20261214.csv,carbon_lo,"95% bootstrap interval of the carbon given up, lower end"
+data/tables/endpoint_refit_table_s16_20261214.csv,carbon_hi,"the same, upper end"
+data/tables/endpoint_refit_table_s16_20261214.csv,parent_given_up,parent removal given up at the carbon optimum
+data/tables/endpoint_refit_table_s16_20261214.csv,parent_unit,unit of the parent value
+data/tables/endpoint_refit_table_s16_20261214.csv,span,range of the carbon prediction where the parent is within 1 percentage point of its maximum
+data/tables/endpoint_refit_table_s16_20261214.csv,boot_same_pct,"share of bootstrap samples with the same optimum, %"
+data/tables/endpoint_refit_table_s16_20261214.csv,note_a,note mark a of Table S16
+data/tables/endpoint_refit_table_s16_20261214.csv,note_b,note mark b of Table S16
+data/tables/endpoint_swap_counts_20261214.csv,name,name of the number in the build
+data/tables/endpoint_swap_counts_20261214.csv,value,value as coded or computed
+data/tables/endpoint_swap_counts_20261214.csv,definition,definition of the number
+data/tables/endpoint_swap_operating_split_20261214.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/tables/endpoint_swap_operating_split_20261214.csv,class,"operating, mixed, or not (an operating choice)"
+data/tables/endpoint_swap_operating_split_20261214.csv,operating_factors,factors that are operating choices
+data/tables/endpoint_swap_operating_split_20261214.csv,other_factors,factors that are not
+data/tables/endpoint_swap_operating_split_20261214.csv,reason,reason of the decision or class
+data/tables/endpoint_swap_operating_split_20261214.csv,blind_class,class given by a second instance that did not see the first
+data/tables/endpoint_swap_operating_split_20261214.csv,near_tie_label,"class of the near-tie set, where one exists"
+data/tables/endpoint_swap_operating_split_20261214.csv,first_choice,"whether the parent-best condition is also carbon-best (yes, tied, no)"
+data/tables/endpoint_swap_operating_split_20261214.csv,given_up_pp,"carbon removal given up at the parent-best condition, percentage points"
+data/tables/endpoint_swap_replicate_counts_20261215.csv,name,name of the number in the build
+data/tables/endpoint_swap_replicate_counts_20261215.csv,value,value as coded or computed
+data/tables/endpoint_swap_replicate_counts_20261215.csv,definition,definition of the number
+data/tables/endpoint_swap_replicates_20261215.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/tables/endpoint_swap_replicates_20261215.csv,n,number of cases
+data/tables/endpoint_swap_replicates_20261215.csv,replicate_groups,groups of replicate runs
+data/tables/endpoint_swap_replicates_20261215.csv,replicate_runs,runs in these groups
+data/tables/endpoint_swap_replicates_20261215.csv,df,degrees of freedom
+data/tables/endpoint_swap_replicates_20261215.csv,parent_best_is_replicate,whether the parent-best run is a replicate
+data/tables/endpoint_swap_replicates_20261215.csv,carbon_best_is_replicate,whether the carbon-best run is a replicate
+data/tables/endpoint_swap_replicates_20261215.csv,sd_parent,"pooled standard deviation, parent"
+data/tables/endpoint_swap_replicates_20261215.csv,sd_carbon_pp,"pooled standard deviation, carbon, percentage points"
+data/tables/endpoint_swap_replicates_20261215.csv,state,"state of the item (met, not_met, undetermined, na; in the replicate table: first-choice class)"
+data/tables/endpoint_swap_replicates_20261215.csv,given_up_pp,"carbon removal given up at the parent-best condition, percentage points"
+data/tables/endpoint_swap_replicates_20261215.csv,state_averaged,first-choice class with replicates averaged
+data/tables/endpoint_swap_replicates_20261215.csv,given_up_averaged_pp,carbon given up with replicates averaged
+data/tables/endpoint_swap_replicates_20261215.csv,parent_best_averaged,parent-best condition with replicates averaged
+data/tables/endpoint_swap_replicates_20261215.csv,carbon_best_averaged,carbon-best condition with replicates averaged
+data/tables/endpoint_swap_replicates_20261215.csv,same_choice_changed,True = averaging changed the class
+data/tables/endpoint_swap_replicates_20261215.csv,gap_over_sd,carbon given up divided by the standard deviation
+data/tables/endpoint_swap_replicates_20261215.csv,gap_averaged_over_sd,the same with replicates averaged
+data/tables/endpoint_swap_replicates_20261215.csv,gap_gt_2sd,1 = carbon given up above 2 standard deviations
+data/tables/endpoint_swap_replicates_20261215.csv,gap_gt_2.8sd,1 = carbon given up above 2.8 standard deviations
+data/tables/endpoint_swap_replicates_20261215.csv,gap_averaged_gt_2sd,1 = carbon given up (replicates averaged) above 2 standard deviations
+data/tables/endpoint_swap_replicates_20261215.csv,gap_averaged_gt_2.8sd,1 = carbon given up (replicates averaged) above 2.8 standard deviations
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,set,label of the set of conditions
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,tier,tier1 = three or more conditions with both values; two_condition; other
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,values_printed,whether values by condition are given
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,conditions_numeric,conditions with both values
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,conditions_skipped,conditions left out
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,parent_type,kind of parent measure
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,carbon_type,"TOC or DOC, or COD"
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,sampling,"whether both measures come from the same sample, run, or conditions"
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,solution,water of the set
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,carbon_dominated_by,whether the carbon measured is mainly the target or the matrix
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,any_estimate,True = a value was read from a figure
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,n,number of cases
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,parent_best,condition with the highest parent removal
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,carbon_best,condition with the highest carbon removal
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,same_choice,1 = same first choice by both measures
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,carbon_given_up_pp,"carbon removal given up at the parent-best condition, percentage points"
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,parent_best_tied_n,number of conditions tied at the highest parent removal
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,carbon_at_parent_best_min,"carbon removal at the parent-best condition(s), lowest"
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,carbon_at_parent_best_max,"carbon removal at the parent-best condition(s), highest"
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,near_tie_n,conditions within 1 percentage point of the best parent removal
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,near_tie_carbon_min,lowest carbon removal among them
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,near_tie_carbon_max,highest carbon removal among them
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,spearman,Spearman rank correlation between the two measures
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,role,role of the row (main or reserve; for files main or si; for sources the use in the review)
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,part,"layer of the study (sample, census or coded53, uncertain) or part of the table"
+data/tables/endpoint_swap_step1_2a_2b_combined_outcomes_20261214.csv,figure_value,condition with a value read from a figure
+data/tables/endpoint_swap_table_s13_20261214.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/tables/endpoint_swap_table_s13_20261214.csv,doi,DOI of the study
+data/tables/endpoint_swap_table_s13_20261214.csv,process_target,process; target
+data/tables/endpoint_swap_table_s13_20261214.csv,conditions,what was varied
+data/tables/endpoint_swap_table_s13_20261214.csv,process_target_zh,the same in Chinese (used for the Chinese reading copy)
+data/tables/endpoint_swap_table_s13_20261214.csv,conditions_zh,the same in Chinese
+data/tables/endpoint_swap_table_s13_20261214.csv,n,number of cases
+data/tables/endpoint_swap_table_s13_20261214.csv,parent,parent measure (design tables: parent value)
+data/tables/endpoint_swap_table_s13_20261214.csv,parent_zh,the same in Chinese
+data/tables/endpoint_swap_table_s13_20261214.csv,carbon,carbon measure (design tables: carbon value)
+data/tables/endpoint_swap_table_s13_20261214.csv,water,water of the set
+data/tables/endpoint_swap_table_s13_20261214.csv,water_zh,the same in Chinese
+data/tables/endpoint_swap_table_s13_20261214.csv,first_choice,"whether the parent-best condition is also carbon-best (yes, tied, no)"
+data/tables/endpoint_swap_table_s13_20261214.csv,given_up_pp,"carbon removal given up at the parent-best condition, percentage points"
+data/tables/endpoint_swap_table_s13_20261214.csv,near_tie_n,conditions within 1 percentage point of the best parent removal
+data/tables/endpoint_swap_table_s13_20261214.csv,near_tie_carbon_min,lowest carbon removal among them
+data/tables/endpoint_swap_table_s13_20261214.csv,near_tie_carbon_max,highest carbon removal among them
+data/tables/endpoint_swap_table_s13_20261214.csv,spearman,Spearman rank correlation between the two measures
+data/tables/endpoint_swap_table_s13_20261214.csv,figure_read,whether a value was read from a figure
+data/tables/endpoint_swap_table_s13_20261214.csv,operating,whether all differing factors are operating choices
+data/tables/endpoint_swap_table_s13_20261214.csv,note,"note mark of the printed table, or short remark of the authors"
+data/tables/env_counts_20261122.csv,name,name of the number in the build
+data/tables/env_counts_20261122.csv,value,value as coded or computed
+data/tables/env_counts_20261122.csv,definition,definition of the number
+data/tables/field_estimate_counts_20261123.csv,name,name of the number in the build
+data/tables/field_estimate_counts_20261123.csv,value,value as coded or computed
+data/tables/field_estimate_counts_20261123.csv,definition,definition of the number
+data/tables/field_wide_counts_20261214.csv,name,name of the number in the build
+data/tables/field_wide_counts_20261214.csv,value,value as coded or computed
+data/tables/field_wide_counts_20261214.csv,definition,definition of the number
+data/tables/field_wide_table_s7c_20261214.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/tables/field_wide_table_s7c_20261214.csv,domain,group of studies in the denominator
+data/tables/field_wide_table_s7c_20261214.csv,domain_zh,"group, in Chinese"
+data/tables/field_wide_table_s7c_20261214.csv,field,item name
+data/tables/field_wide_table_s7c_20261214.csv,field_zh,"field, in Chinese"
+data/tables/field_wide_table_s7c_20261214.csv,pct,"field estimate, %"
+data/tables/field_wide_table_s7c_20261214.csv,ci_low,"95% confidence interval, lower end"
+data/tables/field_wide_table_s7c_20261214.csv,ci_high,"95% confidence interval, upper end"
+data/tables/field_wide_table_s7c_20261214.csv,boot_low,"bootstrap interval, lower end"
+data/tables/field_wide_table_s7c_20261214.csv,boot_high,"bootstrap interval, upper end"
+data/tables/field_wide_table_s7c_20261214.csv,bound_low,"lower bound with the studies not obtained, %"
+data/tables/field_wide_table_s7c_20261214.csv,bound_high,"upper bound with the studies not obtained, %"
+data/tables/field_wide_table_s7c_20261214.csv,frame_pct,"estimate from the sampling frame alone, %"
+data/tables/field_wide_table_s7c_20261214.csv,frame_ci_low,"sampling frame alone: 95% confidence interval, lower end"
+data/tables/field_wide_table_s7c_20261214.csv,frame_ci_high,"sampling frame alone: 95% confidence interval, upper end"
+data/tables/field_wide_table_s7c_20261214.csv,census_k,census stratum: number with the outcome
+data/tables/field_wide_table_s7c_20261214.csv,census_n,census stratum: number in the group
+data/tables/field_wide_table_s7c_20261214.csv,sample_k,sampled studies: number with the outcome
+data/tables/field_wide_table_s7c_20261214.csv,sample_n,sampled studies: number in the group
+data/tables/figure_source_values_20261215.csv,panel,panel of the figure
+data/tables/figure_source_values_20261215.csv,name,name of the number in the build
+data/tables/figure_source_values_20261215.csv,item,item counted or shown
+data/tables/figure_source_values_20261215.csv,value,value as coded or computed
+data/tables/figure_source_values_20261215.csv,unit,"unit, or unit of counting"
+data/tables/figure_source_values_20261215.csv,doi,DOI of the study
+data/tables/figure_source_values_20261215.csv,locator,"page and block of the evidence in the converted file, [page.block]"
+data/tables/figure_source_values_20261215.csv,read_from_figure,whether the value was read from a figure
+data/tables/figure_source_values_20261215.csv,definition,definition of the number
+data/tables/files_read_20261216.csv,doi,DOI of the study
+data/tables/files_read_20261216.csv,role,role of the row (main or reserve; for files main or si; for sources the use in the review)
+data/tables/files_read_20261216.csv,sha256,SHA-256 of the file that was read
+data/tables/files_read_20261216.csv,file_type,type of the file
+data/tables/files_read_20261216.csv,converter,converter and version
+data/tables/files_read_20261216.csv,pipeline,version of the reading pipeline
+data/tables/files_read_20261216.csv,read_for,what the file was read for
+data/tables/fulltext_counts_20261215.csv,name,name of the number in the build
+data/tables/fulltext_counts_20261215.csv,value,value as coded or computed
+data/tables/fulltext_counts_20261215.csv,definition,definition of the number
+data/tables/fulltext_list_20261215.csv,batch,reading in which the full text was read
+data/tables/fulltext_list_20261215.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/tables/fulltext_list_20261215.csv,doi,DOI of the study
+data/tables/fulltext_list_20261215.csv,UT,Web of Science accession number
+data/tables/fulltext_list_20261215.csv,eligible_on_full_text,eligibility after reading the full text
+data/tables/halide_sources_20261201.csv,doi,DOI of the study
+data/tables/halide_sources_20261201.csv,group,group of the row
+data/tables/halide_sources_20261201.csv,note,"note mark of the printed table, or short remark of the authors"
+data/tables/headline_counts_20261214.csv,name,name of the number in the build
+data/tables/headline_counts_20261214.csv,value,value as coded or computed
+data/tables/headline_counts_20261214.csv,definition,definition of the number
+data/tables/headline_table_s14_20261214.csv,part,"layer of the study (sample, census or coded53, uncertain) or part of the table"
+data/tables/headline_table_s14_20261214.csv,row,row of the table
+data/tables/headline_table_s14_20261214.csv,domain,group of studies in the denominator
+data/tables/headline_table_s14_20261214.csv,outcome,outcome counted
+data/tables/headline_table_s14_20261214.csv,field_pct,"field estimate, % (census and weighted sample)"
+data/tables/headline_table_s14_20261214.csv,ci_low,"95% confidence interval, lower end"
+data/tables/headline_table_s14_20261214.csv,ci_high,"95% confidence interval, upper end"
+data/tables/headline_table_s14_20261214.csv,boot_low,"bootstrap interval, lower end"
+data/tables/headline_table_s14_20261214.csv,boot_high,"bootstrap interval, upper end"
+data/tables/headline_table_s14_20261214.csv,bound_low,"lower bound with the studies not obtained, %"
+data/tables/headline_table_s14_20261214.csv,bound_high,"upper bound with the studies not obtained, %"
+data/tables/headline_table_s14_20261214.csv,frame_pct,"estimate from the sampling frame alone, %"
+data/tables/headline_table_s14_20261214.csv,frame_ci_low,"sampling frame alone: 95% confidence interval, lower end"
+data/tables/headline_table_s14_20261214.csv,frame_ci_high,"sampling frame alone: 95% confidence interval, upper end"
+data/tables/headline_table_s14_20261214.csv,census_k,census stratum: number with the outcome
+data/tables/headline_table_s14_20261214.csv,census_n,census stratum: number in the group
+data/tables/headline_table_s14_20261214.csv,sample_k,sampled studies: number with the outcome
+data/tables/headline_table_s14_20261214.csv,sample_n,sampled studies: number in the group
+data/tables/headline_table_s14_20261214.csv,t53_k,coded studies with the outcome
+data/tables/headline_table_s14_20261214.csv,t53_n,coded studies in the group
+data/tables/headline_table_s14_20261214.csv,source_output,output of the estimate table
+data/tables/headline_table_s14_20261214.csv,source_version,version in the estimate table
+data/tables/headline_table_s14_20261214.csv,source_domain,group in the estimate table
+data/tables/headline_table_s14_20261214.csv,source_outcome,outcome in the estimate table
+data/tables/headline_the53_20261214.csv,key,study key (DOI with underscores)
+data/tables/headline_the53_20261214.csv,doi,DOI of the study
+data/tables/headline_the53_20261214.csv,census,1 = study of the census stratum
+data/tables/headline_the53_20261214.csv,in_domain,1 = the headline is a parent or color removal
+data/tables/headline_the53_20261214.csv,metric,metric of the value
+data/tables/headline_the53_20261214.csv,value,value as coded or computed
+data/tables/headline_the53_20261214.csv,ge90,1 = headline at 90% or more
+data/tables/headline_the53_20261214.csv,ge95,1 = headline at 95% or more
+data/tables/headline_the53_20261214.csv,ge99,1 = headline at 99% or more
+data/tables/headline_the53_20261214.csv,old_in_domain,1 = in the group under the old rule
+data/tables/headline_the53_20261214.csv,old_value,value before the change
+data/tables/headline_the53_20261214.csv,group,group of the row
+data/tables/ledger13_redo_20261122.csv,doi,DOI of the study
+data/tables/ledger13_redo_20261122.csv,field,item name
+data/tables/ledger13_redo_20261122.csv,scheme_field,field of the coding scheme
+data/tables/ledger13_redo_20261122.csv,status,"status of the value (reported, not_found, ambiguous, not_applicable; in the refit tables: whether the design or equation could be used)"
+data/tables/ledger13_redo_20261122.csv,value,value as coded or computed
+data/tables/ledger13_redo_20261122.csv,locator,"page and block of the evidence in the converted file, [page.block]"
+data/tables/ledger13_redo_20261122.csv,october_status,status in the first extraction (October 2026)
+data/tables/pilot30_si_reading_20261207.csv,paper_id,paper number in the pilot
+data/tables/pilot30_si_reading_20261207.csv,doi,DOI of the study
+data/tables/pilot30_si_reading_20261207.csv,reader,reader instance (code)
+data/tables/pilot30_si_reading_20261207.csv,si_files,SI files read
+data/tables/pilot30_si_reading_20261207.csv,si_slices_total,slices of the SI files
+data/tables/pilot30_si_reading_20261207.csv,si_slices_read,slices read
+data/tables/pilot30_si_reading_20261207.csv,figures_opened,number of figures opened as images
+data/tables/pilot30_si_reading_20261207.csv,main_slices_printed,slices of the main text read again
+data/tables/pilot30_si_reading_20261207.csv,toc_reporting_main_si,TOC reporting with the SI read
+data/tables/pilot30_si_reading_20261207.csv,has_choice_set_main_si,choice set with the SI read
+data/tables/pilot30_si_reading_20261207.csv,changed_from_main_record,whether the SI changed the record
+data/tables/pms531_pilot30_20261122.csv,draw_order,order of the draw
+data/tables/pms531_pilot30_20261122.csv,role,role of the row (main or reserve; for files main or si; for sources the use in the review)
+data/tables/pms531_pilot30_20261122.csv,paper_id,paper number in the pilot
+data/tables/pms531_pilot30_20261122.csv,doi,DOI of the study
+data/tables/pms531_pilot30_20261122.csv,list_year,year in the list drawn from
+data/tables/pms531_pilot30_20261122_coded.csv,paper_id,paper number in the pilot
+data/tables/pms531_pilot30_20261122_coded.csv,doi,DOI of the study
+data/tables/pms531_pilot30_20261122_coded.csv,draw_order,order of the draw
+data/tables/pms531_pilot30_20261122_coded.csv,role,role of the row (main or reserve; for files main or si; for sources the use in the review)
+data/tables/pms531_pilot30_20261122_coded.csv,own_experiments,whether the paper reports own experiments
+data/tables/pms531_pilot30_20261122_coded.csv,has_degradation_experiment,whether it reports a degradation experiment
+data/tables/pms531_pilot30_20261122_coded.csv,toc_reporting,how TOC is reported
+data/tables/pms531_pilot30_20261122_coded.csv,toc_metric_types,kinds of TOC metric
+data/tables/pms531_pilot30_20261122_coded.csv,toc_locators,pages and blocks of the TOC values
+data/tables/pms531_pilot30_20261122_coded.csv,n_paired_units,paired parent and TOC values
+data/tables/pms531_pilot30_20261122_coded.csv,has_choice_set,whether a set of alternatives with both values exists
+data/tables/pms531_pilot30_20261122_coded.csv,n_choice_sets,number of such sets
+data/tables/pms531_pilot30_20261122_coded.csv,choice_set_factors,what differs in the set
+data/tables/pms531_pilot30_20261122_coded.csv,top_agree,"whether the first choice agrees, by set"
+data/tables/pms531_pilot30_20261122_coded.csv,rank_agree,"whether the ranking agrees, by set"
+data/tables/pms531_pilot30_20261122_coded.csv,has_design_choice_set_excl_control,the same without control runs
+data/tables/pms531_pilot30_20261122_coded.csv,has_choice_set_excl_control_and_matrix,the same without control and water-matrix runs
+data/tables/pms531_pilot30_20261122_coded.csv,any_top_change,whether any first choice changes
+data/tables/pms531_pilot30_20261122_coded.csv,n_slices,slices of the paper
+data/tables/pms531_pilot30_20261122_coded.csv,codes_from,record used (final)
+data/tables/pms531_pilot30_20261122_coded.csv,second_reader,whether a second reader read the paper
+data/tables/pms531_pilot30_20261122_coded.csv,second_reader_cells_agree,cells that agree
+data/tables/pms531_pilot30_20261122_coded.csv,second_reader_cells_total,cells compared
+data/tables/pms531_pilot30_20261122_coded.csv,adjudicated,whether a difference was adjudicated
+data/tables/pms531_pilot30_20261122_units.csv,paper_id,paper number in the pilot
+data/tables/pms531_pilot30_20261122_units.csv,unit_id,number of the paired unit
+data/tables/pms531_pilot30_20261122_units.csv,label,"short label of the study, run, or estimate"
+data/tables/pms531_pilot30_20261122_units.csv,pollutant,"pollutant (wet checks: same, different, or not_stated against the training data)"
+data/tables/pms531_pilot30_20261122_units.csv,parent_metric,metric of the parent value
+data/tables/pms531_pilot30_20261122_units.csv,parent_value,parent value
+data/tables/pms531_pilot30_20261122_units.csv,parent_unit,unit of the parent value
+data/tables/pms531_pilot30_20261122_units.csv,parent_time_min,"time of the parent value, min"
+data/tables/pms531_pilot30_20261122_units.csv,parent_source,"text, table, or figure"
+data/tables/pms531_pilot30_20261122_units.csv,parent_locator,page and block of the parent value
+data/tables/pms531_pilot30_20261122_units.csv,toc_metric,metric of the TOC value
+data/tables/pms531_pilot30_20261122_units.csv,toc_value_pct,"TOC removal, %"
+data/tables/pms531_pilot30_20261122_units.csv,toc_time_min,"time of the TOC value, min"
+data/tables/pms531_pilot30_20261122_units.csv,toc_source,"text, table, or figure"
+data/tables/pms531_pilot30_20261122_units.csv,toc_locator,page and block of the TOC value
+data/tables/pms531_pilot30_20261122_units.csv,choice_sets,choice sets the unit belongs to
+data/tables/pms531_pilot30_counts_20261122.csv,name,name of the number in the build
+data/tables/pms531_pilot30_counts_20261122.csv,value,value as coded or computed
+data/tables/pms531_pilot30_counts_20261122.csv,definition,definition of the number
+data/tables/recode_counts_20261122.csv,name,name of the number in the build
+data/tables/recode_counts_20261122.csv,value,value as coded or computed
+data/tables/recode_counts_20261122.csv,definition,definition of the number
+data/tables/review_source_roster_20261122.csv,doi,DOI of the study
+data/tables/review_source_roster_20261122.csv,title,title of the source
+data/tables/review_source_roster_20261122.csv,role,role of the row (main or reserve; for files main or si; for sources the use in the review)
+data/tables/review_source_roster_20261122.csv,source_layer,how the source entered the review
+data/tables/review_source_roster_20261122.csv,own_work,yes = work of the authors
+data/tables/review_source_roster_20261122.csv,reference_no,number in the reference list
+data/tables/review_source_roster_20261122.csv,main_text,cited in the main text
+data/tables/review_source_roster_20261122.csv,si,cited in the SI
+data/tables/sample100_20261122.csv,stratum,"sampling stratum (census, nine period-by-process strata, uncertain)"
+data/tables/sample100_20261122.csv,role,role of the row (main or reserve; for files main or si; for sources the use in the review)
+data/tables/sample100_20261122.csv,order_in_stratum,order of the draw within the stratum
+data/tables/sample100_20261122.csv,UT,Web of Science accession number
+data/tables/sample100_20261122.csv,DOI,DOI of the record (in the two full lists of records: printed for the coded studies only; use the accession number)
+data/tables/sample100_20261122.csv,aop_family,process family
+data/tables/sample100_agreement_20261122.csv,item,item counted or shown
+data/tables/sample100_agreement_20261122.csv,n,number of cases
+data/tables/sample100_agreement_20261122.csv,agree,number of agreeing entries
+data/tables/sample100_agreement_20261122.csv,pct_agree,"agreement, %"
+data/tables/sample100_agreement_20261122.csv,kappa,Cohen's kappa
+data/tables/sample100_agreement_20261122.csv,prevalence_a,prevalence in the first reading
+data/tables/sample100_coded_20261122.csv,sid,"study number in the field sample (M main, R reserve)"
+data/tables/sample100_coded_20261122.csv,UT,Web of Science accession number
+data/tables/sample100_coded_20261122.csv,DOI,DOI of the record (in the two full lists of records: printed for the coded studies only; use the accession number)
+data/tables/sample100_coded_20261122.csv,stratum,"sampling stratum (census, nine period-by-process strata, uncertain)"
+data/tables/sample100_coded_20261122.csv,role,role of the row (main or reserve; for files main or si; for sources the use in the review)
+data/tables/sample100_coded_20261122.csv,replaces,study replaced by this reserve
+data/tables/sample100_coded_20261122.csv,text_version,"version read (version of record, accepted manuscript, preprint)"
+data/tables/sample100_coded_20261122.csv,si_missing,SI listed by the publisher but not obtained
+data/tables/sample100_coded_20261122.csv,reader_id,reader instance (code)
+data/tables/sample100_coded_20261122.csv,eligible,1 = eligible on full text
+data/tables/sample100_coded_20261122.csv,toc_cod,"TOC, DOC, or COD reported (first of the six checks)"
+data/tables/sample100_coded_20261122.csv,products,transformation products identified (1/0 or yes/no/unclear)
+data/tables/sample100_coded_20261122.csv,bioassay,toxicity or bioactivity measured by a bioassay
+data/tables/sample100_coded_20261122.csv,real_water,run in real water
+data/tables/sample100_coded_20261122.csv,byproducts,"halogenated, oxyhalide, or nitrogenous by-products measured"
+data/tables/sample100_coded_20261122.csv,solid,1 = a solid catalyst or electrode was used
+data/tables/sample100_coded_20261122.csv,leaching,metal leaching measured
+data/tables/sample100_coded_20261122.csv,six,number of the six checks reported
+data/tables/sample100_coded_20261122.csv,none,1 = none of the six checks reported
+data/tables/sample100_coded_20261122.csv,treat,1 = the abstract or conclusions claim treatment
+data/tables/sample100_coded_20261122.csv,claim_practical_application,1 = claims practical application
+data/tables/sample100_coded_20261122.csv,claim_environmentally_friendly,1 = claims to be environmentally friendly
+data/tables/sample100_coded_20261122.csv,claim_safe_or_detoxified,1 = claims safe or detoxified water
+data/tables/sample100_coded_20261122.csv,val_random_or_cv,1 = random split or cross-validation
+data/tables/sample100_coded_20261122.csv,val_grouped,1 = grouped split or whole sources held out
+data/tables/sample100_coded_20261122.csv,val_external,1 = external data
+data/tables/sample100_coded_20261122.csv,wet_check_any,1 = any wet check of the model
+data/tables/sample100_coded_20261122.csv,halide_present,1 = halide in the test water
+data/tables/sample100_coded_20261122.csv,E0_status,"field E0 (eligibility), status"
+data/tables/sample100_coded_20261122.csv,E0_value,"field E0 (eligibility), value"
+data/tables/sample100_coded_20261122.csv,E0_locators,"field E0 (eligibility), pages and blocks"
+data/tables/sample100_coded_20261122.csv,A3_status,"field A3 (aop family), status"
+data/tables/sample100_coded_20261122.csv,A3_value,"field A3 (aop family), value"
+data/tables/sample100_coded_20261122.csv,A3_locators,"field A3 (aop family), pages and blocks"
+data/tables/sample100_coded_20261122.csv,A6_status,"field A6 (water matrix), status"
+data/tables/sample100_coded_20261122.csv,A6_value,"field A6 (water matrix), value"
+data/tables/sample100_coded_20261122.csv,A6_locators,"field A6 (water matrix), pages and blocks"
+data/tables/sample100_coded_20261122.csv,B1_status,"field B1 (data basis), status"
+data/tables/sample100_coded_20261122.csv,B1_value,"field B1 (data basis), value"
+data/tables/sample100_coded_20261122.csv,B1_locators,"field B1 (data basis), pages and blocks"
+data/tables/sample100_coded_20261122.csv,C1_status,"field C1 (modeled endpoint), status"
+data/tables/sample100_coded_20261122.csv,C1_value,"field C1 (modeled endpoint), value"
+data/tables/sample100_coded_20261122.csv,C1_locators,"field C1 (modeled endpoint), pages and blocks"
+data/tables/sample100_coded_20261122.csv,C4_status,"field C4 (mineralization measured), status"
+data/tables/sample100_coded_20261122.csv,C4_value,"field C4 (mineralization measured), value"
+data/tables/sample100_coded_20261122.csv,C4_locators,"field C4 (mineralization measured), pages and blocks"
+data/tables/sample100_coded_20261122.csv,D1_status,"field D1 (validation scheme), status"
+data/tables/sample100_coded_20261122.csv,D1_value,"field D1 (validation scheme), value"
+data/tables/sample100_coded_20261122.csv,D1_locators,"field D1 (validation scheme), pages and blocks"
+data/tables/sample100_coded_20261122.csv,D3_status,"field D3 (wet check), status"
+data/tables/sample100_coded_20261122.csv,D3_value,"field D3 (wet check), value"
+data/tables/sample100_coded_20261122.csv,D3_locators,"field D3 (wet check), pages and blocks"
+data/tables/sample100_coded_20261122.csv,F1_status,"field F1 (claim level), status"
+data/tables/sample100_coded_20261122.csv,F1_value,"field F1 (claim level), value"
+data/tables/sample100_coded_20261122.csv,F1_locators,"field F1 (claim level), pages and blocks"
+data/tables/sample100_coded_20261122.csv,H1_status,"field H1 (byproducts measured), status"
+data/tables/sample100_coded_20261122.csv,H1_value,"field H1 (byproducts measured), value"
+data/tables/sample100_coded_20261122.csv,H1_locators,"field H1 (byproducts measured), pages and blocks"
+data/tables/sample100_coded_20261122.csv,H2_status,"field H2 (halides in test water), status"
+data/tables/sample100_coded_20261122.csv,H2_value,"field H2 (halides in test water), value"
+data/tables/sample100_coded_20261122.csv,H2_locators,"field H2 (halides in test water), pages and blocks"
+data/tables/sample100_coded_20261122.csv,H6_status,"field H6 (leaching vs limit), status"
+data/tables/sample100_coded_20261122.csv,H6_value,"field H6 (leaching vs limit), value"
+data/tables/sample100_coded_20261122.csv,H6_locators,"field H6 (leaching vs limit), pages and blocks"
+data/tables/sample100_coded_20261122.csv,H7_status,"field H7 (toxicity detail), status"
+data/tables/sample100_coded_20261122.csv,H7_value,"field H7 (toxicity detail), value"
+data/tables/sample100_coded_20261122.csv,H7_locators,"field H7 (toxicity detail), pages and blocks"
+data/tables/sample100_coded_20261122.csv,H8_status,"field H8 (product identification), status"
+data/tables/sample100_coded_20261122.csv,H8_value,"field H8 (product identification), value"
+data/tables/sample100_coded_20261122.csv,H8_locators,"field H8 (product identification), pages and blocks"
+data/tables/sample100_coded_20261122.csv,H12_status,"field H12 (environmental claims), status"
+data/tables/sample100_coded_20261122.csv,H12_value,"field H12 (environmental claims), value"
+data/tables/sample100_coded_20261122.csv,H12_locators,"field H12 (environmental claims), pages and blocks"
+data/tables/sample100_estimates_10strata_20261207.csv,domain,group of studies in the denominator
+data/tables/sample100_estimates_10strata_20261207.csv,outcome,outcome counted
+data/tables/sample100_estimates_10strata_20261207.csv,population_pct,"estimate for all eligible records, %"
+data/tables/sample100_estimates_10strata_20261207.csv,pop_ci_low,"estimate for all eligible records: 95% confidence interval, lower end"
+data/tables/sample100_estimates_10strata_20261207.csv,pop_ci_high,"estimate for all eligible records: 95% confidence interval, upper end"
+data/tables/sample100_estimates_10strata_20261207.csv,pop_boot_low,"estimate for all eligible records: bootstrap interval, lower end"
+data/tables/sample100_estimates_10strata_20261207.csv,pop_boot_high,"estimate for all eligible records: bootstrap interval, upper end"
+data/tables/sample100_estimates_10strata_20261207.csv,bound_n_missing,studies not obtained that enter the bounds
+data/tables/sample100_estimates_10strata_20261207.csv,bound_low_pct,"lower bound with the studies not obtained, %"
+data/tables/sample100_estimates_10strata_20261207.csv,bound_high_pct,"upper bound with the studies not obtained, %"
+data/tables/sample100_estimates_10strata_20261207.csv,bound_low_ci_low,"bounds with the studies not obtained: lower bound, lower end of its interval"
+data/tables/sample100_estimates_10strata_20261207.csv,bound_high_ci_high,"bounds with the studies not obtained: upper bound, upper end of its interval"
+data/tables/sample100_estimates_10strata_20261207.csv,population_size_est,estimated number of eligible records in the group
+data/tables/sample100_estimates_10strata_20261207.csv,n_eff,effective sample size
+data/tables/sample100_estimates_10strata_20261207.csv,census_k,census stratum: number with the outcome
+data/tables/sample100_estimates_10strata_20261207.csv,census_n,census stratum: number in the group
+data/tables/sample100_estimates_10strata_20261207.csv,frame_pct,"estimate from the sampling frame alone, %"
+data/tables/sample100_estimates_10strata_20261207.csv,frame_ci_low,"sampling frame alone: 95% confidence interval, lower end"
+data/tables/sample100_estimates_10strata_20261207.csv,frame_ci_high,"sampling frame alone: 95% confidence interval, upper end"
+data/tables/sample100_estimates_10strata_20261207.csv,frame_size_est,the same from the frame alone
+data/tables/sample100_estimates_10strata_20261207.csv,sample_n_domain,sampled studies: number in the group
+data/tables/sample100_estimates_10strata_20261207.csv,sample_k_domain,sampled studies: number with the outcome
+data/tables/sample100_estimates_10strata_20261207.csv,coded53_k,studies coded in detail: number with the outcome
+data/tables/sample100_estimates_10strata_20261207.csv,coded53_n,studies coded in detail: number in the group
+data/tables/sample100_estimates_10strata_20261207.csv,coded53_pct,studies coded in detail: %
+data/tables/sample100_estimates_10strata_20261207.csv,coded53_ci_low,"studies coded in detail: 95% confidence interval, lower end"
+data/tables/sample100_estimates_10strata_20261207.csv,coded53_ci_high,"studies coded in detail: 95% confidence interval, upper end"
+data/tables/sample100_estimates_10strata_20261207.csv,frame_minus_53_pp,frame minus the studies coded in detail: percentage points
+data/tables/sample100_estimates_10strata_20261207.csv,diff_ci_low,"difference between the frame and the studies coded in detail: 95% confidence interval, lower end"
+data/tables/sample100_estimates_10strata_20261207.csv,diff_ci_high,"difference between the frame and the studies coded in detail: 95% confidence interval, upper end"
+data/tables/sample100_estimates_10strata_20261207.csv,diff_wald_ci_low,"difference between the frame and the studies coded in detail: Wald interval, lower end"
+data/tables/sample100_estimates_10strata_20261207.csv,diff_wald_ci_high,"difference between the frame and the studies coded in detail: Wald interval, upper end"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,domain,group of studies in the denominator
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,outcome,outcome counted
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,population_pct,"estimate for all eligible records, %"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,pop_ci_low,"estimate for all eligible records: 95% confidence interval, lower end"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,pop_ci_high,"estimate for all eligible records: 95% confidence interval, upper end"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,pop_boot_low,"estimate for all eligible records: bootstrap interval, lower end"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,pop_boot_high,"estimate for all eligible records: bootstrap interval, upper end"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,bound_n_missing,studies not obtained that enter the bounds
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,bound_low_pct,"lower bound with the studies not obtained, %"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,bound_high_pct,"upper bound with the studies not obtained, %"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,bound_low_ci_low,"bounds with the studies not obtained: lower bound, lower end of its interval"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,bound_high_ci_high,"bounds with the studies not obtained: upper bound, upper end of its interval"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,population_size_est,estimated number of eligible records in the group
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,n_eff,effective sample size
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,census_k,census stratum: number with the outcome
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,census_n,census stratum: number in the group
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,frame_pct,"estimate from the sampling frame alone, %"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,frame_ci_low,"sampling frame alone: 95% confidence interval, lower end"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,frame_ci_high,"sampling frame alone: 95% confidence interval, upper end"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,frame_size_est,the same from the frame alone
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,sample_n_domain,sampled studies: number in the group
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,sample_k_domain,sampled studies: number with the outcome
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,coded53_k,studies coded in detail: number with the outcome
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,coded53_n,studies coded in detail: number in the group
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,coded53_pct,studies coded in detail: %
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,coded53_ci_low,"studies coded in detail: 95% confidence interval, lower end"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,coded53_ci_high,"studies coded in detail: 95% confidence interval, upper end"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,frame_minus_53_pp,frame minus the studies coded in detail: percentage points
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,diff_ci_low,"difference between the frame and the studies coded in detail: 95% confidence interval, lower end"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,diff_ci_high,"difference between the frame and the studies coded in detail: 95% confidence interval, upper end"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,diff_wald_ci_low,"difference between the frame and the studies coded in detail: Wald interval, lower end"
+data/tables/sample100_estimates_10strata_readerE0_20261207.csv,diff_wald_ci_high,"difference between the frame and the studies coded in detail: Wald interval, upper end"
+data/tables/sample100_estimates_20261122.csv,domain,group of studies in the denominator
+data/tables/sample100_estimates_20261122.csv,outcome,outcome counted
+data/tables/sample100_estimates_20261122.csv,population_pct,"estimate for all eligible records, %"
+data/tables/sample100_estimates_20261122.csv,pop_ci_low,"estimate for all eligible records: 95% confidence interval, lower end"
+data/tables/sample100_estimates_20261122.csv,pop_ci_high,"estimate for all eligible records: 95% confidence interval, upper end"
+data/tables/sample100_estimates_20261122.csv,pop_boot_low,"estimate for all eligible records: bootstrap interval, lower end"
+data/tables/sample100_estimates_20261122.csv,pop_boot_high,"estimate for all eligible records: bootstrap interval, upper end"
+data/tables/sample100_estimates_20261122.csv,bound_n_missing,studies not obtained that enter the bounds
+data/tables/sample100_estimates_20261122.csv,bound_low_pct,"lower bound with the studies not obtained, %"
+data/tables/sample100_estimates_20261122.csv,bound_high_pct,"upper bound with the studies not obtained, %"
+data/tables/sample100_estimates_20261122.csv,bound_low_ci_low,"bounds with the studies not obtained: lower bound, lower end of its interval"
+data/tables/sample100_estimates_20261122.csv,bound_high_ci_high,"bounds with the studies not obtained: upper bound, upper end of its interval"
+data/tables/sample100_estimates_20261122.csv,population_size_est,estimated number of eligible records in the group
+data/tables/sample100_estimates_20261122.csv,n_eff,effective sample size
+data/tables/sample100_estimates_20261122.csv,census_k,census stratum: number with the outcome
+data/tables/sample100_estimates_20261122.csv,census_n,census stratum: number in the group
+data/tables/sample100_estimates_20261122.csv,frame_pct,"estimate from the sampling frame alone, %"
+data/tables/sample100_estimates_20261122.csv,frame_ci_low,"sampling frame alone: 95% confidence interval, lower end"
+data/tables/sample100_estimates_20261122.csv,frame_ci_high,"sampling frame alone: 95% confidence interval, upper end"
+data/tables/sample100_estimates_20261122.csv,frame_size_est,the same from the frame alone
+data/tables/sample100_estimates_20261122.csv,sample_n_domain,sampled studies: number in the group
+data/tables/sample100_estimates_20261122.csv,sample_k_domain,sampled studies: number with the outcome
+data/tables/sample100_estimates_20261122.csv,coded53_k,studies coded in detail: number with the outcome
+data/tables/sample100_estimates_20261122.csv,coded53_n,studies coded in detail: number in the group
+data/tables/sample100_estimates_20261122.csv,coded53_pct,studies coded in detail: %
+data/tables/sample100_estimates_20261122.csv,coded53_ci_low,"studies coded in detail: 95% confidence interval, lower end"
+data/tables/sample100_estimates_20261122.csv,coded53_ci_high,"studies coded in detail: 95% confidence interval, upper end"
+data/tables/sample100_estimates_20261122.csv,frame_minus_53_pp,frame minus the studies coded in detail: percentage points
+data/tables/sample100_estimates_20261122.csv,diff_ci_low,"difference between the frame and the studies coded in detail: 95% confidence interval, lower end"
+data/tables/sample100_estimates_20261122.csv,diff_ci_high,"difference between the frame and the studies coded in detail: 95% confidence interval, upper end"
+data/tables/sample100_estimates_20261122.csv,diff_wald_ci_low,"difference between the frame and the studies coded in detail: Wald interval, lower end"
+data/tables/sample100_estimates_20261122.csv,diff_wald_ci_high,"difference between the frame and the studies coded in detail: Wald interval, upper end"
+data/tables/sample100_vs_abstract_20261122.csv,check,item or level of the check
+data/tables/sample100_vs_abstract_20261122.csv,n,number of cases
+data/tables/sample100_vs_abstract_20261122.csv,full_yes,full text: yes
+data/tables/sample100_vs_abstract_20261122.csv,full_yes_abs_yes,"full text yes, abstract yes"
+data/tables/sample100_vs_abstract_20261122.csv,full_yes_abs_unclear,"full text yes, abstract unclear"
+data/tables/sample100_vs_abstract_20261122.csv,full_yes_abs_no,"full text yes, abstract no"
+data/tables/sample100_vs_abstract_20261122.csv,full_no,full text: no
+data/tables/sample100_vs_abstract_20261122.csv,full_no_abs_yes,"full text no, abstract yes"
+data/tables/sample100_vs_abstract_20261122.csv,full_no_abs_unclear,"full text no, abstract unclear"
+data/tables/sample100_vs_abstract_20261122.csv,abstract_sensitivity_pct,"share of full-text yes that the abstract shows, %"
+data/tables/search_recall_counts_20261214.csv,name,name of the number in the build
+data/tables/search_recall_counts_20261214.csv,value,value as coded or computed
+data/tables/search_recall_counts_20261214.csv,definition,definition of the number
+data/tables/search_recall_match_20261214.csv,n,number of cases
+data/tables/search_recall_match_20261214.csv,doi,DOI of the study
+data/tables/search_recall_match_20261214.csv,doi_printed,DOI as printed in the source table
+data/tables/search_recall_match_20261214.csv,decision,"decision (include, uncertain, exclude; not_retrieved = not found by the search)"
+data/tables/search_recall_match_20261214.csv,published,publication date or year
+data/tables/search_recall_match_20261214.csv,abstract_available,whether an abstract was available
+data/tables/search_recall_match_20261214.csv,blocks_absent_in_title_and_abstract,"parts of the search (A, B, C) not matched by title and abstract"
+data/tables/second_reader_counts_20261126.csv,name,name of the number in the build
+data/tables/second_reader_counts_20261126.csv,value,value as coded or computed
+data/tables/second_reader_counts_20261126.csv,definition,definition of the number
+data/tables/second_reader_counts_20261126.csv,source,source of the number or value
+data/tables/si_counts_20261125.csv,name,name of the number in the build
+data/tables/si_counts_20261125.csv,value,value as coded or computed
+data/tables/si_counts_20261125.csv,definition,definition of the number
+data/tables/si_counts_20261125.csv,source,source of the number or value
+data/tables/si_pass_before_20261207.csv,name,name of the number in the build
+data/tables/si_pass_before_20261207.csv,value,value as coded or computed
+data/tables/si_pass_before_20261207.csv,after,value after the SI files were read
+data/tables/si_pass_before_20261207.csv,table,table that holds the number
+data/tables/si_pass_before_20261207.csv,definition,definition of the number
+data/tables/si_reading_changes_20261207.csv,key,study key (DOI with underscores)
+data/tables/si_reading_changes_20261207.csv,doi,DOI of the study
+data/tables/si_reading_changes_20261207.csv,field,item name
+data/tables/si_reading_changes_20261207.csv,old_status,status before the SI was read
+data/tables/si_reading_changes_20261207.csv,old_value,value before the change
+data/tables/si_reading_changes_20261207.csv,new_status,status after
+data/tables/si_reading_changes_20261207.csv,new_value,value after the change
+data/tables/si_reading_changes_20261207.csv,code_changed,1 = a code used in the counts changed
+data/tables/si_reading_changes_20261207.csv,reader,reader instance (code)
+data/tables/si_reading_studies_20261207.csv,key,study key (DOI with underscores)
+data/tables/si_reading_studies_20261207.csv,doi,DOI of the study
+data/tables/si_reading_studies_20261207.csv,si_files,SI files read
+data/tables/si_reading_studies_20261207.csv,si_slices_total,slices of the SI files
+data/tables/si_reading_studies_20261207.csv,si_slices_read,slices read
+data/tables/si_reading_studies_20261207.csv,partial_read,SI file read in part
+data/tables/si_reading_studies_20261207.csv,figures_opened,number of figures opened as images
+data/tables/si_reading_studies_20261207.csv,fields_changed,number of fields changed
+data/tables/si_reading_studies_20261207.csv,fields,fields changed
+data/tables/si_reading_studies_20261207.csv,number_conflicts,numbers that differ between main text and SI
+data/tables/uncertain15_coded_20261207.csv,sid,"study number in the field sample (M main, R reserve)"
+data/tables/uncertain15_coded_20261207.csv,UT,Web of Science accession number
+data/tables/uncertain15_coded_20261207.csv,DOI,DOI of the record (in the two full lists of records: printed for the coded studies only; use the accession number)
+data/tables/uncertain15_coded_20261207.csv,stratum,"sampling stratum (census, nine period-by-process strata, uncertain)"
+data/tables/uncertain15_coded_20261207.csv,role,role of the row (main or reserve; for files main or si; for sources the use in the review)
+data/tables/uncertain15_coded_20261207.csv,screening_reason,reason code of the screening
+data/tables/uncertain15_coded_20261207.csv,text_version,"version read (version of record, accepted manuscript, preprint)"
+data/tables/uncertain15_coded_20261207.csv,si_missing,SI listed by the publisher but not obtained
+data/tables/uncertain15_coded_20261207.csv,reader_id,reader instance (code)
+data/tables/uncertain15_coded_20261207.csv,retracted,1 = retracted
+data/tables/uncertain15_coded_20261207.csv,reason,reason of the decision or class
+data/tables/uncertain15_coded_20261207.csv,eligible,1 = eligible on full text
+data/tables/uncertain15_coded_20261207.csv,toc_cod,"TOC, DOC, or COD reported (first of the six checks)"
+data/tables/uncertain15_coded_20261207.csv,products,transformation products identified (1/0 or yes/no/unclear)
+data/tables/uncertain15_coded_20261207.csv,bioassay,toxicity or bioactivity measured by a bioassay
+data/tables/uncertain15_coded_20261207.csv,real_water,run in real water
+data/tables/uncertain15_coded_20261207.csv,byproducts,"halogenated, oxyhalide, or nitrogenous by-products measured"
+data/tables/uncertain15_coded_20261207.csv,solid,1 = a solid catalyst or electrode was used
+data/tables/uncertain15_coded_20261207.csv,leaching,metal leaching measured
+data/tables/uncertain15_coded_20261207.csv,six,number of the six checks reported
+data/tables/uncertain15_coded_20261207.csv,none,1 = none of the six checks reported
+data/tables/uncertain15_coded_20261207.csv,treat,1 = the abstract or conclusions claim treatment
+data/tables/uncertain15_coded_20261207.csv,claim_practical_application,1 = claims practical application
+data/tables/uncertain15_coded_20261207.csv,claim_environmentally_friendly,1 = claims to be environmentally friendly
+data/tables/uncertain15_coded_20261207.csv,claim_safe_or_detoxified,1 = claims safe or detoxified water
+data/tables/uncertain15_coded_20261207.csv,val_random_or_cv,1 = random split or cross-validation
+data/tables/uncertain15_coded_20261207.csv,val_grouped,1 = grouped split or whole sources held out
+data/tables/uncertain15_coded_20261207.csv,val_external,1 = external data
+data/tables/uncertain15_coded_20261207.csv,wet_check_any,1 = any wet check of the model
+data/tables/uncertain15_coded_20261207.csv,halide_present,1 = halide in the test water
+data/tables/uncertain15_coded_20261207.csv,eligible_reader,eligibility as coded by the reader
+data/tables/uncertain15_coded_20261207.csv,E0_status,"field E0 (eligibility), status"
+data/tables/uncertain15_coded_20261207.csv,E0_value,"field E0 (eligibility), value"
+data/tables/uncertain15_coded_20261207.csv,E0_locators,"field E0 (eligibility), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,A3_status,"field A3 (aop family), status"
+data/tables/uncertain15_coded_20261207.csv,A3_value,"field A3 (aop family), value"
+data/tables/uncertain15_coded_20261207.csv,A3_locators,"field A3 (aop family), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,A6_status,"field A6 (water matrix), status"
+data/tables/uncertain15_coded_20261207.csv,A6_value,"field A6 (water matrix), value"
+data/tables/uncertain15_coded_20261207.csv,A6_locators,"field A6 (water matrix), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,B1_status,"field B1 (data basis), status"
+data/tables/uncertain15_coded_20261207.csv,B1_value,"field B1 (data basis), value"
+data/tables/uncertain15_coded_20261207.csv,B1_locators,"field B1 (data basis), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,C1_status,"field C1 (modeled endpoint), status"
+data/tables/uncertain15_coded_20261207.csv,C1_value,"field C1 (modeled endpoint), value"
+data/tables/uncertain15_coded_20261207.csv,C1_locators,"field C1 (modeled endpoint), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,C4_status,"field C4 (mineralization measured), status"
+data/tables/uncertain15_coded_20261207.csv,C4_value,"field C4 (mineralization measured), value"
+data/tables/uncertain15_coded_20261207.csv,C4_locators,"field C4 (mineralization measured), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,D1_status,"field D1 (validation scheme), status"
+data/tables/uncertain15_coded_20261207.csv,D1_value,"field D1 (validation scheme), value"
+data/tables/uncertain15_coded_20261207.csv,D1_locators,"field D1 (validation scheme), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,D3_status,"field D3 (wet check), status"
+data/tables/uncertain15_coded_20261207.csv,D3_value,"field D3 (wet check), value"
+data/tables/uncertain15_coded_20261207.csv,D3_locators,"field D3 (wet check), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,F1_status,"field F1 (claim level), status"
+data/tables/uncertain15_coded_20261207.csv,F1_value,"field F1 (claim level), value"
+data/tables/uncertain15_coded_20261207.csv,F1_locators,"field F1 (claim level), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,H1_status,"field H1 (byproducts measured), status"
+data/tables/uncertain15_coded_20261207.csv,H1_value,"field H1 (byproducts measured), value"
+data/tables/uncertain15_coded_20261207.csv,H1_locators,"field H1 (byproducts measured), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,H2_status,"field H2 (halides in test water), status"
+data/tables/uncertain15_coded_20261207.csv,H2_value,"field H2 (halides in test water), value"
+data/tables/uncertain15_coded_20261207.csv,H2_locators,"field H2 (halides in test water), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,H6_status,"field H6 (leaching vs limit), status"
+data/tables/uncertain15_coded_20261207.csv,H6_value,"field H6 (leaching vs limit), value"
+data/tables/uncertain15_coded_20261207.csv,H6_locators,"field H6 (leaching vs limit), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,H7_status,"field H7 (toxicity detail), status"
+data/tables/uncertain15_coded_20261207.csv,H7_value,"field H7 (toxicity detail), value"
+data/tables/uncertain15_coded_20261207.csv,H7_locators,"field H7 (toxicity detail), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,H8_status,"field H8 (product identification), status"
+data/tables/uncertain15_coded_20261207.csv,H8_value,"field H8 (product identification), value"
+data/tables/uncertain15_coded_20261207.csv,H8_locators,"field H8 (product identification), pages and blocks"
+data/tables/uncertain15_coded_20261207.csv,H12_status,"field H12 (environmental claims), status"
+data/tables/uncertain15_coded_20261207.csv,H12_value,"field H12 (environmental claims), value"
+data/tables/uncertain15_coded_20261207.csv,H12_locators,"field H12 (environmental claims), pages and blocks"
+data/tables/uncertain15_counts_20261207.csv,name,name of the number in the build
+data/tables/uncertain15_counts_20261207.csv,value,value as coded or computed
+data/tables/uncertain15_counts_20261207.csv,definition,definition of the number
+data/tables/wet_check_scope_counts_20261214.csv,name,name of the number in the build
+data/tables/wet_check_scope_counts_20261214.csv,value,value as coded or computed
+data/tables/wet_check_scope_counts_20261214.csv,definition,definition of the number
+data/tables/wet_check_scope_table_s15_20261214.csv,reading,reading of the rule (main or the other reading)
+data/tables/wet_check_scope_table_s15_20261214.csv,domain,group of studies in the denominator
+data/tables/wet_check_scope_table_s15_20261214.csv,outcome,outcome counted
+data/tables/wet_check_scope_table_s15_20261214.csv,domain_label,"group, as printed"
+data/tables/wet_check_scope_table_s15_20261214.csv,domain_label_zh,the same in Chinese
+data/tables/wet_check_scope_table_s15_20261214.csv,outcome_label,"outcome, as printed"
+data/tables/wet_check_scope_table_s15_20261214.csv,outcome_label_zh,the same in Chinese
+data/tables/wet_check_scope_table_s15_20261214.csv,show_field_ci,1 = interval printed
+data/tables/wet_check_scope_table_s15_20261214.csv,field_pct,"field estimate, % (census and weighted sample)"
+data/tables/wet_check_scope_table_s15_20261214.csv,field_ci_low,"field estimate: 95% confidence interval, lower end"
+data/tables/wet_check_scope_table_s15_20261214.csv,field_ci_high,"field estimate: 95% confidence interval, upper end"
+data/tables/wet_check_scope_table_s15_20261214.csv,bound_low_pct,"lower bound with the studies not obtained, %"
+data/tables/wet_check_scope_table_s15_20261214.csv,bound_high_pct,"upper bound with the studies not obtained, %"
+data/tables/wet_check_scope_table_s15_20261214.csv,frame_only_pct,"estimate from the sampling frame alone, %"
+data/tables/wet_check_scope_table_s15_20261214.csv,frame_ci_low,"sampling frame alone: 95% confidence interval, lower end"
+data/tables/wet_check_scope_table_s15_20261214.csv,frame_ci_high,"sampling frame alone: 95% confidence interval, upper end"
+data/tables/wet_check_scope_table_s15_20261214.csv,census_k,census stratum: number with the outcome
+data/tables/wet_check_scope_table_s15_20261214.csv,census_n,census stratum: number in the group
+data/tables/wet_check_scope_table_s15_20261214.csv,sample_k,sampled studies: number with the outcome
+data/tables/wet_check_scope_table_s15_20261214.csv,sample_n,sampled studies: number in the group
+data/tables/wet_check_scope_table_s15_20261214.csv,the53_k,studies coded in detail: number with the outcome
+data/tables/wet_check_scope_table_s15_20261214.csv,the53_n,studies coded in detail: number in the group
+data/tables/wet_check_scope_table_s15_20261214.csv,the53_pct,studies coded in detail: %
+data/tables/wet_check_scope_table_s15_20261214.csv,the53_ci_low,"studies coded in detail: 95% confidence interval, lower end"
+data/tables/wet_check_scope_table_s15_20261214.csv,the53_ci_high,"studies coded in detail: 95% confidence interval, upper end"
+data/tables/wos_screening_20261122.csv,UT,Web of Science accession number
+data/tables/wos_screening_20261122.csv,DOI,DOI of the record (in the two full lists of records: printed for the coded studies only; use the accession number)
+data/tables/wos_screening_20261122.csv,decision,"decision (include, uncertain, exclude; not_retrieved = not found by the search)"
+data/tables/wos_screening_20261122.csv,reason_code,reason code of the decision
+data/tables/wos_screening_20261122.csv,aop_family,process family
+data/tables/wos_screening_20261122.csv,reader1_decision,decision of the first reader
+data/tables/wos_screening_20261122.csv,reader1_reason,reason code of the first reader
+data/tables/wos_screening_20261122.csv,reliability_sample,1 = record read by two screening readers
+data/tables/wos_screening_20261122.csv,reader2_decision,decision of the second reader
+data/tables/wos_screening_20261122.csv,reader2_reason,reason code of the second reader
+data/tables/wos_screening_20261122.csv,reader2_aop_family,"process family, second reader"
+data/tables/wos_screening_20261122.csv,known_coded53,yes = one of the studies coded in detail
+data/uncertain_records/uncertain15_sample_20261201.csv,order,order of the draw
+data/uncertain_records/uncertain15_sample_20261201.csv,UT,Web of Science accession number
+data/uncertain_records/uncertain15_sample_20261201.csv,doi,DOI of the study
+data/uncertain_records/uncertain15_sample_20261201.csv,coded53,1 = study coded in detail
+data/uncertain_records/uncertain15_sample_20261201.csv,screening_reason,reason code of the screening
+data/wet_checks/wetcheck_agreement_20261213.csv,check,item or level of the check
+data/wet_checks/wetcheck_agreement_20261213.csv,item,item counted or shown
+data/wet_checks/wetcheck_agreement_20261213.csv,studies,number of studies
+data/wet_checks/wetcheck_agreement_20261213.csv,entries,entries checked
+data/wet_checks/wetcheck_agreement_20261213.csv,agree,number of agreeing entries
+data/wet_checks/wetcheck_agreement_20261213.csv,disagree,entries that disagree
+data/wet_checks/wetcheck_agreement_20261213.csv,cannot_verify,entries that could not be verified from the cited blocks
+data/wet_checks/wetcheck_agreement_20261213.csv,agree_pct,"agreement, %"
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,part,"layer of the study (sample, census or coded53, uncertain) or part of the table"
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,doi,DOI of the study
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,stratum,"sampling stratum (census, nine period-by-process strata, uncertain)"
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,eligible,1 = eligible on full text
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,treat,1 = the abstract or conclusions claim treatment
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,claim_practical_application,1 = claims practical application
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,N_h,number of records in the stratum
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,n_h,number of studies read in the stratum
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,weight,sampling weight N_h / n_h
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O1,1 = wet check reported
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O2,"1 = a wet check changed the water, pollutant, material, or scale against the training data"
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O2w,1 = changed water
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O2p,1 = changed pollutant
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O2m,1 = changed material
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O2s,1 = changed scale
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O3,1 = all wet checks on the same system
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O4,1 = not stated whether anything changed
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O5,1 = a check outside the range of the training data
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O6,1 = predicted and measured values given for the AI model
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O7,1 = such a pair in a check that changed something
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O7w,the same for water
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O7p,the same for pollutant
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O7m,the same for material
+data/wet_checks/wetcheck_estimate_inputs_20261213.csv,O7s,the same for scale
+data/wet_checks/wetcheck_estimates_20261213.csv,strata,"strata used (ten, nine, or sensitivity)"
+data/wet_checks/wetcheck_estimates_20261213.csv,domain,group of studies in the denominator
+data/wet_checks/wetcheck_estimates_20261213.csv,outcome,outcome counted
+data/wet_checks/wetcheck_estimates_20261213.csv,outcome_name,name of the outcome
+data/wet_checks/wetcheck_estimates_20261213.csv,studies_read_in_domain,studies read in the group
+data/wet_checks/wetcheck_estimates_20261213.csv,sample_k,sampled studies: number with the outcome
+data/wet_checks/wetcheck_estimates_20261213.csv,sample_n,sampled studies: number in the group
+data/wet_checks/wetcheck_estimates_20261213.csv,census_k,census stratum: number with the outcome
+data/wet_checks/wetcheck_estimates_20261213.csv,census_n,census stratum: number in the group
+data/wet_checks/wetcheck_estimates_20261213.csv,the53_k,studies coded in detail: number with the outcome
+data/wet_checks/wetcheck_estimates_20261213.csv,the53_n,studies coded in detail: number in the group
+data/wet_checks/wetcheck_estimates_20261213.csv,the53_pct,studies coded in detail: %
+data/wet_checks/wetcheck_estimates_20261213.csv,the53_ci_low,"studies coded in detail: 95% confidence interval, lower end"
+data/wet_checks/wetcheck_estimates_20261213.csv,the53_ci_high,"studies coded in detail: 95% confidence interval, upper end"
+data/wet_checks/wetcheck_estimates_20261213.csv,field_pct,"field estimate, % (census and weighted sample)"
+data/wet_checks/wetcheck_estimates_20261213.csv,field_ci_low,"field estimate: 95% confidence interval, lower end"
+data/wet_checks/wetcheck_estimates_20261213.csv,field_ci_high,"field estimate: 95% confidence interval, upper end"
+data/wet_checks/wetcheck_estimates_20261213.csv,boot_low,"bootstrap interval, lower end"
+data/wet_checks/wetcheck_estimates_20261213.csv,boot_high,"bootstrap interval, upper end"
+data/wet_checks/wetcheck_estimates_20261213.csv,n_eff,effective sample size
+data/wet_checks/wetcheck_estimates_20261213.csv,population_size_est,estimated number of eligible records in the group
+data/wet_checks/wetcheck_estimates_20261213.csv,frame_only_pct,"estimate from the sampling frame alone, %"
+data/wet_checks/wetcheck_estimates_20261213.csv,frame_ci_low,"sampling frame alone: 95% confidence interval, lower end"
+data/wet_checks/wetcheck_estimates_20261213.csv,frame_ci_high,"sampling frame alone: 95% confidence interval, upper end"
+data/wet_checks/wetcheck_estimates_20261213.csv,bound_low_pct,"lower bound with the studies not obtained, %"
+data/wet_checks/wetcheck_estimates_20261213.csv,bound_high_pct,"upper bound with the studies not obtained, %"
+data/wet_checks/wetcheck_estimates_20261213.csv,bound_n_missing,studies not obtained that enter the bounds
+data/wet_checks/wetcheck_estimates_20261213.csv,note,"note mark of the printed table, or short remark of the authors"
+data/wet_checks/wetcheck_evidence_20261213.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/wet_checks/wetcheck_evidence_20261213.csv,set_id,number of the check set in the study
+data/wet_checks/wetcheck_evidence_20261213.csv,item,item counted or shown
+data/wet_checks/wetcheck_evidence_20261213.csv,file,"file in which the evidence stands (main = main text, si1, si2 = SI files)"
+data/wet_checks/wetcheck_evidence_20261213.csv,locator,"page and block of the evidence in the converted file, [page.block]"
+data/wet_checks/wetcheck_evidence_20261213.csv,figure_read,whether a value was read from a figure
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,part,"layer of the study (sample, census or coded53, uncertain) or part of the table"
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,census46,1 = study of the census stratum
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,set_id,number of the check set in the study
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,pair,number of the pair
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,primary,1 = the pair used as the study's primary pair
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,W1,what the check tested
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,condition,condition of the pair
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,metric,metric of the value
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,unit,"unit, or unit of counting"
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,predicted,predicted value
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,measured,measured value
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,predicting_model,"model that made the prediction (AI model, response surface, other)"
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,source,source of the number or value
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,metric_kind,"percentage points, log units, relative, or not comparable"
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,percent_metric,1 = metric in percent
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,d_measured_minus_predicted,measured minus predicted
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,abs_d,absolute difference
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,relative_pct,"difference relative to the prediction, %"
+data/wet_checks/wetcheck_gap_pairs_20261213.csv,locators,pages and blocks of the evidence
+data/wet_checks/wetcheck_gap_summary_20261213.csv,group,group of the row
+data/wet_checks/wetcheck_gap_summary_20261213.csv,values,whether the values of the runs are printed or read from figures
+data/wet_checks/wetcheck_gap_summary_20261213.csv,measure,quantity summarized
+data/wet_checks/wetcheck_gap_summary_20261213.csv,n,number of cases
+data/wet_checks/wetcheck_gap_summary_20261213.csv,median,median
+data/wet_checks/wetcheck_gap_summary_20261213.csv,q1,lower quartile
+data/wet_checks/wetcheck_gap_summary_20261213.csv,q3,upper quartile
+data/wet_checks/wetcheck_gap_summary_20261213.csv,min,minimum
+data/wet_checks/wetcheck_gap_summary_20261213.csv,max,maximum
+data/wet_checks/wetcheck_item_counts_20261213.csv,group,group of the row
+data/wet_checks/wetcheck_item_counts_20261213.csv,unit,"unit, or unit of counting"
+data/wet_checks/wetcheck_item_counts_20261213.csv,item,item counted or shown
+data/wet_checks/wetcheck_item_counts_20261213.csv,value,value as coded or computed
+data/wet_checks/wetcheck_item_counts_20261213.csv,count,number of entries
+data/wet_checks/wetcheck_per_check_20261213.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/wet_checks/wetcheck_per_check_20261213.csv,part,"layer of the study (sample, census or coded53, uncertain) or part of the table"
+data/wet_checks/wetcheck_per_check_20261213.csv,set_id,number of the check set in the study
+data/wet_checks/wetcheck_per_check_20261213.csv,original_d3_values,values of field D3 in the coded record
+data/wet_checks/wetcheck_per_check_20261213.csv,W1,what the check tested
+data/wet_checks/wetcheck_per_check_20261213.csv,W1_status,status of W1
+data/wet_checks/wetcheck_per_check_20261213.csv,model_tested,whose prediction was checked
+data/wet_checks/wetcheck_per_check_20261213.csv,n_conditions,number of conditions in the check
+data/wet_checks/wetcheck_per_check_20261213.csv,replicates,whether replicates are reported
+data/wet_checks/wetcheck_per_check_20261213.csv,n_replicates,number of replicates
+data/wet_checks/wetcheck_per_check_20261213.csv,W2_status,status of W2
+data/wet_checks/wetcheck_per_check_20261213.csv,water,water of the set
+data/wet_checks/wetcheck_per_check_20261213.csv,water_status,status of water
+data/wet_checks/wetcheck_per_check_20261213.csv,pollutant,"pollutant (wet checks: same, different, or not_stated against the training data)"
+data/wet_checks/wetcheck_per_check_20261213.csv,pollutant_status,status of pollutant
+data/wet_checks/wetcheck_per_check_20261213.csv,material,"material against the training data (same, different, not_stated)"
+data/wet_checks/wetcheck_per_check_20261213.csv,material_status,status of material
+data/wet_checks/wetcheck_per_check_20261213.csv,scale,scale against the training data
+data/wet_checks/wetcheck_per_check_20261213.csv,scale_status,status of scale
+data/wet_checks/wetcheck_per_check_20261213.csv,W4,position against the range of the training data
+data/wet_checks/wetcheck_per_check_20261213.csv,W4_status,status of W4
+data/wet_checks/wetcheck_per_check_20261213.csv,W5_status,status of W5
+data/wet_checks/wetcheck_per_check_20261213.csv,n_pairs,pairs of predicted and measured values
+data/wet_checks/wetcheck_per_check_20261213.csv,endpoint,endpoint measured or fitted
+data/wet_checks/wetcheck_per_check_20261213.csv,six_at_check,which of the six checks were made at the check
+data/wet_checks/wetcheck_per_check_20261213.csv,W6_status,status of W6
+data/wet_checks/wetcheck_per_check_20261213.csv,locators,pages and blocks of the evidence
+data/wet_checks/wetcheck_per_study_20261213.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+data/wet_checks/wetcheck_per_study_20261213.csv,part,"layer of the study (sample, census or coded53, uncertain) or part of the table"
+data/wet_checks/wetcheck_per_study_20261213.csv,doi,DOI of the study
+data/wet_checks/wetcheck_per_study_20261213.csv,stratum,"sampling stratum (census, nine period-by-process strata, uncertain)"
+data/wet_checks/wetcheck_per_study_20261213.csv,census46,1 = study of the census stratum
+data/wet_checks/wetcheck_per_study_20261213.csv,reader,reader instance (code)
+data/wet_checks/wetcheck_per_study_20261213.csv,n_check_sets,number of check sets
+data/wet_checks/wetcheck_per_study_20261213.csv,original_D3_status,status of field D3 in the coded record
+data/wet_checks/wetcheck_per_study_20261213.csv,original_D3_value,value of field D3 in the coded record
+data/wet_checks/wetcheck_per_study_20261213.csv,O1,1 = wet check reported
+data/wet_checks/wetcheck_per_study_20261213.csv,O2,"1 = a wet check changed the water, pollutant, material, or scale against the training data"
+data/wet_checks/wetcheck_per_study_20261213.csv,O2w,1 = changed water
+data/wet_checks/wetcheck_per_study_20261213.csv,O2p,1 = changed pollutant
+data/wet_checks/wetcheck_per_study_20261213.csv,O2m,1 = changed material
+data/wet_checks/wetcheck_per_study_20261213.csv,O2s,1 = changed scale
+data/wet_checks/wetcheck_per_study_20261213.csv,O3,1 = all wet checks on the same system
+data/wet_checks/wetcheck_per_study_20261213.csv,O4,1 = not stated whether anything changed
+data/wet_checks/wetcheck_per_study_20261213.csv,O5,1 = a check outside the range of the training data
+data/wet_checks/wetcheck_per_study_20261213.csv,O6,1 = predicted and measured values given for the AI model
+data/wet_checks/wetcheck_per_study_20261213.csv,O7,1 = such a pair in a check that changed something
+data/wet_checks/wetcheck_per_study_20261213.csv,O7w,the same for water
+data/wet_checks/wetcheck_per_study_20261213.csv,O7p,the same for pollutant
+data/wet_checks/wetcheck_per_study_20261213.csv,O7m,the same for material
+data/wet_checks/wetcheck_per_study_20261213.csv,O7s,the same for scale
+data/wet_checks/wetcheck_per_study_20261213.csv,d3_original_note,remark where the coded D3 value looked doubtful
+data/wet_checks/wetcheck_per_study_20261213.csv,check_level,"how the record was checked (full, targeted, program only)"
+data/wet_checks/wetcheck_per_study_20261213.csv,figure_read_pairs,pairs with a value read from a figure
+data/wet_checks/wetcheck_per_study_20261213.csv,figure_read_values_checked,1 = these values were checked
+data/wet_checks/wetcheck_per_study_20261213.csv,settled_changes,number of values changed in settlement
+endpoint_refit/fit_20261214/fit_stats.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+endpoint_refit/fit_20261214/fit_stats.csv,endpoint,endpoint measured or fitted
+endpoint_refit/fit_20261214/fit_stats.csv,model,response-surface model fitted
+endpoint_refit/fit_20261214/fit_stats.csv,n,number of cases
+endpoint_refit/fit_20261214/fit_stats.csv,p,number of coefficients
+endpoint_refit/fit_20261214/fit_stats.csv,R2,R2
+endpoint_refit/fit_20261214/fit_stats.csv,adj_R2,adjusted R2
+endpoint_refit/fit_20261214/fit_stats.csv,resid_sd,residual standard deviation
+endpoint_refit/fit_20261214/fit_stats.csv,loo_rmse,leave-one-out root mean square error
+endpoint_refit/fit_20261214/fit_stats.csv,Q2,leave-one-out Q2
+endpoint_refit/fit_20261214/fit_stats.csv,n_h_ge_0.9999,runs with leverage of 1
+endpoint_refit/fit_20261214/fit_stats.csv,poor_fit,1 = cross-validated Q2 below 0.5
+endpoint_refit/fit_20261214/optima.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+endpoint_refit/fit_20261214/optima.csv,factor,factor of the design
+endpoint_refit/fit_20261214/optima.csv,unit,"unit, or unit of counting"
+endpoint_refit/fit_20261214/optima.csv,box_low,lowest setting in the runs
+endpoint_refit/fit_20261214/optima.csv,box_high,highest setting in the runs
+endpoint_refit/fit_20261214/optima.csv,x_parent_opt,setting at the parent optimum
+endpoint_refit/fit_20261214/optima.csv,x_carbon_opt,setting at the carbon optimum
+endpoint_refit/fit_20261214/optima.csv,difference,difference of the two settings
+endpoint_refit/fit_20261214/optima.csv,fraction_of_range,difference as a fraction of the range
+endpoint_refit/fit_20261214/optima.csv,differs_over_5pct,1 = more than 5% of the range
+endpoint_refit/fit_20261214/optima.csv,parent_opt_at_bound,1 = parent optimum at the edge of the range
+endpoint_refit/fit_20261214/optima.csv,carbon_opt_at_bound,1 = carbon optimum at the edge of the range
+endpoint_refit/fit_20261214/paper_equation_optima.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+endpoint_refit/fit_20261214/paper_equation_optima.csv,factor,factor of the design
+endpoint_refit/fit_20261214/paper_equation_optima.csv,unit,"unit, or unit of counting"
+endpoint_refit/fit_20261214/paper_equation_optima.csv,x_parent_opt,setting at the parent optimum
+endpoint_refit/fit_20261214/paper_equation_optima.csv,x_carbon_opt,setting at the carbon optimum
+endpoint_refit/fit_20261214/paper_equation_optima.csv,difference,difference of the two settings
+endpoint_refit/fit_20261214/paper_equation_optima.csv,fraction_of_range,difference as a fraction of the range
+endpoint_refit/fit_20261214/paper_equation_optima.csv,differs_over_5pct,1 = more than 5% of the range
+endpoint_refit/fit_20261214/paper_equation_optima.csv,parent_opt_at_bound,1 = parent optimum at the edge of the range
+endpoint_refit/fit_20261214/paper_equation_optima.csv,carbon_opt_at_bound,1 = carbon optimum at the edge of the range
+endpoint_refit/fit_20261214/paper_equations.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+endpoint_refit/fit_20261214/paper_equations.csv,status,"status of the value (reported, not_found, ambiguous, not_applicable; in the refit tables: whether the design or equation could be used)"
+endpoint_refit/fit_20261214/paper_equations.csv,reason,reason of the decision or class
+endpoint_refit/fit_20261214/paper_equations.csv,source,source of the number or value
+endpoint_refit/fit_20261214/paper_equations.csv,variables,variables of the published equation
+endpoint_refit/fit_20261214/paper_equations.csv,check_runs,runs used to check the published equation
+endpoint_refit/fit_20261214/paper_equations.csv,check_rmse_parent,published equation against the printed runs: rmse parent
+endpoint_refit/fit_20261214/paper_equations.csv,check_rmse_carbon,published equation against the printed runs: rmse carbon
+endpoint_refit/fit_20261214/paper_equations.csv,check_maxabs_parent,published equation against the printed runs: maxabs parent
+endpoint_refit/fit_20261214/paper_equations.csv,check_maxabs_carbon,published equation against the printed runs: maxabs carbon
+endpoint_refit/fit_20261214/paper_equations.csv,P_at_parent_opt,parent predicted at the parent optimum
+endpoint_refit/fit_20261214/paper_equations.csv,P_at_carbon_opt,parent predicted at the carbon optimum
+endpoint_refit/fit_20261214/paper_equations.csv,C_at_parent_opt,carbon predicted at the parent optimum
+endpoint_refit/fit_20261214/paper_equations.csv,C_at_carbon_opt,carbon predicted at the carbon optimum
+endpoint_refit/fit_20261214/paper_equations.csv,same_optimum,1 = no factor differs by more than 5% of its range
+endpoint_refit/fit_20261214/paper_equations.csv,n_factors_differ,number of factors that differ
+endpoint_refit/fit_20261214/paper_equations.csv,factors_differ,factors that differ
+endpoint_refit/fit_20261214/paper_equations.csv,distance,"distance between the two optima, fraction of the coded range"
+endpoint_refit/fit_20261214/paper_equations.csv,carbon_given_up_pp,"carbon removal given up at the parent-best condition, percentage points"
+endpoint_refit/fit_20261214/paper_equations.csv,parent_given_up,parent removal given up at the carbon optimum
+endpoint_refit/fit_20261214/paper_equations.csv,near_max_fraction,share of the grid within 1 percentage point of the parent maximum
+endpoint_refit/fit_20261214/paper_equations.csv,near_max_C_min,lowest carbon prediction in that region
+endpoint_refit/fit_20261214/paper_equations.csv,near_max_C_max,highest carbon prediction in that region
+endpoint_refit/fit_20261214/paper_equations.csv,near_max_C_span,range of the carbon prediction in that region
+endpoint_refit/fit_20261214/paper_equations.csv,grid_check_gap,difference between the grid optimum and the refined optimum
+endpoint_refit/fit_20261214/paper_equations.csv,nonunique,1 = optimum not unique
+endpoint_refit/fit_20261214/paper_equations.csv,refit_same_optimum,same optimum in the refit
+endpoint_refit/fit_20261214/results.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+endpoint_refit/fit_20261214/results.csv,design,design of the runs
+endpoint_refit/fit_20261214/results.csv,factor_kind,operating conditions or catalyst preparation
+endpoint_refit/fit_20261214/results.csv,parent_measure,parent measure
+endpoint_refit/fit_20261214/results.csv,carbon_measure,carbon measure
+endpoint_refit/fit_20261214/results.csv,water,water of the set
+endpoint_refit/fit_20261214/results.csv,n_runs,number of runs
+endpoint_refit/fit_20261214/results.csv,k_factors,number of factors
+endpoint_refit/fit_20261214/results.csv,k_operating,number of operating factors
+endpoint_refit/fit_20261214/results.csv,model,response-surface model fitted
+endpoint_refit/fit_20261214/results.csv,n_coef,number of coefficients
+endpoint_refit/fit_20261214/results.csv,Q2_parent,"leave-one-out Q2, parent"
+endpoint_refit/fit_20261214/results.csv,Q2_carbon,"leave-one-out Q2, carbon"
+endpoint_refit/fit_20261214/results.csv,poor_fit,1 = cross-validated Q2 below 0.5
+endpoint_refit/fit_20261214/results.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/fit_20261214/results.csv,P_at_parent_opt,parent predicted at the parent optimum
+endpoint_refit/fit_20261214/results.csv,P_at_carbon_opt,parent predicted at the carbon optimum
+endpoint_refit/fit_20261214/results.csv,C_at_parent_opt,carbon predicted at the parent optimum
+endpoint_refit/fit_20261214/results.csv,C_at_carbon_opt,carbon predicted at the carbon optimum
+endpoint_refit/fit_20261214/results.csv,same_optimum,1 = no factor differs by more than 5% of its range
+endpoint_refit/fit_20261214/results.csv,n_factors_differ,number of factors that differ
+endpoint_refit/fit_20261214/results.csv,factors_differ,factors that differ
+endpoint_refit/fit_20261214/results.csv,distance,"distance between the two optima, fraction of the coded range"
+endpoint_refit/fit_20261214/results.csv,carbon_given_up_pp,"carbon removal given up at the parent-best condition, percentage points"
+endpoint_refit/fit_20261214/results.csv,parent_given_up,parent removal given up at the carbon optimum
+endpoint_refit/fit_20261214/results.csv,parent_given_up_unit,percentage points or % of the optimum rate
+endpoint_refit/fit_20261214/results.csv,grid_points_per_factor,grid points for each factor
+endpoint_refit/fit_20261214/results.csv,grid_points,grid points
+endpoint_refit/fit_20261214/results.csv,grid_check_gap,difference between the grid optimum and the refined optimum
+endpoint_refit/fit_20261214/results.csv,near_max_fraction,share of the grid within 1 percentage point of the parent maximum
+endpoint_refit/fit_20261214/results.csv,near_max_C_min,lowest carbon prediction in that region
+endpoint_refit/fit_20261214/results.csv,near_max_C_max,highest carbon prediction in that region
+endpoint_refit/fit_20261214/results.csv,near_max_C_span,range of the carbon prediction in that region
+endpoint_refit/fit_20261214/results.csv,near_max_note,why the region is not given
+endpoint_refit/fit_20261214/results.csv,flags,remarks on the fit
+endpoint_refit/fit_20261214/results.csv,boot_B,bootstrap: number of samples
+endpoint_refit/fit_20261214/results.csv,boot_seed,bootstrap: seed
+endpoint_refit/fit_20261214/results.csv,boot_runs_h_ge_0.9999,bootstrap: runs with leverage of 1
+endpoint_refit/fit_20261214/results.csv,boot_share_same,bootstrap: share with the same optimum
+endpoint_refit/fit_20261214/results.csv,boot_carbon_given_up_lo,"bootstrap: carbon given up, lower end"
+endpoint_refit/fit_20261214/results.csv,boot_carbon_given_up_hi,"bootstrap: carbon given up, upper end"
+endpoint_refit/fit_20261214/results.csv,boot_parent_given_up_lo,"bootstrap: parent given up, lower end"
+endpoint_refit/fit_20261214/results.csv,boot_parent_given_up_hi,"bootstrap: parent given up, upper end"
+endpoint_refit/fit_20261214/results.csv,boot_distance_lo,"bootstrap: distance, lower end"
+endpoint_refit/fit_20261214/results.csv,boot_distance_hi,"bootstrap: distance, upper end"
+endpoint_refit/fit_20261214/results.csv,boot_near_max_fraction_lo,"bootstrap: near max fraction, lower end"
+endpoint_refit/fit_20261214/results.csv,boot_near_max_fraction_hi,"bootstrap: near max fraction, upper end"
+endpoint_refit/fit_20261214/results.csv,boot_near_max_C_span_lo,"bootstrap: near max C span, lower end"
+endpoint_refit/fit_20261214/results.csv,boot_near_max_C_span_hi,"bootstrap: near max C span, upper end"
+endpoint_refit/fit_20261214/results.csv,boot_share_region_empty,bootstrap: share in which the near-maximum region is empty
+endpoint_refit/fit_20261214/results.csv,boot_grid_check_worst_gap,bootstrap: largest difference between grid and refined optimum
+endpoint_refit/fit_20261214/results.csv,swap_parent_best,parent-best run in the endpoint comparison
+endpoint_refit/fit_20261214/results.csv,swap_carbon_best,carbon-best run in the endpoint comparison
+endpoint_refit/fit_20261214/results.csv,swap_first_choice,first-choice class in the endpoint comparison
+endpoint_refit/fit_20261214/results.csv,swap_carbon_given_up_pp,carbon given up in the endpoint comparison
+endpoint_refit/fit_20261214/summary.csv,group,group of the row
+endpoint_refit/fit_20261214/summary.csv,name,name of the number in the build
+endpoint_refit/fit_20261214/summary.csv,value,value as coded or computed
+endpoint_refit/fit_20261214_posthoc/summary_without_A731.csv,group,group of the row
+endpoint_refit/fit_20261214_posthoc/summary_without_A731.csv,name,name of the number in the build
+endpoint_refit/fit_20261214_posthoc/summary_without_A731.csv,value,value as coded or computed
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,set,label of the set of conditions
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,n,number of cases
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,parent_type,kind of parent measure
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,carbon_type,"TOC or DOC, or COD"
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,solution,water of the set
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,parent_best,condition with the highest parent removal
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,carbon_best,condition with the highest carbon removal
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,same_choice,1 = same first choice by both measures
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,parent_best_tied_n,number of conditions tied at the highest parent removal
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,carbon_given_up_pp,"carbon removal given up at the parent-best condition, percentage points"
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,carbon_at_parent_best_min,"carbon removal at the parent-best condition(s), lowest"
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,carbon_at_parent_best_max,"carbon removal at the parent-best condition(s), highest"
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,spearman,Spearman rank correlation between the two measures
+endpoint_refit/fit_inputs_20261214/swap_rows.csv,first_choice_class,"first-choice class (yes, tied, no)"
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,Initial pH [],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,Catalyst dose [g/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,Temperature [degC],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,H2O2 [g/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,Shaking speed [rpm],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,Reaction time [min],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,coded_4,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,coded_5,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,coded_6,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A015.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,pH [],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,Reaction time [min],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,H2O2/COD [ratio],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,H2O2/Fe2+ [ratio],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,coded_4,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A082.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A135.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/A135.csv,RB5 concentration [ppm],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A135.csv,NaCl [M],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A135.csv,Current density [mA/cm2],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A135.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A135.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A135.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A135.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/A135.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/A135.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/A135.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A135.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A315.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/A315.csv,Current density [A/m2],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A315.csv,Initial pH [],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A315.csv,Time [min],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A315.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A315.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A315.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A315.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/A315.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/A315.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/A315.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A315.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,PEG addition [% (main text [p3.16])],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,"t (calcination time, reader's reading of the head) [h]","factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,"T (aging time, reader's reading of the head) [h]","factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,Ammonia addition [mL],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,Iron doping [% (main text [p3.16])],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,coded_4,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,coded_5,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A354.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A375.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/A375.csv,Volumetric flow rate Qv [L/h],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A375.csv,Current density j [mA/cm2],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A375.csv,NaCl [g/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A375.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A375.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A375.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A375.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/A375.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/A375.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/A375.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A375.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A405.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/A405.csv,B-TiO2 dose [mg/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A405.csv,pH [],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A405.csv,Irradiation time [h],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A405.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A405.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A405.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A405.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/A405.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/A405.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/A405.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A405.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,Initial pH [],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,Current density [A/m2],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,HRT [min],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,NaCl [g/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,coded_4,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A555.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,Initial dye concentration [ppm],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,Catalyst dose [mg/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,Reaction time [min],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,pH [],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,coded_4,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A668.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,Solution pH [],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,Irradiation time [min],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,Catalyst dose [g/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,Initial CIP concentration [mg/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,coded_4,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/A731.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,Temperature [degC],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,O2 partial pressure [MPa],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,Reaction time [min],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,Catalyst dose [g/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,Initial pH [],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,coded_4,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,coded_5,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/M005.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,H2O2 [mg/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,Fe(II) [mg/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,Oxalic acid [mg/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,Persulfate [mg/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,coded_4,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/M013.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,Initial pH [],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,Current [A],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,H2O2 [mM],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,Time [min],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,coded_4,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/M068.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,label,"short label of the study, run, or estimate"
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,BTNs loading [g/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,H2O2 [mol/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,Initial phenolics [mg/L],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,pH [],"factor of the design, with its unit"
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,coded_1,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,coded_2,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,coded_3,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,coded_4,coded setting of the factor with this number
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,parent,parent measure (design tables: parent value)
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,carbon,carbon measure (design tables: carbon value)
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,parent_figure_read,1 = parent value read from a figure
+endpoint_refit/out_20261214_b1b2b3/designs/M081.csv,carbon_figure_read,1 = carbon value read from a figure
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,id,"study number (M sample, R reserve, A eligible record, S53 or key for coded studies)"
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,doi,DOI of the study
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,primary_set,set used for the study
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,status,"status of the value (reported, not_found, ambiguous, not_applicable; in the refit tables: whether the design or equation could be used)"
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,eligible,1 = eligible on full text
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,reason,reason of the decision or class
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,design,design of the runs
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,n_runs,number of runs
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,n_dropped,runs left out
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,n_distinct,distinct settings
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,k_factors,number of factors
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,factors,factors of the design
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,operating_factors,factors that are operating choices
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,parent_kind,removal in percent or rate constant
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,runs_figure_read,runs with a value read from a figure
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,values,whether the values of the runs are printed or read from figures
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,model,response-surface model fitted
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,n_coef,number of coefficients
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,resid_df,residual degrees of freedom
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,lof_df,degrees of freedom for lack of fit
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,ladder,"models tried, with their size and rank"
+endpoint_refit/out_20261214_b1b2b3/eligibility.csv,runs_outside_box,runs outside the design range
+figures/supporting/data/fig2a_endpoint_pairs_same_solution.csv,label,"short label of the study, run, or estimate"
+figures/supporting/data/fig2a_endpoint_pairs_same_solution.csv,doi,DOI of the study
+figures/supporting/data/fig2a_endpoint_pairs_same_solution.csv,parent_pct,"parent removal, %"
+figures/supporting/data/fig2a_endpoint_pairs_same_solution.csv,parent_estimate,yes = read from a figure or approximate
+figures/supporting/data/fig2a_endpoint_pairs_same_solution.csv,parent_locator,page and block of the parent value
+figures/supporting/data/fig2a_endpoint_pairs_same_solution.csv,mineral_pct,"TOC or COD removal, %"
+figures/supporting/data/fig2a_endpoint_pairs_same_solution.csv,metric,metric of the value
+figures/supporting/data/fig2a_endpoint_pairs_same_solution.csv,mineral_estimate,yes = read from a figure or approximate
+figures/supporting/data/fig2a_endpoint_pairs_same_solution.csv,mineral_locator,page and block of the TOC or COD value
+figures/supporting/data/fig2b_endpoint_pairs_other.csv,label,"short label of the study, run, or estimate"
+figures/supporting/data/fig2b_endpoint_pairs_other.csv,doi,DOI of the study
+figures/supporting/data/fig2b_endpoint_pairs_other.csv,parent_pct,"parent removal, %"
+figures/supporting/data/fig2b_endpoint_pairs_other.csv,parent_condition,conditions of the parent value
+figures/supporting/data/fig2b_endpoint_pairs_other.csv,mineral_pct,"TOC or COD removal, %"
+figures/supporting/data/fig2b_endpoint_pairs_other.csv,metric,metric of the value
+figures/supporting/data/fig2b_endpoint_pairs_other.csv,mineral_condition,conditions of the TOC or COD value
+figures/supporting/data/fig2b_endpoint_pairs_other.csv,locators,pages and blocks of the evidence
+figures/supporting/data/fig3_validation_scores.csv,panel,panel of the figure
+figures/supporting/data/fig3_validation_scores.csv,study,"study, as labeled in the figure"
+figures/supporting/data/fig3_validation_scores.csv,doi,DOI of the study
+figures/supporting/data/fig3_validation_scores.csv,row,row of the table
+figures/supporting/data/fig3_validation_scores.csv,validation,kind of validation
+figures/supporting/data/fig3_validation_scores.csv,r2,R2
+figures/supporting/data/fig3_validation_scores.csv,r2_low,lowest R2 printed
+figures/supporting/data/fig3_validation_scores.csv,r2_high,highest R2 printed
+figures/supporting/data/fig3_validation_scores.csv,locator,"page and block of the evidence in the converted file, [page.block]"
+figures/supporting/data/fig4_extraction_checks.csv,panel,panel of the figure
+figures/supporting/data/fig4_extraction_checks.csv,doi,DOI of the study
+figures/supporting/data/fig4_extraction_checks.csv,item,item counted or shown
+figures/supporting/data/fig4_extraction_checks.csv,condition,condition of the pair
+figures/supporting/data/fig4_extraction_checks.csv,value,value as coded or computed
+figures/supporting/data/fig4_extraction_checks.csv,unit,"unit, or unit of counting"
+figures/supporting/data/fig4_extraction_checks.csv,locator,"page and block of the evidence in the converted file, [page.block]"

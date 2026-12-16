@@ -1,0 +1,1487 @@
+{
+ "id": "A668",
+ "doi": "10.1016/j.jconhyd.2026.104866",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "295f51993a2dd7cd9f4ba285d9f513a613a2cca7d10e8f1186ee18e7c8524730",
+   "slices_total": 13
+  },
+  {
+   "label": "si1",
+   "sha256": "31e17d08c6e9c5696026cc7480c49db74c8c69543a0a6f8d6f6b50ba40997ce9",
+   "slices_total": 2
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "BBD design runs, Table 5 (RSM-Experimental Results for Eosin Dye Degradation and COD Reduction)",
+   "varied": "initial dye concentration (5, 52.5, 100 ppm), catalyst dosage (50, 775, 1500 mg/L), reaction time (60, 180, 300 min), pH (2, 7, 12); four-factor Box-Behnken design, 29 runs incl. 5 centre points",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "Std 1 (run order 25)",
+     "settings": "initial dye conc 5 ppm; catalyst dosage 50 mg/L; reaction time 180 min; pH 7",
+     "parent_value": 87.2,
+     "parent_unit": "% decolorization",
+     "carbon_value": 59.3,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 2 (run order 29)",
+     "settings": "initial dye conc 100 ppm; catalyst dosage 50 mg/L; reaction time 180 min; pH 7",
+     "parent_value": 82.2,
+     "parent_unit": "% decolorization",
+     "carbon_value": 44,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 3 (run order 13)",
+     "settings": "initial dye conc 5 ppm; catalyst dosage 1500 mg/L; reaction time 180 min; pH 7",
+     "parent_value": 89.9,
+     "parent_unit": "% decolorization",
+     "carbon_value": 62.3,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 4 (run order 19)",
+     "settings": "initial dye conc 100 ppm; catalyst dosage 1500 mg/L; reaction time 180 min; pH 7",
+     "parent_value": 87.2,
+     "parent_unit": "% decolorization",
+     "carbon_value": 69.3,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 5 (run order 21)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 775 mg/L; reaction time 60 min; pH 2",
+     "parent_value": 87,
+     "parent_unit": "% decolorization",
+     "carbon_value": 64.7,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 6 (run order 16)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 775 mg/L; reaction time 300 min; pH 2",
+     "parent_value": 93.9,
+     "parent_unit": "% decolorization",
+     "carbon_value": 91.1,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 7 (run order 11)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 775 mg/L; reaction time 60 min; pH 12",
+     "parent_value": 75.5,
+     "parent_unit": "% decolorization",
+     "carbon_value": 40,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 8 (run order 2)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 775 mg/L; reaction time 300 min; pH 12",
+     "parent_value": 86,
+     "parent_unit": "% decolorization",
+     "carbon_value": 55.5,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 9 (run order 23)",
+     "settings": "initial dye conc 5 ppm; catalyst dosage 775 mg/L; reaction time 180 min; pH 2",
+     "parent_value": 92.7,
+     "parent_unit": "% decolorization",
+     "carbon_value": 87.2,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 10 (run order 4)",
+     "settings": "initial dye conc 100 ppm; catalyst dosage 775 mg/L; reaction time 180 min; pH 2",
+     "parent_value": 87.1,
+     "parent_unit": "% decolorization",
+     "carbon_value": 64.7,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 11 (run order 18)",
+     "settings": "initial dye conc 5 ppm; catalyst dosage 775 mg/L; reaction time 180 min; pH 12",
+     "parent_value": 82,
+     "parent_unit": "% decolorization",
+     "carbon_value": 51.1,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 12 (run order 10)",
+     "settings": "initial dye conc 100 ppm; catalyst dosage 775 mg/L; reaction time 180 min; pH 12",
+     "parent_value": 78.9,
+     "parent_unit": "% decolorization",
+     "carbon_value": 50.7,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 13 (run order 1)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 50 mg/L; reaction time 60 min; pH 7",
+     "parent_value": 78.7,
+     "parent_unit": "% decolorization",
+     "carbon_value": 38.2,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 14 (run order 14)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 1500 mg/L; reaction time 60 min; pH 7",
+     "parent_value": 82,
+     "parent_unit": "% decolorization",
+     "carbon_value": 51.1,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 15 (run order 12)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 50 mg/L; reaction time 300 min; pH 7",
+     "parent_value": 87.6,
+     "parent_unit": "% decolorization",
+     "carbon_value": 61,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 16 (run order 7)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 1500 mg/L; reaction time 300 min; pH 7",
+     "parent_value": 92.6,
+     "parent_unit": "% decolorization",
+     "carbon_value": 78.3,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 17 (run order 15)",
+     "settings": "initial dye conc 5 ppm; catalyst dosage 775 mg/L; reaction time 60 min; pH 7",
+     "parent_value": 82.3,
+     "parent_unit": "% decolorization",
+     "carbon_value": 54.4,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 18 (run order 24)",
+     "settings": "initial dye conc 100 ppm; catalyst dosage 775 mg/L; reaction time 60 min; pH 7",
+     "parent_value": 80.9,
+     "parent_unit": "% decolorization",
+     "carbon_value": 51.9,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 19 (run order 26)",
+     "settings": "initial dye conc 5 ppm; catalyst dosage 775 mg/L; reaction time 300 min; pH 7",
+     "parent_value": 94.4,
+     "parent_unit": "% decolorization",
+     "carbon_value": 81.3,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 20 (run order 5)",
+     "settings": "initial dye conc 100 ppm; catalyst dosage 775 mg/L; reaction time 300 min; pH 7",
+     "parent_value": 88.8,
+     "parent_unit": "% decolorization",
+     "carbon_value": 78.75,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 21 (run order 17)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 50 mg/L; reaction time 180 min; pH 2",
+     "parent_value": 89,
+     "parent_unit": "% decolorization",
+     "carbon_value": 62.25,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 22 (run order 9)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 1500 mg/L; reaction time 180 min; pH 2",
+     "parent_value": 92.2,
+     "parent_unit": "% decolorization",
+     "carbon_value": 72.65,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 23 (run order 20)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 50 mg/L; reaction time 180 min; pH 12",
+     "parent_value": 79.5,
+     "parent_unit": "% decolorization",
+     "carbon_value": 37.95,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 24 (run order 27)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 1500 mg/L; reaction time 180 min; pH 12",
+     "parent_value": 84.5,
+     "parent_unit": "% decolorization",
+     "carbon_value": 55.85,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 25 (run order 6)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 775 mg/L; reaction time 180 min; pH 7",
+     "parent_value": 89.2,
+     "parent_unit": "% decolorization",
+     "carbon_value": 58,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 26 (run order 8)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 775 mg/L; reaction time 180 min; pH 7",
+     "parent_value": 90.2,
+     "parent_unit": "% decolorization",
+     "carbon_value": 58.75,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 27 (run order 28)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 775 mg/L; reaction time 180 min; pH 7",
+     "parent_value": 88.7,
+     "parent_unit": "% decolorization",
+     "carbon_value": 58.5,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 28 (run order 3)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 775 mg/L; reaction time 180 min; pH 7",
+     "parent_value": 89.4,
+     "parent_unit": "% decolorization",
+     "carbon_value": 59,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Std 29 (run order 22)",
+     "settings": "initial dye conc 52.5 ppm; catalyst dosage 775 mg/L; reaction time 180 min; pH 7",
+     "parent_value": 89,
+     "parent_unit": "% decolorization",
+     "carbon_value": 58.6,
+     "carbon_unit": "COD removal (%)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Ultrasonic energy input series, Table 6 (Effect of energy input on percentage of degradation of dye and removal of chemical oxygen demand)",
+   "varied": "ultrasonic energy input / amplitude (45, 35, 25); each condition reported at its own end time",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "energy input 45 / 360 min",
+     "settings": "energy input 45 (column header 'Energy input (%)'; text and Fig. 7a,b label the levels as 45 amps); time 360 min; initial dye 5 ppm, catalyst 750-775 ppm, neutral pH ([p11.6])",
+     "parent_value": 96.87,
+     "parent_unit": "% degradation",
+     "carbon_value": 156.8,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "energy input 35 / 420 min",
+     "settings": "energy input 35 (column header 'Energy input (%)'; text and Fig. 7a,b label the levels as 35 amps); time 420 min; initial dye 5 ppm, catalyst 750-775 ppm, neutral pH ([p11.6])",
+     "parent_value": 98.26,
+     "parent_unit": "% degradation",
+     "carbon_value": 76.88,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "energy input 25 / 540 min",
+     "settings": "energy input 25 (column header 'Energy input (%)'; text and Fig. 7a,b label the levels as 25 amps); time 540 min; initial dye 5 ppm, catalyst 750-775 ppm, neutral pH ([p11.6])",
+     "parent_value": 99.78,
+     "parent_unit": "% degradation",
+     "carbon_value": 76.88,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Electrolyte series KCl, Table 7 (Effect of electrolytes on % degradation and COD removal)",
+   "varied": "KCl concentration 0, 0.5, 1, 1.5, 3, 5 wt%",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "KCl 0 wt%",
+     "settings": "KCl concentration 0 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 96.68,
+     "parent_unit": "% of degradation",
+     "carbon_value": 1230,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "KCl 0.5 wt%",
+     "settings": "KCl concentration 0.5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 94.68,
+     "parent_unit": "% of degradation",
+     "carbon_value": 1153,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "KCl 1 wt%",
+     "settings": "KCl concentration 1 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 91.73,
+     "parent_unit": "% of degradation",
+     "carbon_value": 922,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "KCl 1.5 wt%",
+     "settings": "KCl concentration 1.5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 88.52,
+     "parent_unit": "% of degradation",
+     "carbon_value": 768,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "KCl 3 wt%",
+     "settings": "KCl concentration 3 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 94.51,
+     "parent_unit": "% of degradation",
+     "carbon_value": 307,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "KCl 5 wt%",
+     "settings": "KCl concentration 5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 94.91,
+     "parent_unit": "% of degradation",
+     "carbon_value": 153,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Electrolyte series MgSO4, Table 7 (Effect of electrolytes on % degradation and COD removal)",
+   "varied": "MgSO4 concentration 0, 0.5, 1, 1.5, 3, 5 wt%",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "MgSO4 0 wt%",
+     "settings": "MgSO4 concentration 0 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 96.92,
+     "parent_unit": "% of degradation",
+     "carbon_value": 1383,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "MgSO4 0.5 wt%",
+     "settings": "MgSO4 concentration 0.5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 87.22,
+     "parent_unit": "% of degradation",
+     "carbon_value": 1306,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "MgSO4 1 wt%",
+     "settings": "MgSO4 concentration 1 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 84.64,
+     "parent_unit": "% of degradation",
+     "carbon_value": 1076,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "MgSO4 1.5 wt%",
+     "settings": "MgSO4 concentration 1.5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 93.91,
+     "parent_unit": "% of degradation",
+     "carbon_value": 692,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "MgSO4 3 wt%",
+     "settings": "MgSO4 concentration 3 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 93.91,
+     "parent_unit": "% of degradation",
+     "carbon_value": 230,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "MgSO4 5 wt%",
+     "settings": "MgSO4 concentration 5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 93.38,
+     "parent_unit": "% of degradation",
+     "carbon_value": 76,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Electrolyte series Na2CO3, Table 7 (Effect of electrolytes on % degradation and COD removal)",
+   "varied": "Na2CO3 concentration 0, 0.5, 1, 1.5, 3, 5 wt%",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "Na2CO3 0 wt%",
+     "settings": "Na2CO3 concentration 0 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 96.58,
+     "parent_unit": "% of degradation",
+     "carbon_value": 1153,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Na2CO3 0.5 wt%",
+     "settings": "Na2CO3 concentration 0.5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 93.67,
+     "parent_unit": "% of degradation",
+     "carbon_value": 1076,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Na2CO3 1 wt%",
+     "settings": "Na2CO3 concentration 1 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 92.9,
+     "parent_unit": "% of degradation",
+     "carbon_value": 845,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Na2CO3 1.5 wt%",
+     "settings": "Na2CO3 concentration 1.5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 95.21,
+     "parent_unit": "% of degradation",
+     "carbon_value": 583,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Na2CO3 3 wt%",
+     "settings": "Na2CO3 concentration 3 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 95.78,
+     "parent_unit": "% of degradation",
+     "carbon_value": 384,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Na2CO3 5 wt%",
+     "settings": "Na2CO3 concentration 5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 85.55,
+     "parent_unit": "% of degradation",
+     "carbon_value": 307,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Electrolyte series NaCl, Table 7 (Effect of electrolytes on % degradation and COD removal)",
+   "varied": "NaCl concentration 0, 0.5, 1, 1.5, 3, 5 wt%",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "NaCl 0 wt%",
+     "settings": "NaCl concentration 0 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 91.89,
+     "parent_unit": "% of degradation",
+     "carbon_value": 1230,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "NaCl 0.5 wt%",
+     "settings": "NaCl concentration 0.5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 90.63,
+     "parent_unit": "% of degradation",
+     "carbon_value": 692,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "NaCl 1 wt%",
+     "settings": "NaCl concentration 1 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 86.12,
+     "parent_unit": "% of degradation",
+     "carbon_value": 461,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "NaCl 1.5 wt%",
+     "settings": "NaCl concentration 1.5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 93.45,
+     "parent_unit": "% of degradation",
+     "carbon_value": 384,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "NaCl 3 wt%",
+     "settings": "NaCl concentration 3 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 87.65,
+     "parent_unit": "% of degradation",
+     "carbon_value": 230,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "NaCl 5 wt%",
+     "settings": "NaCl concentration 5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 92.53,
+     "parent_unit": "% of degradation",
+     "carbon_value": 77,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Electrolyte series NaHCO3, Table 7 (Effect of electrolytes on % degradation and COD removal)",
+   "varied": "NaHCO3 concentration 0, 0.5, 1, 1.5, 3, 5 wt%",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "NaHCO3 0 wt%",
+     "settings": "NaHCO3 concentration 0 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 90.71,
+     "parent_unit": "% of degradation",
+     "carbon_value": 999.44,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "NaHCO3 0.5 wt%",
+     "settings": "NaHCO3 concentration 0.5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 93.46,
+     "parent_unit": "% of degradation",
+     "carbon_value": 845.68,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "NaHCO3 1 wt%",
+     "settings": "NaHCO3 concentration 1 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 95.6,
+     "parent_unit": "% of degradation",
+     "carbon_value": 691.92,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "NaHCO3 1.5 wt%",
+     "settings": "NaHCO3 concentration 1.5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 96.12,
+     "parent_unit": "% of degradation",
+     "carbon_value": 538.16,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "NaHCO3 3 wt%",
+     "settings": "NaHCO3 concentration 3 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 95.92,
+     "parent_unit": "% of degradation",
+     "carbon_value": 384.4,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "NaHCO3 5 wt%",
+     "settings": "NaHCO3 concentration 5 wt%; dye initial concentration, catalyst dose and pH constant (values not stated for this series, [p12.3])",
+     "parent_value": 96.01,
+     "parent_unit": "% of degradation",
+     "carbon_value": 307.52,
+     "carbon_unit": "COD remaining, ppm",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Initial dye concentration series, Fig. 7e (degradation) and Fig. 7f (COD), read at 240 min",
+   "varied": "initial Eosin Y concentration 10, 25, 50, 75, 100 ppm",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "initial dye 10 ppm",
+     "settings": "initial Eosin Y 10 ppm; catalyst 750 mg/L; ultrasonic amplitude 35% ([p12.6]); read at 240 min",
+     "parent_value": 97,
+     "parent_unit": "% of degradation (about, read from Fig. 7e)",
+     "carbon_value": 75,
+     "carbon_unit": "COD remaining, mg/L (about, read from Fig. 7f)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.6]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "initial dye 25 ppm",
+     "settings": "initial Eosin Y 25 ppm; catalyst 750 mg/L; ultrasonic amplitude 35% ([p12.6]); read at 240 min",
+     "parent_value": 97,
+     "parent_unit": "% of degradation (about, read from Fig. 7e)",
+     "carbon_value": 150,
+     "carbon_unit": "COD remaining, mg/L (about, read from Fig. 7f)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.6]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "initial dye 50 ppm",
+     "settings": "initial Eosin Y 50 ppm; catalyst 750 mg/L; ultrasonic amplitude 35% ([p12.6]); read at 240 min",
+     "parent_value": 95,
+     "parent_unit": "% of degradation (about, read from Fig. 7e)",
+     "carbon_value": 305,
+     "carbon_unit": "COD remaining, mg/L (about, read from Fig. 7f)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.6]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "initial dye 75 ppm",
+     "settings": "initial Eosin Y 75 ppm; catalyst 750 mg/L; ultrasonic amplitude 35% ([p12.6]); read at 240 min",
+     "parent_value": 80,
+     "parent_unit": "% of degradation (about, read from Fig. 7e)",
+     "carbon_value": 530,
+     "carbon_unit": "COD remaining, mg/L (about, read from Fig. 7f)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.6]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "initial dye 100 ppm",
+     "settings": "initial Eosin Y 100 ppm; catalyst 750 mg/L; ultrasonic amplitude 35% ([p12.6]); read at 240 min",
+     "parent_value": 70,
+     "parent_unit": "% of degradation (about, read from Fig. 7e)",
+     "carbon_value": 780,
+     "carbon_unit": "COD remaining, mg/L (about, read from Fig. 7f)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.6]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  }
+ ]
+}

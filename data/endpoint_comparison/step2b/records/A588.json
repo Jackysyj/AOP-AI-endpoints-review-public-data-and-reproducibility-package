@@ -1,0 +1,18 @@
+{
+ "id": "A588",
+ "doi": "10.1016/j.jallcom.2024.177574",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "3f87a8fc1c086674bc454e37287fd61a7afa976d57f12abef3f3c6fd752cd0cf",
+   "slices_total": 15
+  },
+  {
+   "label": "si1",
+   "sha256": "5d91e8ca2dcfc8cb379e83a8797e6c42d000637c00deba47731ec45f25d143b7",
+   "slices_total": 3
+  }
+ ],
+ "paired_sets": []
+}

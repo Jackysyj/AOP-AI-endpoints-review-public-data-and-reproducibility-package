@@ -1,0 +1,387 @@
+{
+ "id": "M065",
+ "doi": "10.1016/j.seppur.2025.134283",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "b399fd2ceecbe446364906d09b2e6aa05117293c2a504ef13d6f35084daf0444",
+   "slices_total": 15
+  },
+  {
+   "label": "si1",
+   "sha256": "13298208dd8bc584d787380e82c3a94a930152e27cd56ce5657b903561ce1c8a",
+   "slices_total": 4
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "In-situ ozonation/Mn-CM, ozone dosage series, Fig. 2a",
+   "varied": "ozone dosage 0.0 (sole Mn-CM control), 0.5, 1.0, 2.5, 5.0, 10.0 mg/L",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "DOC"
+   },
+   "conditions": [
+    {
+     "label": "0.0 mg/L ozone (sole Mn-CM filtration, control)",
+     "settings": "Mn-CM filtration, in-situ ozonation off, constant flux 60 L/m2/h, 120 min run, cell density 2x10^6 cells/mL",
+     "parent_value": 9.41,
+     "parent_unit": "ug/L MC-LR remaining in permeate",
+     "carbon_value": 3.05,
+     "carbon_unit": "mg/L DOC remaining in permeate",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.6]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, DOC panel, bar 'Mn-CM 0.0'; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "0.5 mg/L ozone",
+     "settings": "in-situ ozonation 0.5 mg/L + Mn-CM filtration, 60 L/m2/h, 120 min",
+     "parent_value": 2.05,
+     "parent_unit": "ug/L MC-LR remaining in permeate",
+     "carbon_value": 2.37,
+     "carbon_unit": "mg/L DOC remaining in permeate",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, MC-LR panel, O3/Mn-CM bar 0.5; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, DOC panel, O3/Mn-CM bar 0.5; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "1.0 mg/L ozone",
+     "settings": "in-situ ozonation 1.0 mg/L + Mn-CM filtration, 60 L/m2/h, 120 min",
+     "parent_value": 0.76,
+     "parent_unit": "ug/L MC-LR remaining in permeate",
+     "carbon_value": 1.91,
+     "carbon_unit": "mg/L DOC remaining in permeate",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.6]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, DOC panel, O3/Mn-CM bar 1.0 (text [p3.12] prints DOC removal 22.56% at this dose); caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "2.5 mg/L ozone",
+     "settings": "in-situ ozonation 2.5 mg/L + Mn-CM filtration, 60 L/m2/h, 120 min",
+     "parent_value": 5.71,
+     "parent_unit": "ug/L MC-LR remaining in permeate",
+     "carbon_value": 2.75,
+     "carbon_unit": "mg/L DOC remaining in permeate",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, MC-LR panel, O3/Mn-CM bar 2.5; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, DOC panel, O3/Mn-CM bar 2.5; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "5.0 mg/L ozone",
+     "settings": "in-situ ozonation 5.0 mg/L + Mn-CM filtration, 60 L/m2/h, 120 min",
+     "parent_value": 2.53,
+     "parent_unit": "ug/L MC-LR remaining in permeate",
+     "carbon_value": 2.41,
+     "carbon_unit": "mg/L DOC remaining in permeate",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, MC-LR panel, O3/Mn-CM bar 5.0; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, DOC panel, O3/Mn-CM bar 5.0; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "10.0 mg/L ozone",
+     "settings": "in-situ ozonation 10.0 mg/L + Mn-CM filtration, 60 L/m2/h, 120 min",
+     "parent_value": 1.39,
+     "parent_unit": "ug/L MC-LR remaining in permeate",
+     "carbon_value": 2.34,
+     "carbon_unit": "mg/L DOC remaining in permeate",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, MC-LR panel, O3/Mn-CM bar 10.0; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, DOC panel, O3/Mn-CM bar 10.0; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Sole ozonation (no membrane), ozone dosage series, Fig. 2a",
+   "varied": "ozone dosage 0.0 (labelled Raw), 0.5, 1.0, 2.5, 5.0, 10.0 mg/L",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "DOC"
+   },
+   "conditions": [
+    {
+     "label": "0.0 mg/L ozone (labelled 'Raw' in Fig. 2a)",
+     "settings": "raw algal-rich water, 2x10^6 cells/mL, no treatment",
+     "parent_value": 9.51,
+     "parent_unit": "ug/L MC-LR remaining in treated water",
+     "carbon_value": 2.47,
+     "carbon_unit": "mg/L DOC remaining in treated water",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.13]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "0.5 mg/L ozone",
+     "settings": "sole ozonation 0.5 mg/L, no membrane filtration",
+     "parent_value": 1.52,
+     "parent_unit": "ug/L MC-LR remaining in treated water",
+     "carbon_value": 1.76,
+     "carbon_unit": "mg/L DOC remaining in treated water",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.6]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, DOC panel, O3 bar 0.5; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "1.0 mg/L ozone",
+     "settings": "sole ozonation 1.0 mg/L, no membrane filtration",
+     "parent_value": 2.27,
+     "parent_unit": "ug/L MC-LR remaining in treated water",
+     "carbon_value": 1.83,
+     "carbon_unit": "mg/L DOC remaining in treated water",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, MC-LR panel, O3 bar 1.0; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, DOC panel, O3 bar 1.0; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "2.5 mg/L ozone",
+     "settings": "sole ozonation 2.5 mg/L, no membrane filtration",
+     "parent_value": 15.1,
+     "parent_unit": "ug/L MC-LR remaining in treated water",
+     "carbon_value": 4.17,
+     "carbon_unit": "mg/L DOC remaining in treated water",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, MC-LR panel, O3 bar 2.5; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, DOC panel, O3 bar 2.5; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "5.0 mg/L ozone",
+     "settings": "sole ozonation 5.0 mg/L, no membrane filtration",
+     "parent_value": 18.3,
+     "parent_unit": "ug/L MC-LR remaining in treated water",
+     "carbon_value": 4.51,
+     "carbon_unit": "mg/L DOC remaining in treated water",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, MC-LR panel, O3 bar 5.0; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, DOC panel, O3 bar 5.0; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "10.0 mg/L ozone",
+     "settings": "sole ozonation 10.0 mg/L, no membrane filtration",
+     "parent_value": 3.98,
+     "parent_unit": "ug/L MC-LR remaining in treated water",
+     "carbon_value": 4.75,
+     "carbon_unit": "mg/L DOC remaining in treated water",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, MC-LR panel, O3 bar 10.0; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1] Fig. 2a, image page_3_chart_2.jpg, DOC panel, O3 bar 10.0; caption [p4.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Membrane and process comparison at 1.0 mg/L ozone, Fig. 2e (includes values from an earlier study)",
+   "varied": "membrane (Al-CM vs Mn-CM) crossed with in-situ ozonation (off vs 1.0 mg/L)",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "DOC"
+   },
+   "conditions": [
+    {
+     "label": "Al-CM (sole filtration, earlier study [9])",
+     "settings": "Al2O3 ceramic membrane, no ozone; values from ref. [9] as replotted in Fig. 2e",
+     "parent_value": 13.9,
+     "parent_unit": "% MC-LR removal rate",
+     "carbon_value": 20.8,
+     "carbon_unit": "% DOC removal rate",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5] Fig. 2e, image page_3_chart_7.jpg, left half, grey bar 'MC-LR removal rate'",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5] Fig. 2e, image page_3_chart_7.jpg, left half, grey bar 'DOC removal rate'",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3/Al-CM, 1.0 mg/L ozone (earlier study [9])",
+     "settings": "in-situ ozonation 1.0 mg/L + Al2O3 ceramic membrane; values from ref. [9]",
+     "parent_value": 39.7,
+     "parent_unit": "% MC-LR removal rate",
+     "carbon_value": 23.2,
+     "carbon_unit": "% DOC removal rate",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p1.15]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p1.15]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Mn-CM (sole filtration, this study)",
+     "settings": "Mn-CM, no ozone, 60 L/m2/h, 120 min",
+     "parent_value": null,
+     "parent_unit": "% MC-LR removal rate (no bar visible at this scale; see notes)",
+     "carbon_value": -23.8,
+     "carbon_unit": "% DOC removal rate (negative = DOC increase)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5] Fig. 2e, image page_3_chart_7.jpg, right half, grey bar 'MC-LR removal rate' (not visible)",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5] Fig. 2e, image page_3_chart_7.jpg, right half, grey bar 'DOC removal rate', extends left of 0",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "O3/Mn-CM, 1.0 mg/L ozone (this study)",
+     "settings": "in-situ ozonation 1.0 mg/L + Mn-CM, 60 L/m2/h, 120 min",
+     "parent_value": 92.05,
+     "parent_unit": "% MC-LR removal rate",
+     "carbon_value": 22.56,
+     "carbon_unit": "% DOC removal rate",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.6]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "A180",
+ "doi": "10.1002/anie.4329489",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "dc5fe17a8475e483b5b77a96601b11159543a0b462df2e7382772f62dff1898c",
+   "slices_total": 19
+  },
+  {
+   "label": "si1",
+   "sha256": "456419c84eb79698aaf9c86681d209795459413706564e375a5ab58e7cb78741",
+   "slices_total": 27
+  }
+ ],
+ "paired_sets": []
+}

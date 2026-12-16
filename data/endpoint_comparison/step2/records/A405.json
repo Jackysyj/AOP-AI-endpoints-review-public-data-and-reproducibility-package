@@ -1,0 +1,390 @@
+{
+ "id": "A405",
+ "doi": "10.1016/j.dwt.2024.100828",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "bf1c23b7658254a62cc828b738b8a64b7205f5b277e813447a7d56e672df2e04",
+   "slices_total": 18
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "BBD design runs, Table 2 (17 runs), plus optimum validation run, Table 5",
+   "varied": "B-TiO2 dosage (400, 475, 550 mg/L), pH (7, 8, 9) and irradiation time (3, 4, 5 h) in a Box-Behnken design; validation run at 429.31 mg/L, pH 8.89, 5 h",
+   "sampling_relation": "same_run_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "Run 1",
+     "settings": "TiO2 dosage 550 mg/L, pH 9, irradiation time 4 h",
+     "parent_value": 75.0,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 86.52,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 2",
+     "settings": "TiO2 dosage 550 mg/L, pH 8, irradiation time 3 h",
+     "parent_value": 75.0,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 85.3,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 3",
+     "settings": "TiO2 dosage 400 mg/L, pH 9, irradiation time 4 h",
+     "parent_value": 55.0,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 87.57,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 4",
+     "settings": "TiO2 dosage 400 mg/L, pH 8, irradiation time 3 h",
+     "parent_value": 45.0,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 78.26,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 5",
+     "settings": "TiO2 dosage 475 mg/L, pH 8, irradiation time 4 h",
+     "parent_value": 67.32,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 87.75,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 6",
+     "settings": "TiO2 dosage 475 mg/L, pH 8, irradiation time 4 h",
+     "parent_value": 65.0,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 88.7,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 7",
+     "settings": "TiO2 dosage 475 mg/L, pH 7, irradiation time 3 h",
+     "parent_value": 55.0,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 85.91,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 8",
+     "settings": "TiO2 dosage 550 mg/L, pH 8, irradiation time 5 h",
+     "parent_value": 64.0,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 81.74,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 9",
+     "settings": "TiO2 dosage 475 mg/L, pH 9, irradiation time 3 h",
+     "parent_value": 58.0,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 87.83,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 10",
+     "settings": "TiO2 dosage 400 mg/L, pH 8, irradiation time 5 h",
+     "parent_value": 91.0,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 85.65,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 11",
+     "settings": "TiO2 dosage 475 mg/L, pH 9, irradiation time 5 h",
+     "parent_value": 88.0,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 90.43,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 12",
+     "settings": "TiO2 dosage 475 mg/L, pH 7, irradiation time 5 h",
+     "parent_value": 60.0,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 88.26,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 13",
+     "settings": "TiO2 dosage 475 mg/L, pH 8, irradiation time 4 h",
+     "parent_value": 67.62,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 87.85,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 14",
+     "settings": "TiO2 dosage 550 mg/L, pH 7, irradiation time 4 h",
+     "parent_value": 39.0,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 86.0,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 15",
+     "settings": "TiO2 dosage 400 mg/L, pH 7, irradiation time 4 h",
+     "parent_value": 61.0,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 82.52,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 16",
+     "settings": "TiO2 dosage 475 mg/L, pH 8, irradiation time 4 h",
+     "parent_value": 66.21,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 88.18,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 17",
+     "settings": "TiO2 dosage 475 mg/L, pH 8, irradiation time 4 h",
+     "parent_value": 66.53,
+     "parent_unit": "% decolorization (Exp. value, absorbance at 660 nm)",
+     "carbon_value": 88.18,
+     "carbon_unit": "% COD reduction (Exp. value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Optimum validation (Table 5)",
+     "settings": "TiO2 dosage 429.31 mg/l, pH 8.89, irradiation time 5 h (validation in triplicate, [p9.5])",
+     "parent_value": 88.68,
+     "parent_unit": "% decolorization (Measured Value)",
+     "carbon_value": 89.74,
+     "carbon_unit": "% COD reduction (Measured Value)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1907 @@
+{
+ "id": "A015",
+ "doi": "10.1016/j.cherd.2025.11.012",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "d09e0a1a48a7daaa407b81ea9be5274ea5874fabee7c3e107332dd39d3e218bd",
+   "slices_total": 23
+  },
+  {
+   "label": "si1",
+   "sha256": "92a18b0e5216de79e903a7d42930ba8fdbeff279fb57a4950599172cf426ca35",
+   "slices_total": 8
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "CCD design runs (6 factors, 83 runs), SI Table S5",
+   "varied": "initial wastewater pH (2.3349-9.1651), catalyst dosage (0.17968-1.02032 g/L), temperature (18.984-61.016 °C), H2O2 conc. (0.15428-2.04572 g/L), shaking speed (70.682-249.318 rpm), reaction time (7.714-102.286 min); 7 replicated center-point runs (4, 20, 25, 26, 54, 68, 70)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "run 1",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 86.0293,
+     "parent_unit": "% color removal",
+     "carbon_value": 64.6026,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 2",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 58,
+     "parent_unit": "% color removal",
+     "carbon_value": 55.7375,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 3",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 249.318 rpm; reaction time 55 min",
+     "parent_value": 55.8824,
+     "parent_unit": "% color removal",
+     "carbon_value": 39.6081,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 4",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 53.5294,
+     "parent_unit": "% color removal",
+     "carbon_value": 35.274,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 5",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 78.05,
+     "parent_unit": "% color removal",
+     "carbon_value": 65.8,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 6",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 49.5294,
+     "parent_unit": "% color removal",
+     "carbon_value": 42.1863,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 7",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 80.11,
+     "parent_unit": "% color removal",
+     "carbon_value": 76,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 8",
+     "settings": "pH 9.1651; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 57.7206,
+     "parent_unit": "% color removal",
+     "carbon_value": 30.8483,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 9",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 75,
+     "parent_unit": "% color removal",
+     "carbon_value": 69,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 10",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 47.0588,
+     "parent_unit": "% color removal",
+     "carbon_value": 24.2052,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 11",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 57.4118,
+     "parent_unit": "% color removal",
+     "carbon_value": 47.3109,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 12",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 54.8529,
+     "parent_unit": "% color removal",
+     "carbon_value": 50.9635,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 13",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 82,
+     "parent_unit": "% color removal",
+     "carbon_value": 75.1928,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 14",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 50.3676,
+     "parent_unit": "% color removal",
+     "carbon_value": 40.062,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 15",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 84,
+     "parent_unit": "% color removal",
+     "carbon_value": 54,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 16",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 53.2353,
+     "parent_unit": "% color removal",
+     "carbon_value": 32.7429,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 17",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 57.9412,
+     "parent_unit": "% color removal",
+     "carbon_value": 38.5676,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 18",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 61.3676,
+     "parent_unit": "% color removal",
+     "carbon_value": 54.7722,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 19",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 2.04572 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 55.8824,
+     "parent_unit": "% color removal",
+     "carbon_value": 46.5378,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 20",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 40.3676,
+     "parent_unit": "% color removal",
+     "carbon_value": 18.2812,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 21",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 43.3676,
+     "parent_unit": "% color removal",
+     "carbon_value": 36.4368,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 22",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 55.3676,
+     "parent_unit": "% color removal",
+     "carbon_value": 42.7503,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 23",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 87.7941,
+     "parent_unit": "% color removal",
+     "carbon_value": 76.1899,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 24",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 18.984 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 45.65,
+     "parent_unit": "% color removal",
+     "carbon_value": 19.65,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 25",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 45.1,
+     "parent_unit": "% color removal",
+     "carbon_value": 28.575,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 26",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 54.01,
+     "parent_unit": "% color removal",
+     "carbon_value": 34.46,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 27",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 70.035,
+     "parent_unit": "% color removal",
+     "carbon_value": 63,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 28",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 88.59,
+     "parent_unit": "% color removal",
+     "carbon_value": 70.9875,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 29",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 66.795,
+     "parent_unit": "% color removal",
+     "carbon_value": 46,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 30",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 86,
+     "parent_unit": "% color removal",
+     "carbon_value": 84.9675,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 31",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 83,
+     "parent_unit": "% color removal",
+     "carbon_value": 85,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 32",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 68,
+     "parent_unit": "% color removal",
+     "carbon_value": 58,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 33",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 62,
+     "parent_unit": "% color removal",
+     "carbon_value": 56,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 34",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 37.5,
+     "parent_unit": "% color removal",
+     "carbon_value": 25.095,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 35",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 88,
+     "parent_unit": "% color removal",
+     "carbon_value": 83,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 36",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 72.795,
+     "parent_unit": "% color removal",
+     "carbon_value": 63.8775,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 37",
+     "settings": "pH 5.75; catalyst dosage 1.02032 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 58.53,
+     "parent_unit": "% color removal",
+     "carbon_value": 35.755,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 38",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 82,
+     "parent_unit": "% color removal",
+     "carbon_value": 80,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 39",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 58.35,
+     "parent_unit": "% color removal",
+     "carbon_value": 42.07,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 40",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 44.41,
+     "parent_unit": "% color removal",
+     "carbon_value": 19.05,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 41",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 45.47,
+     "parent_unit": "% color removal",
+     "carbon_value": 28.705,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 42",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 40.53,
+     "parent_unit": "% color removal",
+     "carbon_value": 19.455,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 43",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 61.016 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 55.15,
+     "parent_unit": "% color removal",
+     "carbon_value": 40.905,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 44",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 52.94,
+     "parent_unit": "% color removal",
+     "carbon_value": 38.715,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 45",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 30.01,
+     "parent_unit": "% color removal",
+     "carbon_value": 20.14,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 46",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 79.515,
+     "parent_unit": "% color removal",
+     "carbon_value": 78.96,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 47",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 53.69,
+     "parent_unit": "% color removal",
+     "carbon_value": 49.84,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 48",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 76,
+     "parent_unit": "% color removal",
+     "carbon_value": 74.755,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 49",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 50.73,
+     "parent_unit": "% color removal",
+     "carbon_value": 45.225,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 50",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 36.69,
+     "parent_unit": "% color removal",
+     "carbon_value": 25.295,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 51",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 92,
+     "parent_unit": "% color removal",
+     "carbon_value": 88,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 52",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 55.12,
+     "parent_unit": "% color removal",
+     "carbon_value": 52.6,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 53",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 55.04,
+     "parent_unit": "% color removal",
+     "carbon_value": 48.17,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 54",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 42.59,
+     "parent_unit": "% color removal",
+     "carbon_value": 31.705,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 55",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 74,
+     "parent_unit": "% color removal",
+     "carbon_value": 68,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 56",
+     "settings": "pH 2.3349; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 86.58,
+     "parent_unit": "% color removal",
+     "carbon_value": 81.54,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 57",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 52.53,
+     "parent_unit": "% color removal",
+     "carbon_value": 43.64,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 58",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 55,
+     "parent_unit": "% color removal",
+     "carbon_value": 52.1625,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 59",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 70.682 rpm; reaction time 55 min",
+     "parent_value": 42.5,
+     "parent_unit": "% color removal",
+     "carbon_value": 18.575,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 60",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 68,
+     "parent_unit": "% color removal",
+     "carbon_value": 65,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 61",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 83.8236,
+     "parent_unit": "% color removal",
+     "carbon_value": 68,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 62",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 58.5294,
+     "parent_unit": "% color removal",
+     "carbon_value": 50.0153,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 63",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 61.0147,
+     "parent_unit": "% color removal",
+     "carbon_value": 55.1382,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 64",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 65.4118,
+     "parent_unit": "% color removal",
+     "carbon_value": 56.8147,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 65",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 78,
+     "parent_unit": "% color removal",
+     "carbon_value": 75.5775,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 66",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 0.15428 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 30.1471,
+     "parent_unit": "% color removal",
+     "carbon_value": 15.5867,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 67",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 37.0588,
+     "parent_unit": "% color removal",
+     "carbon_value": 21.944,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 68",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 38.32,
+     "parent_unit": "% color removal",
+     "carbon_value": 22.875,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 69",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 7.714 min",
+     "parent_value": 20.1,
+     "parent_unit": "% color removal",
+     "carbon_value": 7.255,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 70",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 35.15,
+     "parent_unit": "% color removal",
+     "carbon_value": 20.425,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 71",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 80.02,
+     "parent_unit": "% color removal",
+     "carbon_value": 60.21,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 72",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 50,
+     "parent_unit": "% color removal",
+     "carbon_value": 37.9385,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 73",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 85,
+     "parent_unit": "% color removal",
+     "carbon_value": 83.5559,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 74",
+     "settings": "pH 5.75; catalyst dosage 0.6 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 102.286 min",
+     "parent_value": 43.33,
+     "parent_unit": "% color removal",
+     "carbon_value": 39,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 75",
+     "settings": "pH 2.5; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 100 min",
+     "parent_value": 87,
+     "parent_unit": "% color removal",
+     "carbon_value": 85,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 76",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 56.0441,
+     "parent_unit": "% color removal",
+     "carbon_value": 48.4434,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 77",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 50,
+     "parent_unit": "% color removal",
+     "carbon_value": 42.5955,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 78",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 66.1764,
+     "parent_unit": "% color removal",
+     "carbon_value": 56.7037,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 79",
+     "settings": "pH 5.75; catalyst dosage 0.17968 g/L; temperature 40 °C; H2O2 conc. 1.1 g/L; shaking speed 160 rpm; reaction time 55 min",
+     "parent_value": 52.2059,
+     "parent_unit": "% color removal",
+     "carbon_value": 17.4203,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 80",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 62,
+     "parent_unit": "% color removal",
+     "carbon_value": 51,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 81",
+     "settings": "pH 2.5; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 10 min",
+     "parent_value": 81.0662,
+     "parent_unit": "% color removal",
+     "carbon_value": 74.5994,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 82",
+     "settings": "pH 9; catalyst dosage 1 g/L; temperature 60 °C; H2O2 conc. 0.2 g/L; shaking speed 75 rpm; reaction time 10 min",
+     "parent_value": 40.8529,
+     "parent_unit": "% color removal",
+     "carbon_value": 38.483,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 83",
+     "settings": "pH 9; catalyst dosage 0.2 g/L; temperature 20 °C; H2O2 conc. 2 g/L; shaking speed 245 rpm; reaction time 100 min",
+     "parent_value": 53.13,
+     "parent_unit": "% color removal",
+     "carbon_value": 44.1004,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.31]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Radical scavenger runs under optimum conditions (main text Section 3.2.3; curves in SI Fig. S6)",
+   "varied": "scavenger added: none, 0.1 M TBA, 0.1 M BQ, 0.1 M TBA+BQ (main [p4.1])",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "no scavenger (control)",
+     "settings": "optimum conditions (1 g/L catalyst, 2 g/L H2O2, 59.9 °C, 244.7 rpm, pH 2.5), no scavenger",
+     "parent_value": 92.5,
+     "parent_unit": "% color removal",
+     "carbon_value": 87.6,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "TBA",
+     "settings": "optimum conditions (1 g/L catalyst, 2 g/L H2O2, 59.9 °C, 244.7 rpm, pH 2.5), 0.1 M TBA (scavenges •OH)",
+     "parent_value": 16.2,
+     "parent_unit": "% color removal",
+     "carbon_value": 14.8,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "BQ",
+     "settings": "optimum conditions (1 g/L catalyst, 2 g/L H2O2, 59.9 °C, 244.7 rpm, pH 2.5), 0.1 M BQ (scavenges •HO2)",
+     "parent_value": 75,
+     "parent_unit": "% color removal",
+     "carbon_value": 70,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "TBA+BQ",
+     "settings": "optimum conditions (1 g/L catalyst, 2 g/L H2O2, 59.9 °C, 244.7 rpm, pH 2.5), 0.1 M TBA+BQ",
+     "parent_value": 8.2,
+     "parent_unit": "% color removal",
+     "carbon_value": 4.48,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Catalyst reuse, five cycles under optimum conditions (main Section 3.2.4; curves in SI Fig. S7)",
+   "varied": "number of times the catalyst was used (cycle 1-5); Fe and Mn leaching increased with cycle",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "cycle 1",
+     "settings": "1st use of the catalyst; 1 g/L catalyst, 2 g/L H2O2, 59.9 °C, 244.7 rpm, pH 2.5, 99.4 min; catalyst washed with distilled water and dried at 60 °C for 24 h between cycles",
+     "parent_value": 92.0,
+     "parent_unit": "% color removal",
+     "carbon_value": 86.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "cycle 2",
+     "settings": "2nd use of the catalyst; 1 g/L catalyst, 2 g/L H2O2, 59.9 °C, 244.7 rpm, pH 2.5, 99.4 min; catalyst washed with distilled water and dried at 60 °C for 24 h between cycles",
+     "parent_value": 91.2,
+     "parent_unit": "% color removal",
+     "carbon_value": 83.5,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "cycle 3",
+     "settings": "3rd use of the catalyst; 1 g/L catalyst, 2 g/L H2O2, 59.9 °C, 244.7 rpm, pH 2.5, 99.4 min; catalyst washed with distilled water and dried at 60 °C for 24 h between cycles",
+     "parent_value": 89.36,
+     "parent_unit": "% color removal",
+     "carbon_value": 78.6,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "cycle 4",
+     "settings": "4th use of the catalyst; 1 g/L catalyst, 2 g/L H2O2, 59.9 °C, 244.7 rpm, pH 2.5, 99.4 min; catalyst washed with distilled water and dried at 60 °C for 24 h between cycles",
+     "parent_value": 84.6,
+     "parent_unit": "% color removal",
+     "carbon_value": 72.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "cycle 5",
+     "settings": "5th use of the catalyst; 1 g/L catalyst, 2 g/L H2O2, 59.9 °C, 244.7 rpm, pH 2.5, 99.4 min; catalyst washed with distilled water and dried at 60 °C for 24 h between cycles",
+     "parent_value": 80.73,
+     "parent_unit": "% color removal",
+     "carbon_value": 68.8,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

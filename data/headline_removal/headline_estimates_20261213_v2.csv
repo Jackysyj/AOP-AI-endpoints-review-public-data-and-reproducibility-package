@@ -1,0 +1,58 @@
+output,version,domain,outcome,field_pct,ci_low,ci_high,boot_low,boot_high,bound_low_pct,bound_high_pct,bound_low_ci_low,bound_high_ci_high,domain_size_est,n_eff,census_k,census_n,sample_k,sample_n,sample_only_pct,sample_only_ci_low,sample_only_ci_high,sample_only_domain_size_est,the53_codes,the53_k,the53_n,the53_pct,the53_ci_low,the53_ci_high,cell_count_est
+1 headline >= threshold,main: census new codes,"eligible, headline parent or color",>= 90%,75.4,62.6,84.9,63.9,87.2,66.3,79.4,54.5,87.5,355.0,54.8,17,20,35,46,74.9,61.3,84.8,335.0,new,21,24,87.5,69.0,95.7,
+1 headline >= threshold,side by side: census old codes,"eligible, headline parent or color",>= 90%,75.2,62.7,84.5,63.8,86.7,66.2,79.1,54.7,87.1,363.0,57.8,22,28,35,46,74.9,61.3,84.8,335.0,old,26,32,81.2,64.7,91.1,
+1 headline >= threshold,"sensitivity C: without complete-words headlines, census new codes","eligible, headline parent or color",>= 90%,74.7,61.6,84.4,62.7,86.6,65.3,78.8,53.4,87.1,344.0,53.2,15,18,34,45,74.2,60.4,84.4,326.0,,,,,,,
+1 headline >= threshold,"sensitivity C: without complete-words headlines, census old codes","eligible, headline parent or color",>= 90%,74.5,61.9,84.1,62.9,86.1,65.4,78.6,53.8,86.7,354.0,56.6,22,28,34,45,74.2,60.4,84.4,326.0,,,,,,,
+1 headline >= threshold,main: census new codes,"eligible, headline parent or color",>= 95%,48.5,36.3,60.9,35.4,61.3,42.8,56.0,31.9,67.3,355.0,59.3,8,20,23,46,49.0,36.0,62.1,335.0,new,12,24,50.0,31.4,68.6,
+1 headline >= threshold,side by side: census old codes,"eligible, headline parent or color",>= 95%,48.5,36.5,60.7,35.7,61.0,43.0,55.9,32.3,67.0,363.0,62.0,12,28,23,46,49.0,36.0,62.1,335.0,old,16,32,50.0,33.6,66.4,
+1 headline >= threshold,"sensitivity C: without complete-words headlines, census new codes","eligible, headline parent or color",>= 95%,46.8,34.6,59.5,33.4,59.7,41.2,54.7,30.3,66.2,344.0,57.8,6,18,22,45,47.6,34.6,60.9,326.0,,,,,,,
+1 headline >= threshold,"sensitivity C: without complete-words headlines, census old codes","eligible, headline parent or color",>= 95%,47.2,35.2,59.5,34.1,59.8,41.6,54.9,31.0,66.1,354.0,61.2,12,28,22,45,47.6,34.6,60.9,326.0,,,,,,,
+1 headline >= threshold,main: census new codes,"eligible, headline parent or color",>= 99%,25.7,16.1,38.3,14.4,37.1,22.5,35.7,14.1,48.0,355.0,56.9,4,20,12,46,26.0,16.0,39.4,335.0,new,7,24,29.2,14.9,49.2,
+1 headline >= threshold,side by side: census old codes,"eligible, headline parent or color",>= 99%,25.1,15.8,37.5,14.1,36.2,22.1,35.0,13.9,47.0,363.0,58.6,4,28,12,46,26.0,16.0,39.4,335.0,old,7,32,21.9,11.0,38.8,
+1 headline >= threshold,"sensitivity C: without complete-words headlines, census new codes","eligible, headline parent or color",>= 99%,23.3,14.1,35.9,12.0,35.0,20.3,33.9,12.3,46.2,344.0,55.5,2,18,11,45,24.0,14.3,37.3,326.0,,,,,,,
+1 headline >= threshold,"sensitivity C: without complete-words headlines, census old codes","eligible, headline parent or color",>= 99%,23.2,14.3,35.5,12.3,34.6,20.3,33.5,12.5,45.6,354.0,58.6,4,28,11,45,24.0,14.3,37.3,326.0,,,,,,,
+1 headline >= threshold,"sensitivity, post hoc: ambiguous parent or color headlines counted, census new codes","eligible, headline parent or color (ambiguous counted)",>= 90%,74.5,62.8,83.5,63.3,85.0,66.8,78.3,56.1,86.1,415.5,65.6,17,22,41,54,74.4,62.0,83.8,393.5,,,,,,,
+1 headline >= threshold,"sensitivity, post hoc: ambiguous parent or color headlines counted, census new codes","eligible, headline parent or color (ambiguous counted)",>= 95%,51.5,40.1,62.8,39.1,63.4,46.4,57.9,36.1,68.3,415.5,70.4,8,22,29,54,52.4,40.2,64.2,393.5,,,,,,,
+1 headline >= threshold,"sensitivity, post hoc: ambiguous parent or color headlines counted, census new codes","eligible, headline parent or color (ambiguous counted)",>= 99%,25.3,16.4,36.8,15.0,36.0,22.7,34.2,14.7,45.6,415.5,66.5,4,22,14,54,25.6,16.3,37.9,393.5,,,,,,,
+1 domain share,main: census new codes,eligible,headline parent or color,48.2,39.4,57.1,39.0,57.3,44.8,51.6,36.5,60.1,736.5,118.7,20,45,46,95,48.4,39.1,57.9,691.5,,,,,,,
+1 domain share,side by side: census old codes,eligible,headline parent or color,49.3,40.5,58.2,40.1,58.4,45.9,52.7,37.6,61.1,736.5,118.8,28,45,46,95,48.4,39.1,57.9,691.5,,,,,,,
+2 headline metric,main (census new codes),eligible,parent,33.4,25.5,42.3,25.1,41.4,31.3,38.1,24.0,46.9,736.5,118.8,15,45,32,95,33.4,25.1,42.8,691.5,,,,,,,
+2 headline metric,main (census new codes),eligible,color,14.8,9.6,22.3,8.7,21.6,13.5,20.3,8.7,27.8,736.5,119.7,5,45,14,95,15.1,9.5,23.0,691.5,,,,,,,
+2 headline metric,main (census new codes),eligible,toc_cod,3.4,1.4,7.8,0.5,7.1,3.3,10.1,1.4,16.5,736.5,140.3,4,45,3,95,3.0,1.1,8.1,691.5,,,,,,,
+2 headline metric,main (census new codes),eligible,rate_constant,2.4,0.8,6.4,0.4,5.3,2.2,9.0,0.8,15.3,736.5,140.3,3,45,2,95,2.1,0.6,6.8,691.5,,,,,,,
+2 headline metric,main (census new codes),eligible,model_score,11.2,6.8,17.9,6.0,17.3,10.4,17.2,6.3,24.4,736.5,125.4,9,45,10,95,10.6,6.1,18.0,691.5,,,,,,,
+2 headline metric,main (census new codes),eligible,cost_or_energy,2.0,0.6,6.4,0.0,4.9,1.8,8.6,0.5,15.0,736.5,116.6,0,45,2,95,2.1,0.6,6.8,691.5,,,,,,,
+2 headline metric,main (census new codes),eligible,compiled_or_simulated,15.2,9.9,22.6,9.1,21.9,14.1,20.9,9.2,28.6,736.5,122.8,4,45,15,95,15.6,10.0,23.5,691.5,,,,,,,
+2 headline metric,main (census new codes),eligible,other,8.2,4.4,14.9,3.5,13.5,7.7,14.5,4.1,21.9,736.5,110.6,1,45,8,95,8.6,4.6,15.7,691.5,,,,,,,
+2 headline metric,main (census new codes),eligible,none,0.0,0.0,2.7,0.0,0.0,0.0,6.8,0.0,12.7,736.5,140,0,45,0,95,0.0,0.0,3.9,691.5,,,,,,,
+2 headline metric,main (census new codes),eligible,ambiguous,9.5,5.4,16.2,4.4,15.1,8.9,15.7,5.1,23.0,736.5,116.5,4,45,9,95,9.5,5.2,16.7,691.5,,,,,,,
+2 headline metric,main (census new codes),eligible,"total: model score, cost, compiled, other, none, ambiguous (rate constant not included)",46.0,37.3,55.1,36.8,55.5,42.9,49.7,34.6,58.2,736.5,116.9,18,45,44,95,46.4,37.1,56.0,691.5,,,,,,,
+2 headline metric,main (census new codes),eligible,total: headline not a removal percentage (rate constant and ambiguous included),48.4,39.6,57.3,39.2,57.8,45.1,51.9,36.8,60.4,736.5,117.8,21,45,46,95,48.5,39.1,58.0,691.5,,,,,,,
+3 concentration class,main (census new codes),eligible,mg_per_L_or_more,64.3,55.7,72.1,55.8,72.2,59.5,66.3,51.1,73.6,736.5,128.1,32,45,60,95,63.8,54.7,72.1,691.5,,,,,,,
+3 concentration class,main (census new codes),"eligible, headline parent or color (new codes)",mg_per_L_or_more,83.6,72.3,90.9,73.7,92.4,72.2,85.4,60.2,91.9,355.0,59.9,18,20,38,46,83.3,71.2,90.9,335.0,,,,,,,
+3 concentration class,main (census new codes),eligible,ug_per_L,2.1,0.7,6.4,0.1,5.0,2.0,8.8,0.6,15.1,736.5,124.5,1,45,2,95,2.1,0.6,6.8,691.5,,,,,,,
+3 concentration class,main (census new codes),"eligible, headline parent or color (new codes)",ug_per_L,2.0,0.4,9.4,0.0,6.2,1.8,15.0,0.4,25.8,355.0,58.8,0,20,1,46,2.1,0.4,10.0,335.0,,,,,,,
+3 concentration class,main (census new codes),eligible,ng_per_L,1.0,0.2,4.7,0.0,2.9,0.9,7.7,0.2,13.9,736.5,121.5,0,45,1,95,1.0,0.2,5.0,691.5,,,,,,,
+3 concentration class,main (census new codes),"eligible, headline parent or color (new codes)",ng_per_L,2.0,0.4,9.4,0.0,6.3,1.8,15.0,0.4,25.8,355.0,58.8,0,20,1,46,2.1,0.4,10.0,335.0,,,,,,,
+3 concentration class,main (census new codes),eligible,not_single_compound,8.3,4.7,14.4,3.6,13.5,7.9,14.7,4.5,21.9,736.5,127.5,3,45,8,95,8.4,4.6,15.0,691.5,,,,,,,
+3 concentration class,main (census new codes),"eligible, headline parent or color (new codes)",not_single_compound,3.9,1.2,12.1,0.0,9.5,3.5,16.7,1.1,27.8,355.0,60.0,0,20,2,46,4.1,1.2,12.8,335.0,,,,,,,
+3 concentration class,main (census new codes),eligible,not_found,7.1,3.9,12.7,3.2,11.8,6.8,13.7,3.7,20.7,736.5,135.9,4,45,7,95,7.0,3.6,13.1,691.5,,,,,,,
+3 concentration class,main (census new codes),"eligible, headline parent or color (new codes)",not_found,6.2,2.4,15.1,0.3,13.2,5.5,18.6,2.1,29.9,355.0,61.5,1,20,3,46,6.3,2.3,15.9,335.0,,,,,,,
+3 concentration class,main (census new codes),eligible,ambiguous,2.1,0.7,6.4,0.1,5.1,1.9,8.7,0.6,15.0,736.5,123.5,1,45,2,95,2.1,0.6,6.8,691.5,,,,,,,
+3 concentration class,main (census new codes),"eligible, headline parent or color (new codes)",ambiguous,2.4,0.5,9.7,0.3,7.0,2.0,15.2,0.5,25.8,355.0,62.8,1,20,1,46,2.2,0.4,10.5,335.0,,,,,,,
+3 concentration class,main (census new codes),eligible,not_applicable,15.2,9.9,22.6,9.1,21.9,14.1,20.9,9.2,28.6,736.5,122.8,4,45,15,95,15.6,10.0,23.5,691.5,,,,,,,
+3 concentration class,main (census new codes),"eligible, headline parent or color (new codes)",not_applicable,0.0,0.0,5.5,0.0,0.0,0.0,13.2,0.0,23.7,355.0,66,0,20,0,46,0.0,0.0,7.7,335.0,,,,,,,
+4 class x practical claim,main (census new codes),eligible,mg_per_L_or_more & claims,33.3,26.0,41.6,25.3,41.8,31.4,38.2,24.5,46.5,736.5,137.1,23,45,31,95,32.2,24.4,41.0,691.5,,,,,,,245.3
+4 class x practical claim,main (census new codes),eligible,mg_per_L_or_more & no claim,31.0,23.7,39.3,23.0,38.2,28.1,34.9,21.2,42.9,736.5,131.8,9,45,29,95,31.7,24.0,40.6,691.5,,,,,,,228.3
+4 class x practical claim,main (census new codes),eligible,ug_per_L & claims,2.1,0.7,6.4,0.1,5.0,2.0,8.8,0.6,15.1,736.5,124.5,1,45,2,95,2.1,0.6,6.8,691.5,,,,,,,15.5
+4 class x practical claim,main (census new codes),eligible,ug_per_L & no claim,0.0,0.0,2.7,0.0,0.0,0.0,6.8,0.0,12.7,736.5,140,0,45,0,95,0.0,0.0,3.9,691.5,,,,,,,0.0
+4 class x practical claim,main (census new codes),eligible,ng_per_L & claims,0.0,0.0,2.7,0.0,0.0,0.0,6.8,0.0,12.7,736.5,140,0,45,0,95,0.0,0.0,3.9,691.5,,,,,,,0.0
+4 class x practical claim,main (census new codes),eligible,ng_per_L & no claim,1.0,0.2,4.7,0.0,2.9,0.9,7.7,0.2,13.9,736.5,121.5,0,45,1,95,1.0,0.2,5.0,691.5,,,,,,,7.4
+4 class x practical claim,main (census new codes),eligible,not_single_compound & claims,6.2,3.1,12.1,2.1,11.0,5.8,12.6,2.9,19.6,736.5,117.1,1,45,6,95,6.4,3.1,12.8,691.5,,,,,,,45.7
+4 class x practical claim,main (census new codes),eligible,not_single_compound & no claim,2.1,0.7,6.1,0.3,5.0,2.1,8.9,0.7,15.2,736.5,140.6,2,45,2,95,2.0,0.6,6.5,691.5,,,,,,,15.5
+4 class x practical claim,main (census new codes),eligible,not known & claims,8.3,4.7,14.2,3.7,13.9,8.0,14.8,4.6,22.0,736.5,134.1,6,45,8,95,8.0,4.3,14.4,691.5,,,,,,,61.1
+4 class x practical claim,main (census new codes),eligible,not known & no claim,16.0,10.5,23.8,9.3,22.9,14.9,21.7,9.7,29.6,736.5,116.3,3,45,16,95,16.6,10.7,24.9,691.5,,,,,,,117.8
+4 class x practical claim,main (census new codes),"eligible, claims practical application",initial concentration >= 1 mg/L,66.7,54.6,77.0,54.3,78.6,58.2,70.8,46.8,79.9,367.6,64.3,23,31,31,47,66.1,52.8,77.2,336.6,,,,,,,
+4 class x practical claim,main (census new codes),"eligible, initial concentration >= 1 mg/L",claims practical application,51.8,41.5,62.0,41.5,63.1,47.4,57.6,37.8,67.3,473.6,87.9,23,32,31,60,50.4,39.4,61.3,441.6,,,,,,,
+5 headline water,main (census new codes),"eligible, headline parent or color (new codes)",synthetic or pure water,39.9,28.6,52.4,27.3,52.5,35.2,48.4,25.2,60.0,355.0,61.5,7,20,19,46,40.2,28.3,53.4,335.0,,,,,,,
+6 TOC/COD in the same place,main (census new codes),"eligible, headline parent or color (new codes)",TOC or COD removal printed beside the headline,23.2,14.3,35.4,12.5,34.9,20.6,33.8,12.7,45.9,355.0,59.5,3,20,11,46,23.7,14.4,36.6,335.0,,,,,,,

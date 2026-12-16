@@ -1,0 +1,126 @@
+{
+ "id": "A386",
+ "doi": "10.1016/j.chemosphere.2023.138363",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "b01e2877898eeb96830a20d7db75973e883f2f3e18e571647d9b2f41504a6423",
+   "slices_total": 16
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "PCR (TiO2/LED/N2) vs PL (LED/N2) at 20 min: BDE-47 degradation efficiency vs TOC removal (text [p4.5] and [p9.7]; plotted in Fig. 2a and Fig. 11)",
+   "varied": "process: photocatalysis with Degussa P25 TiO2 (PCR) vs direct photolysis without catalyst (PL); other settings as printed for both: pH 6.8, 23 C, P25 0.5 mg/L (PCR only; printed as mg/L), BDE-47 5 mg/L, 300 mL, methanol:water 70:30, N2 atmosphere, 365 nm LED",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "PCR (TiO2/LED/N2)",
+     "settings": "P25 TiO2 0.5 mg/L as printed, pH 6.8, 23 C, BDE-47 5 mg/L, methanol:water 70:30, N2, 20 min",
+     "parent_value": 46,
+     "parent_unit": "% BDE-47 degradation efficiency",
+     "carbon_value": 13,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PL (LED/N2)",
+     "settings": "no catalyst, pH 6.8, 23 C, BDE-47 5 mg/L, methanol:water 70:30, N2, 20 min",
+     "parent_value": 36.44,
+     "parent_unit": "% BDE-47 degradation efficiency",
+     "carbon_value": 4,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "PCR (TiO2/LED/N2) vs PL (LED/N2) at 60 min: BDE-47 Ce/C0 (Fig. 2a, figure read) vs COD removal (text [p9.6]; plotted in Fig. 10)",
+   "varied": "process: photocatalysis with Degussa P25 TiO2 (PCR) vs direct photolysis without catalyst (PL); other settings as printed for both: pH 6.8, 23 C, P25 0.5 mg/L (PCR only; printed as mg/L), BDE-47 5 mg/L, 300 mL, methanol:water 70:30, N2 atmosphere, 365 nm LED",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "PCR (TiO2/LED/N2)",
+     "settings": "P25 TiO2 0.5 mg/L as printed, pH 6.8, 23 C, BDE-47 5 mg/L, methanol:water 70:30, N2, 60 min",
+     "parent_value": 0.51,
+     "parent_unit": "Ce/C0 of BDE-47 (remaining fraction, read from Fig. 2a)",
+     "carbon_value": 41,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.12] Fig. 2(a), image page_3_chart_8.jpg (block [p4.7]), blue squares 'PCR' at 60 min",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.6]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PL (LED/N2)",
+     "settings": "no catalyst, pH 6.8, 23 C, BDE-47 5 mg/L, methanol:water 70:30, N2, 60 min",
+     "parent_value": 0.47,
+     "parent_unit": "Ce/C0 of BDE-47 (remaining fraction, read from Fig. 2a)",
+     "carbon_value": 32,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.12] Fig. 2(a), image page_3_chart_8.jpg (block [p4.7]), orange diamonds 'PL' at 60 min",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.6]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

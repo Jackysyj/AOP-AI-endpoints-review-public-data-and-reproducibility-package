@@ -1,0 +1,48 @@
+reading,domain,outcome,domain_label,domain_label_zh,outcome_label,outcome_label_zh,show_field_ci,field_pct,field_ci_low,field_ci_high,bound_low_pct,bound_high_pct,frame_only_pct,frame_ci_low,frame_ci_high,census_k,census_n,sample_k,sample_n,the53_k,the53_n,the53_pct,the53_ci_low,the53_ci_high
+main,with a wet check,O2,With a wet check,有湿实验检验,Changed: any of the four,换用：四项中任一,1,20.0,11.7,32.1,,,19.2,10.4,32.8,8,29,8,41,8,32,25.0,13.3,42.1
+main,with a wet check,O2w,With a wet check,有湿实验检验,Changed: water,换用：水,1,7.1,2.8,16.8,,,7.2,2.6,18.1,2,29,3,41,2,32,6.2,1.7,20.1
+main,with a wet check,O2p,With a wet check,有湿实验检验,Changed: pollutant,换用：污染物,1,9.6,4.4,19.9,,,9.6,4.0,21.1,3,29,4,41,3,32,9.4,3.2,24.2
+main,with a wet check,O2m,With a wet check,有湿实验检验,Changed: material,换用：材料,1,7.7,3.3,17.2,,,7.1,2.6,18.2,4,29,3,41,4,32,12.5,5.0,28.1
+main,with a wet check,O2s,With a wet check,有湿实验检验,Changed: scale,换用：规模,0,0.6,0.5,0.8,,,0.0,0.0,8.6,2,29,0,41,2,32,6.2,1.7,20.1
+main,with a wet check,O3,With a wet check,有湿实验检验,Training system,训练体系内,1,46.9,34.5,59.7,,,47.5,33.9,61.4,12,29,19,41,14,32,43.8,28.2,60.7
+main,with a wet check,O4,With a wet check,有湿实验检验,Not stated,未说明,1,33.1,22.5,45.8,,,33.3,21.7,47.3,9,29,14,41,10,32,31.2,18.0,48.6
+main,with a wet check,O5,With a wet check,有湿实验检验,Outside the range,超出范围,1,12.4,6.2,23.2,,,12.2,5.7,24.4,4,29,5,41,4,32,12.5,5.0,28.1
+main,with a wet check,O6,With a wet check,有湿实验检验,AI prediction and measurement,AI 预测与实测,1,65.5,52.3,76.6,,,65.4,50.9,77.6,19,29,27,41,19,32,59.4,42.3,74.5
+main,with a wet check,O7,With a wet check,有湿实验检验,"Changed, with AI prediction and measurement in that set (counted after the estimates)",换用，且换用的那一组有 AI 预测与实测（看过估计后加的计数）,1,9.6,4.3,20.1,,,9.5,3.9,21.4,3,29,4,41,3,32,9.4,3.2,24.2
+broader,with a wet check,O2,With a wet check; broader reading,有湿实验检验；较宽读法,Changed: any of the four,换用：四项中任一,1,23.0,14.3,34.8,,,21.5,12.3,34.7,11,29,9,41,11,32,34.4,20.4,51.7
+broader,with a wet check,O2w,With a wet check; broader reading,有湿实验检验；较宽读法,Changed: water,换用：水,1,7.5,3.1,17.0,,,7.2,2.6,18.1,3,29,3,41,3,32,9.4,3.2,24.2
+broader,with a wet check,O2m,With a wet check; broader reading,有湿实验检验；较宽读法,Changed: material,换用：材料,1,11.0,5.5,20.8,,,9.4,3.9,20.9,8,29,4,41,8,32,25.0,13.3,42.1
+broader,with a wet check,O4,With a wet check; broader reading,有湿实验检验；较宽读法,Not stated,未说明,1,30.1,20.0,42.6,,,31.1,20.0,44.8,6,29,13,41,7,32,21.9,11.0,38.8
+broader,with a wet check,O7,With a wet check; broader reading,有湿实验检验；较宽读法,"Changed, with AI prediction and measurement in that set (counted after the estimates)",换用，且换用的那一组有 AI 预测与实测（看过估计后加的计数）,1,12.9,6.6,23.6,,,11.8,5.3,24.1,7,29,5,41,7,32,21.9,11.0,38.8
+main,all eligible,O1,All eligible,全部符合条件,Any wet check,任一湿实验检验,1,43.5,35.1,52.2,41.3,48.1,42.1,33.3,51.5,29,45,41,95,32,52,61.5,48.0,73.5
+main,all eligible,O2,All eligible,全部符合条件,Changed: any of the four,换用：四项中任一,1,8.7,5.0,14.7,8.3,15.1,8.1,4.3,14.7,8,45,8,95,8,52,15.4,8.0,27.5
+main,all eligible,O2w,All eligible,全部符合条件,Changed: water,换用：水,1,3.1,1.2,7.7,3.0,9.8,3.0,1.1,8.1,2,45,3,95,2,52,3.8,1.1,13.0
+main,all eligible,O2p,All eligible,全部符合条件,Changed: pollutant,换用：污染物,1,4.2,1.9,9.0,4.0,10.8,4.0,1.7,9.4,3,45,4,95,3,52,5.8,2.0,15.6
+main,all eligible,O2m,All eligible,全部符合条件,Changed: material,换用：材料,1,3.4,1.4,7.7,3.2,10.0,3.0,1.1,8.0,4,45,3,95,4,52,7.7,3.0,18.2
+main,all eligible,O2s,All eligible,全部符合条件,Changed: scale,换用：规模,0,0.3,0.3,0.3,0.3,7.1,0.0,0.0,3.9,2,45,0,95,2,52,3.8,1.1,13.0
+main,all eligible,O3,All eligible,全部符合条件,Training system,训练体系内,1,20.4,14.1,28.6,19.2,26.0,20.0,13.4,28.8,12,45,19,95,14,52,26.9,16.8,40.3
+main,all eligible,O4,All eligible,全部符合条件,Not stated,未说明,1,14.4,9.6,21.0,13.8,20.6,14.0,9.0,21.2,9,45,14,95,10,52,19.2,10.8,31.9
+main,all eligible,O5,All eligible,全部符合条件,Outside the range,超出范围,1,5.4,2.6,10.6,5.0,11.9,5.1,2.3,10.9,4,45,5,95,4,52,7.7,3.0,18.2
+main,all eligible,O6,All eligible,全部符合条件,AI prediction and measurement,AI 预测与实测,1,28.5,21.4,36.8,27.2,34.0,27.6,20.1,36.5,19,45,27,95,19,52,36.5,24.8,50.1
+main,all eligible,O7,All eligible,全部符合条件,"Changed, with AI prediction and measurement in that set (counted after the estimates)",换用，且换用的那一组有 AI 预测与实测（看过估计后加的计数）,1,4.2,1.9,9.1,4.0,10.8,4.0,1.7,9.4,3,45,4,95,3,52,5.8,2.0,15.6
+broader,all eligible,O2,All eligible; broader reading,全部符合条件；较宽读法,Changed: any of the four,换用：四项中任一,1,10.0,6.1,15.9,9.5,16.3,9.0,5.1,15.6,11,45,9,95,11,52,21.2,12.2,34.0
+broader,all eligible,O2w,All eligible; broader reading,全部符合条件；较宽读法,Changed: water,换用：水,1,3.2,1.3,7.7,3.1,9.9,3.0,1.1,8.1,3,45,3,95,3,52,5.8,2.0,15.6
+broader,all eligible,O2m,All eligible; broader reading,全部符合条件；较宽读法,Changed: material,换用：材料,1,4.8,2.4,9.4,4.6,11.4,3.9,1.6,9.3,8,45,4,95,8,52,15.4,8.0,27.5
+broader,all eligible,O4,All eligible; broader reading,全部符合条件；较宽读法,Not stated,未说明,1,13.1,8.5,19.6,12.6,19.4,13.1,8.3,20.0,6,45,13,95,7,52,13.5,6.7,25.3
+broader,all eligible,O7,All eligible; broader reading,全部符合条件；较宽读法,"Changed, with AI prediction and measurement in that set (counted after the estimates)",换用，且换用的那一组有 AI 预测与实测（看过估计后加的计数）,1,5.6,2.9,10.7,5.4,12.2,5.0,2.2,10.7,7,45,5,95,7,52,13.5,6.7,25.3
+main,claims practical application,O1,Practical-application claim,实际应用说法,Any wet check,任一湿实验检验,1,47.7,36.3,59.3,,,46.2,33.9,58.9,20,31,22,47,23,38,60.5,44.7,74.4
+main,claims practical application,O2,Practical-application claim,实际应用说法,Changed: any of the four,换用：四项中任一,1,9.4,4.6,18.1,,,8.2,3.4,18.4,7,31,4,47,7,38,18.4,9.2,33.4
+main,claims practical application,O2w,Practical-application claim,实际应用说法,Changed: water,换用：水,1,6.2,2.5,14.7,,,6.2,2.3,15.8,2,31,3,47,2,38,5.3,1.5,17.3
+broader,claims practical application,O2,Practical-application claim; broader reading,实际应用说法；较宽读法,Changed: any of the four,换用：四项中任一,1,11.7,6.5,20.2,,,10.1,4.9,19.9,9,31,5,47,9,38,23.7,13.0,39.2
+broader,claims practical application,O2w,Practical-application claim; broader reading,实际应用说法；较宽读法,Changed: water,换用：水,1,6.5,2.7,14.9,,,6.2,2.3,15.8,3,31,3,47,3,38,7.9,2.7,20.8
+main,no practical-application claim,O1,No practical-application claim,无实际应用说法,Any wet check,任一湿实验检验,1,39.2,28.2,51.5,,,38.3,26.9,51.1,9,14,19,48,9,14,64.3,38.8,83.7
+main,no practical-application claim,O2,No practical-application claim,无实际应用说法,Changed: any of the four,换用：四项中任一,1,8.0,3.4,17.6,,,8.0,3.3,18.1,1,14,4,48,1,14,7.1,1.3,31.5
+main,no practical-application claim,O2w,No practical-application claim,无实际应用说法,Changed: water,换用：水,0,0.0,0.0,5.8,,,0.0,0.0,7.4,0,14,0,48,0,14,0.0,0.0,21.5
+broader,no practical-application claim,O2,No practical-application claim; broader reading,无实际应用说法；较宽读法,Changed: any of the four,换用：四项中任一,1,8.2,3.6,17.8,,,8.0,3.3,18.1,2,14,4,48,2,14,14.3,4.0,39.9
+main,"claims practical application, with a wet check",O2,"Practical-application claim, with a wet check",实际应用说法，有湿实验检验,Changed: any of the four,换用：四项中任一,1,19.7,9.7,36.0,,,17.8,7.4,36.9,7,20,4,22,7,23,30.4,15.6,50.9
+main,"claims practical application, with a wet check",O2w,"Practical-application claim, with a wet check",实际应用说法，有湿实验检验,Changed: water,换用：水,1,13.0,5.2,29.0,,,13.4,4.9,31.6,2,20,3,22,2,23,8.7,2.4,26.8
+broader,"claims practical application, with a wet check",O2,"Practical-application claim, with a wet check; broader reading",实际应用说法，有湿实验检验；较宽读法,Changed: any of the four,换用：四项中任一,1,24.6,13.7,40.2,,,21.9,10.5,40.1,9,20,5,22,9,23,39.1,22.2,59.2
+broader,"claims practical application, with a wet check",O2w,"Practical-application claim, with a wet check; broader reading",实际应用说法，有湿实验检验；较宽读法,Changed: water,换用：水,1,13.6,5.6,29.3,,,13.4,4.9,31.6,3,20,3,22,3,23,13.0,4.5,32.1
+main,"no practical-application claim, with a wet check",O2,"No practical-application claim, with a wet check",无实际应用说法，有湿实验检验,Changed: any of the four,换用：四项中任一,1,20.3,8.9,40.0,,,20.9,8.9,41.8,1,9,4,19,1,9,11.1,2.0,43.5
+main,"no practical-application claim, with a wet check",O2w,"No practical-application claim, with a wet check",无实际应用说法，有湿实验检验,Changed: water,换用：水,0,0.0,0.0,12.1,,,0.0,0.0,16.8,0,9,0,19,0,9,0.0,0.0,29.9
+broader,"no practical-application claim, with a wet check",O2,"No practical-application claim, with a wet check; broader reading",无实际应用说法，有湿实验检验；较宽读法,Changed: any of the four,换用：四项中任一,1,21.0,9.4,40.5,,,20.9,8.9,41.8,2,9,4,19,2,9,22.2,6.3,54.7

@@ -1,0 +1,18 @@
+{
+ "id": "A156",
+ "doi": "10.1016/j.inoche.2026.116706",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "e263743e6f520ee7ff8a57c5ade5e04754c5b15e99aeef63bc94ec8fc6db3eef",
+   "slices_total": 17
+  },
+  {
+   "label": "si1",
+   "sha256": "bd58de57a38733080351b1c60f2b0bd2bf82c4ab8a86a9d9e354d9098049cf25",
+   "slices_total": 2
+  }
+ ],
+ "paired_sets": []
+}

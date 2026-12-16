@@ -1,0 +1,13 @@
+{
+ "id": "A732",
+ "doi": "10.1016/j.jenvman.2022.114518",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "2c994ce80700d6750447be00d63a66fb4197b0d085c89bbf6ad89a3c3e447d56",
+   "slices_total": 10
+  }
+ ],
+ "paired_sets": []
+}

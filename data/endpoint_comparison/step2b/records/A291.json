@@ -1,0 +1,75 @@
+{
+ "id": "A291",
+ "doi": "10.1016/j.seppur.2024.129811",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "1f0d600e33174023c1d9ee52a6516ff45b58f6d05d60796cf7d1b4024b7a07bb",
+   "slices_total": 21
+  },
+  {
+   "label": "si1",
+   "sha256": "c1a8fb0cbceabd31561d13a763ef1be32b5add953ae5926b50b37337b209be47",
+   "slices_total": 5
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Solar photoelectro-Fenton vs electro-Fenton with the Fe/Ce@NPC-600 floating cathode (TC removal: Fig. 11a text [p13.1]; TOC removal: Fig. 9a text [p10.14])",
+   "varied": "oxidant system: light on (photoelectro-Fenton, PEF/SPEF) vs no light (electro-Fenton, EF); same Fe/Ce@NPC-600 cathode",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "PEF (SPEF), Fe/Ce@NPC-600 floating cathode",
+     "settings": "[TC] = 5 mg/L, [Na2SO4] = 50 mM, pH = 6.5, applied current = 30 mA, light irradiation intensity = 100 ± 3 mW/cm2 (Fig. 9 caption [p11.2]); 100 mL, Pt wire anode, 500 W Xe lamp [p3.14]",
+     "parent_value": 98.2,
+     "parent_unit": "% TC removal at 30 min",
+     "carbon_value": 68.2,
+     "carbon_unit": "% TOC removal at 30 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p13.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "EF, Fe/Ce@NPC-600 floating cathode, no light",
+     "settings": "electro-Fenton with the same cathode; Fig. 9 caption [p11.2] gives [TC] = 5 mg/L, [Na2SO4] = 50 mM, pH = 6.5, applied current = 30 mA for the figure; the caption of Fig. 11 prints no conditions",
+     "parent_value": 68.8,
+     "parent_unit": "% TC removal at 30 min",
+     "carbon_value": 23.3,
+     "carbon_unit": "% TOC removal at 30 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p13.1]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

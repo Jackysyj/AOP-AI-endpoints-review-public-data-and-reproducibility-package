@@ -1,0 +1,372 @@
+{
+ "id": "A141",
+ "doi": "10.1016/j.jece.2021.105301",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "70965b1ca41224cfc5799dc59b799a4a8d0d792312aa31aaf7364a219a42f7fd",
+   "slices_total": 16
+  },
+  {
+   "label": "si1",
+   "sha256": "5206f30bf65a68d8126801f3c717730cee179657f4d54676a52ee7369da095d3",
+   "slices_total": 3
+  },
+  {
+   "label": "si2",
+   "sha256": "b7c7a2a1d50d2fef9b0ea94428ba9bb2ce81ac1ea96089c4f537173bdc537e97",
+   "slices_total": 4
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Initial SMT concentration series, SI Table S1 rows 1-5 (Fig. 6)",
+   "varied": "initial SMT concentration 10, 30, 50, 70, 90 mg/L (current density 40 mA/cm2, initial pH 6, 0.2 mol/L Na2SO4)",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "C0 10 mg/L",
+     "settings": "initial SMT 10 mg/L; 40 mA/cm2; pH 6",
+     "parent_value": 99.9,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 64.18,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "C0 30 mg/L",
+     "settings": "initial SMT 30 mg/L; 40 mA/cm2; pH 6",
+     "parent_value": 99.8,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 61.76,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "C0 50 mg/L",
+     "settings": "initial SMT 50 mg/L; 40 mA/cm2; pH 6",
+     "parent_value": 99.7,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 53.58,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "C0 70 mg/L",
+     "settings": "initial SMT 70 mg/L; 40 mA/cm2; pH 6",
+     "parent_value": 80.5,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 42.83,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "C0 90 mg/L",
+     "settings": "initial SMT 90 mg/L; 40 mA/cm2; pH 6",
+     "parent_value": 53.5,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 32.13,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Current density series, SI Table S1 rows 6-10 (Fig. 7)",
+   "varied": "current density 20, 30, 40, 50, 60 mA/cm2 (initial SMT 50 mg/L, initial pH 6, 0.2 mol/L Na2SO4)",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "20 mA/cm2",
+     "settings": "50 mg/L SMT; 20 mA/cm2; pH 6",
+     "parent_value": 60.8,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 47.36,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "30 mA/cm2",
+     "settings": "50 mg/L SMT; 30 mA/cm2; pH 6",
+     "parent_value": 79.0,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 50.53,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "40 mA/cm2",
+     "settings": "50 mg/L SMT; 40 mA/cm2; pH 6",
+     "parent_value": 99.7,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 53.58,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "50 mA/cm2",
+     "settings": "50 mg/L SMT; 50 mA/cm2; pH 6",
+     "parent_value": 99.9,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 58.84,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "60 mA/cm2",
+     "settings": "50 mg/L SMT; 60 mA/cm2; pH 6",
+     "parent_value": 99.9,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 63.84,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Initial pH series, SI Table S1 rows 11-15 (Fig. 8; also main text [p9.5])",
+   "varied": "initial pH 2.0, 4.0, 6.0, 8.0, 10.0 (adjusted with H2SO4 or NaOH; initial SMT 50 mg/L, 40 mA/cm2, 0.2 mol/L Na2SO4)",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "pH 2.0",
+     "settings": "50 mg/L SMT; 40 mA/cm2; pH 2.0",
+     "parent_value": 79.6,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 41.11,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 4.0",
+     "settings": "50 mg/L SMT; 40 mA/cm2; pH 4.0",
+     "parent_value": 89.4,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 45.88,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 6.0",
+     "settings": "50 mg/L SMT; 40 mA/cm2; pH 6.0",
+     "parent_value": 99.7,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 53.58,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 8.0",
+     "settings": "50 mg/L SMT; 40 mA/cm2; pH 8.0",
+     "parent_value": 70.9,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 36.67,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 10.0",
+     "settings": "50 mg/L SMT; 40 mA/cm2; pH 10.0",
+     "parent_value": 54.1,
+     "parent_unit": "% SMT removal (Table S1 'Removal of SMT %')",
+     "carbon_value": 27.92,
+     "carbon_unit": "% COD removal (Table S1 'Removal of COD %')",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p1.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

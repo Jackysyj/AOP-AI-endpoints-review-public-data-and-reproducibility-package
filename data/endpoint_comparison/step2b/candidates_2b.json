@@ -1,0 +1,1592 @@
+{
+ "A307": {
+  "doi": "10.1016/j.apcatb.2025.125832",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "ce7ec7e380081f5af17a799fad0b67ceae4e08ba85166ac751737fdf538dd502",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "7e393d906c905ec092db1ec29e1e60890eb965b6102d0c550de232049c6923e0",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A417": {
+  "doi": "10.1016/j.biombioe.2025.108255",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "7726724532a5f194fdb836c35f9d02d0058c677f2b015182015fce5503935a96",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "cedaa00da2ffe9581b64f41a7f270e3abf8be6f9de649e74c90ee0ea35ee67c4",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A345": {
+  "doi": "10.1016/j.biombioe.2026.110238",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "2422a591b2987078906986927890121fee8d6e9be543e770e2b35cae3ee3dae6",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "ca89a5fe24c8eac7227eb261432ce211089e86a66e45c110b58c1939e2289855",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A182": {
+  "doi": "10.1016/j.cej.2024.158502",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "03b748a9bdf0c92f99bdeaeccc31ca9f4f694e29bcbab8ae8da590f1c0fdef9e",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "c0766d49ac9afe5103d22e8de7bf2bc9a87cf2d0cd90a6e7b7aab6a200b409fb",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A726": {
+  "doi": "10.1016/j.cej.2025.166691",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "e0cff749189ab2e7c62ef1c5dbce953f2b301482df949d850f0bfb78c09f6730",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "7a8388c9121a1b4e3ed0efd577b57668f3d124f9f99c20c5f4d1083d6e2f44bb",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A564": {
+  "doi": "10.1016/j.cej.2026.174778",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "12367a1b051b0ae7a2d59b29a78569d178f7d6ca7115909b400e0321ee4a5730",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "85bad7f3567ab7d91761b3430ad611c38fd18faf7727cdb9a4b7e732e5cfe409",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A525": {
+  "doi": "10.1016/j.cep.2022.109127",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "87c0155567937f4e552c3fc0c92a2465333d54115b550e787ce02901e9530346",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A644": {
+  "doi": "10.1016/j.ces.2025.121413",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "bd24ead9c603bcdc1546909eae1bc6783f961c0a0acde493a9d477697a616b83",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "fd8e96375bf5db0733149e3d038c674e4388110f2e78b34d658fbca99225396b",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A342": {
+  "doi": "10.1016/j.chemosphere.2018.03.051",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "bb6d7a68389674d831ea28c7d28da1574b477b31163ae8d359a1adfe2b837f38",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "f3cbe135013bd8f49b81f98041ee97a7af2dcc21c4d0d3bc94f190887df7e2bc",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A349": {
+  "doi": "10.1016/j.chemosphere.2020.129179",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "0a56f378e4e3924df5174d77d6aa9997c7ac3c2e6de5af73e08b5683fb349c4e",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "d9683614e326d4382441b1f7d77d562b0f9b5ac0f66f650c2b14e43bd9a6c9b8",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A046": {
+  "doi": "10.1016/j.chemosphere.2021.132810",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "bb51ec0f578c0a0ad37956d9a1f7416c8468a663b3d6e09b58592932e2ec2078",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A408": {
+  "doi": "10.1016/j.chemosphere.2022.134007",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "8c753bf99564025b073960b0de71530ed0e10140fe09700b0ba39242e952e3bb",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "dea38fa1c415e51bad1c2a3d939e04469622ef60a5245a64fab0e4f9bf12df2b",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A535": {
+  "doi": "10.1016/j.chemosphere.2022.137665",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "cca09988ffe290e4e72b23d275d91270e096320ec960487b8ff63c19ff9cb72b",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A354": {
+  "doi": "10.1016/j.chemosphere.2023.137825",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "3a1a1a21333421ed0f6c2264e1a72a58cae18d1a282d5a25d4bd13b21a508944",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "932e13ad4497b12faf3ffef137b7c049a67464e6287508615e3f2bc88e19e753",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A386": {
+  "doi": "10.1016/j.chemosphere.2023.138363",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "b01e2877898eeb96830a20d7db75973e883f2f3e18e571647d9b2f41504a6423",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A015": {
+  "doi": "10.1016/j.cherd.2025.11.012",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "d09e0a1a48a7daaa407b81ea9be5274ea5874fabee7c3e107332dd39d3e218bd",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "92a18b0e5216de79e903a7d42930ba8fdbeff279fb57a4950599172cf426ca35",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A230": {
+  "doi": "10.1016/j.colsurfa.2025.138578",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "2cbbc291241632fcfdbbbff72b155624521d240d48d4a42973574227f62f6ed8",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "c7aa54d3e348224690ff44c317eed146f22e27d4f3310d33b22cd1b61be4cf63",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A106": {
+  "doi": "10.1016/j.desal.2026.120402",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "3113190e1c29b74b1f3655991c1db1f620da9d606ab03faf6fe48ac6ec5633c7",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "4a56ee5cfa6958e2091ae180e8f26173e90203a5dd4dd77e87aa3ba3d904ee33",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A730": {
+  "doi": "10.1016/j.envpol.2025.126216",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "73978990f4fd42434568fcab6b073da776e8f29dd272f11d301cbed667046278",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "30319cad793c1066eb9a43f95842619641a0e3cfe81cfce96d836bef3312bac8",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A094": {
+  "doi": "10.1016/j.envres.2023.116191",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "90183257e25088f39cdc1d731595ba478d414b19d3236be24f5d127a9acf92bf",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A731": {
+  "doi": "10.1016/j.eti.2021.101761",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "5a93024859581ba93f3a857154ea3bda9a0d2ec9d01c48eae806c2fafb5c4066",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A156": {
+  "doi": "10.1016/j.inoche.2026.116706",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "e263743e6f520ee7ff8a57c5ade5e04754c5b15e99aeef63bc94ec8fc6db3eef",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "bd58de57a38733080351b1c60f2b0bd2bf82c4ab8a86a9d9e354d9098049cf25",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A588": {
+  "doi": "10.1016/j.jallcom.2024.177574",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "3f87a8fc1c086674bc454e37287fd61a7afa976d57f12abef3f3c6fd752cd0cf",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "5d91e8ca2dcfc8cb379e83a8797e6c42d000637c00deba47731ec45f25d143b7",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A355": {
+  "doi": "10.1016/j.jclepro.2020.124412",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "2dda2020364bee26499849be946e0bff38113cee68471b98eb8644aafb28d661",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "647eed6941e6ac1f068aea139f54641642543e6da24d6599898779689f64ba35",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A264": {
+  "doi": "10.1016/j.jclepro.2021.129934",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "7c96897cad5f12844636be64747bc1e2c1ec17888f0a8db75077c5e3c272830a",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "8bc002d66312ba10a4f07769d090d6730eefa75245a3262c7f5275911a49a86a",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A510": {
+  "doi": "10.1016/j.jclepro.2025.146987",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "f9fd4425f2de1b786adcf1fe9a89fc220b3909977a0cfc82c390cde20d37109c",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "431adaae15e6f84fddd8e9ac1089b52c92eacfc15efb683cf37e1821b825aa37",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A668": {
+  "doi": "10.1016/j.jconhyd.2026.104866",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "295f51993a2dd7cd9f4ba285d9f513a613a2cca7d10e8f1186ee18e7c8524730",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "31e17d08c6e9c5696026cc7480c49db74c8c69543a0a6f8d6f6b50ba40997ce9",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A622": {
+  "doi": "10.1016/j.jece.2020.104999",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "4602e46cb777de73dda0055d5cf735503c49171915d559dddbd26bf7ba494437",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A219": {
+  "doi": "10.1016/j.jece.2021.105218",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "9ba5b0091ff4d7cd6bbe600d2652855a58840c6103d598025aec6bcca5804b04",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "32988ccef484439efaf3963ecfb13144216f176ea693d6765a3b6c7865c20afc",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A141": {
+  "doi": "10.1016/j.jece.2021.105301",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "70965b1ca41224cfc5799dc59b799a4a8d0d792312aa31aaf7364a219a42f7fd",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "5206f30bf65a68d8126801f3c717730cee179657f4d54676a52ee7369da095d3",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si2",
+    "sha256": "b7c7a2a1d50d2fef9b0ea94428ba9bb2ce81ac1ea96089c4f537173bdc537e97",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A162": {
+  "doi": "10.1016/j.jece.2025.120164",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "c2bac14110aac7894f234922030d0b873f2e18a95bbf7403ac32c7a4d49a5b75",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "bbb285406546ee33d40e79aa5037661c34c4abc2b174ea289f7da70e9efcf5a8",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A557": {
+  "doi": "10.1016/j.jece.2026.123153",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "5cc7b43eaec1ceafe47eb21664e3ee731f1b92cff8143bc80a95b17dcba44765",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "078d7c42ac929fc17263cd5d8304a03eaef7ebbad448e65dfeda64f0aac55aec",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A107": {
+  "doi": "10.1016/j.jece.2026.123381",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "3d93693da53af981abed7707bc4324b205940fd9c4f5c41d9d2f682604f7f7e4",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "9c0ae5d853de1df730b9e1543424344232b9cc4f9611cb7ab1fca6f7b45415d5",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A478": {
+  "doi": "10.1016/j.jelechem.2022.116652",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "f4d6b012543751ca01d4da14d3a4c868bee7dae9f6ddcc36065a50e6a17a78aa",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A082": {
+  "doi": "10.1016/j.jenvman.2024.121612",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "502d550b4894b95089ef5f6193f065ab67b19264d2ae9932232f1fb445040c31",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "55493e54a8bca1592ab437a02206e085a41a4ee1ee662c87e56ce2ed2c596504",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A080": {
+  "doi": "10.1016/j.jes.2025.06.023",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "4be86b802d31f48b17b1f27baeda5a1c06cc9477507ee3b4927432f3ccf563fb",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "d5946ca6fd0b65dd7fff673fbda502f25df98695a09debefe722058226c8818d",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A445": {
+  "doi": "10.1016/j.jhazmat.2021.125074",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "a8466ba5da280a64bc6ff530861715887b4c83a20d32537cb7fde709c3be9540",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "4862ebbd6cdf3d6408bc0c031a9b2a2865830f5fdc80dab3fa785d03a5f83821",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A338": {
+  "doi": "10.1016/j.jhazmat.2026.141618",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "6328dd713d7f66bd7db1b6d4f39dacc58cde693420412ad1cd40d0f421911006",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "a9262ced2a89ec231d33562b266ebbf2441741392561a9c8704e67e23db9baad",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A698": {
+  "doi": "10.1016/j.jics.2021.100240",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "245437a8fb73923eadae36ac7f78343934b4e835477eb7f5dcb78739bafdec2a",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A123": {
+  "doi": "10.1016/j.jics.2025.102001",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "c15421d140c872bb8ab00f74f8b05e8f69ecc23528382d6f0a2bc7de0934038b",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A267": {
+  "doi": "10.1016/j.jiec.2024.02.045",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "6c6919c39693253eb62bdbd52822ddb4b7b8469a1b8d79fd4a63e6848cc8a40f",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A295": {
+  "doi": "10.1016/j.jphotochem.2020.112982",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "e7cc00e818c2a4f9318cf25ecef5edd584da6de67b3e59f92d3db292d435a9f5",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "6b13382edb124edff14abde2e6c7ab5f439b5d227a3e3d75f520b246b633e713",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A718": {
+  "doi": "10.1016/j.jtice.2013.09.006",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "0f92b47b599a2f58083e60679526caaf54ba2fc596d424de558fb37ec06aa0bf",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A530": {
+  "doi": "10.1016/j.jtice.2017.12.013",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "5d0fe87de0101b6088356d161a0e02c8ef11e818ff0b64bdb9fbbca380bb71c9",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "91c40ac46d4b8d468b809028e494b9bc8d850f8a467d5b6d4e38a1ddfe42e1cc",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A206": {
+  "doi": "10.1016/j.jtice.2022.104278",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "911e8be89ca339a6488ddeb9bbe6338c7da699567c7a7cf552109b7afc207a02",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "5d256dec22a13bbabf3a5be79baf8fbc1db40ff5d1e989632290db7bd822f716",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A177": {
+  "doi": "10.1016/j.jwpe.2021.102326",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "629e03600e4f4073a80af207084f7d43edce2e117591b40b1a147f8863406bc8",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "0958eec036f0df3fadfc858cdd9a07ce1f01987c55605ff4af5e7dcf8574cb0b",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A218": {
+  "doi": "10.1016/j.jwpe.2023.104214",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "15a3b6625242ca59227c4babdf3b1ac9a8a397bbef272aedbc827845f8dae1d1",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "d6e57313b0394198582fd6cf41deb705551e3d41fda057a1edc95f365a9b169d",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A489": {
+  "doi": "10.1016/j.jwpe.2024.105378",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "b2837d43c7e0f3db20b1c58c763de7687ca6cbaa7b2d3766d8dcf9c24d542d80",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A452": {
+  "doi": "10.1016/j.jwpe.2024.105664",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "d2e84dffbed28eaec681a07d0ffa92a364e202b0ded8c351c3cf0c40a0ac71cd",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A353": {
+  "doi": "10.1016/j.jwpe.2025.107481",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "1ad6665cdcadf6339f1cd539535f2071a7f8d642b876aa91bbe81dfece546b1a",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "f60ea787c02eed9cd179900a18b0e884076d13039618998e71e930f3824651e8",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A375": {
+  "doi": "10.1016/j.jwpe.2025.107743",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "32a54a2e7188165bbc88deb441fe74945eff7d11e7a2713ce8743b7c6cd615eb",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "43a07ae5d7f4efffd889985a7dcccd52e50b061f8b3685e6786e0db5989d5670",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A446": {
+  "doi": "10.1016/j.jwpe.2026.109805",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "9d7193e27169d3f9ea16f8e2261b0073fff0ff20a588b77eaced009b628e0d9d",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "434c6fdd478fad694976d0a44ebfe93cbdcdd751dca0727c3450d6e43125181d",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A048": {
+  "doi": "10.1016/j.molliq.2024.124763",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "a4123d263cc6ab54feeaa8a176ccfa82d5e3aad364288ac00fbb6389399e55b6",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A702": {
+  "doi": "10.1016/j.mssp.2021.105725",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "36635e51c756be3ca53ba4f96576c10ec3ea5e12bf19e900e10994720881437b",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "b399f0f85616117fcad723b1c36d4317eafdb0c771eeb985db4e969ee5bd4fc1",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A448": {
+  "doi": "10.1016/j.psep.2016.12.006",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "b84aa20d0368555d4b1631be22fa3fbf627df5d39af84d4c61642b719a426e9c",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A115": {
+  "doi": "10.1016/j.psep.2018.03.038",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "ce0f71a595b263a304e39f46aa6a119bbc0d3aef746a928da986c3e6481565b7",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A060": {
+  "doi": "10.1016/j.psep.2019.04.026",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "4a051355f71d5a591e2cc7300a8f45dced7676d8fd72accf8883041bd7e81858",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A634": {
+  "doi": "10.1016/j.psep.2021.03.037",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "74cd7e7f3a792bd314659958b8d2e8b5796c3d3852f564e6349fd881852cacf0",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A676": {
+  "doi": "10.1016/j.psep.2022.01.031",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "487eb20192f91ee78c3755a5524607cb5a8058b52deae62d946191048607cef0",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A366": {
+  "doi": "10.1016/j.psep.2022.11.030",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "4f37850ad64a7551f97668f18e2d7c4c1c37f1df62d51e6fc85421d53c30cc36",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "7a8620e99a0855cbad098c042bac497c71b11d2db506df831166a37952e683a9",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A209": {
+  "doi": "10.1016/j.psep.2024.07.081",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "b1a99172b345beaffdff1e438bbe4aa65d471ec15e0473d3f14cdfd67a96e1f1",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "563b4503f2288200682750b0e7da75638ba93c91a564c2cd288791ab4172c7b0",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A495": {
+  "doi": "10.1016/j.psep.2025.107059",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "0d0a3f6bd9ed5433f3fe8ba1de3df0d43108ff286c0888ab64f290418d16d293",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "ed502de468de71c6970dce0a27e0d4ebf105a732cca485d714c1f0010b62fae0",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A214": {
+  "doi": "10.1016/j.seppur.2021.118865",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "7977a0066fc45fd3ec1bd46511104e8eaf6294a5c333bab986e493b0b1df361a",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "3e4003f4ae44d99c6a3f2e395f74910d042ada1d00f5d82e3426fd397fac7357",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A078": {
+  "doi": "10.1016/j.seppur.2022.121129",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "4456214a236d1cdf29e813899a5a32a254e88f3d3fafc9a7b40b6cb4a612e58b",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "8021c92c5086bbeeaac6e2ef62f8caba83c345e85822c998b839623c429995c9",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A503": {
+  "doi": "10.1016/j.seppur.2022.121761",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "7d4150fbb99c39b9ffffccf873bf95df2ae7b0c1a515ea46d860a0026174176b",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "1682c38c57c6d68758581aa2287893e61e66f5ecd4c01d5f9ca3d1a100386c46",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A524": {
+  "doi": "10.1016/j.seppur.2024.127431",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "bb64a2bb487c96ab65d869b608c7092d7c20520e93999e985e59df3a523c1bc0",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "47a39a9a89bf923a72c45230b28e53ef1719bacaf7dc98c2e1ba10d0f3374eac",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A291": {
+  "doi": "10.1016/j.seppur.2024.129811",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "1f0d600e33174023c1d9ee52a6516ff45b58f6d05d60796cf7d1b4024b7a07bb",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "c1a8fb0cbceabd31561d13a763ef1be32b5add953ae5926b50b37337b209be47",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A692": {
+  "doi": "10.1016/j.seppur.2025.132182",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "a1f4c6e85f60acd2fc865e5473e57ba7dbfb6fc77dc0cd2bd5319521ad15641f",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "62486971d310c73f24e121a991fbe08232bfb5bb34f0100390c4afccff365aba",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A204": {
+  "doi": "10.1016/j.seppur.2025.134754",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "32a99f94de7c765f0777af25862e253d13d113d94c261b4dcf32e812ba86055f",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "bcb33dfcb611f4a49133512fbfe2e7ff02c0e65ef3bb760a22ab44ea5b097c9e",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A274": {
+  "doi": "10.1016/j.seppur.2026.138651",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "fb7102539ebc48716f46bd43c9e4f3b6349333cc512baa17a9475d698c3c7ad9",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "de83698a525c52080558b75e9b3d71f758d82b8fb79331333e701dd2f9881f6c",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A422": {
+  "doi": "10.1016/j.seppur.2026.138858",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "89ac7ecb04eeebb3982aa3b48a76d3d03c5085bdd9ffc7e44b4af567f9b70089",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "0175841a1ece3db25e2b65fbc0e0a58eb549b1d7764eee72030aa5afac4f29b3",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A032": {
+  "doi": "10.1016/j.seppur.2026.139372",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "7e2a4594c475193e7cd0787bcab6349b86db7aa8e10d86a727b2908e6664e900",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "ffc45c4a65e46a7838dafcabd951b8c1f3b49c0f7345475c37ae9ee09c300aca",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A466": {
+  "doi": "10.1016/j.surfin.2020.100660",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "d6cc369e13699dfdc7881628a961881f8463cb6601f7217a241b00ba1080831c",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A043": {
+  "doi": "10.1016/j.surfin.2026.109003",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "4ff4274788d3ca2cb179c3bb1ba04f6ae056017b0be52664d84300cc7edfb22c",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "e1fd322b4b3f6f88c977aa78c261fb42c8a7e51646253a119e49e9f61c7992f0",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A459": {
+  "doi": "10.1016/j.ultsonch.2016.09.017",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "d40dc1a5b025abee738a9bbccd86478280fcbc692a493780ed41d5088474cb79",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A308": {
+  "doi": "10.1016/j.watres.2022.118789",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "53cf662d3df45b17f9486a06dc4c5e12e6045b121b460368eebc8d108625d00f",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "7c7475debef12fc313d984a924bbd300bf8f5e82135500d505adb4f7ef517f49",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A589": {
+  "doi": "10.1016/j.watres.2024.121564",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "58ebeaed4b0bdcf1f1f8712e3c0f8ee9d6d91b0b00dbbd6a10307b0895a0b6e1",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "ccac91b21699fc7da014a39286f1cffdb4c617be808d01b0f53a0845f5e8907a",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A449": {
+  "doi": "10.1016/j.watres.2024.122067",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "a5728c192e65fd3ec3bd850488ee5d86d825a8fc2ac5557d9997b261ae533b34",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "cb61d66a6d1925ca2cb6e17b65557e8ffa6d6dc3738c56061c00e97127aac815",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A239": {
+  "doi": "10.1016/j.watres.2026.125801",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "7188048341cfc067c819c4ee5e19a1300c4002d54163b0a1b0a5113561cdca3b",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "9f004d86a66901d6aaa66c4495719a7b06eda7a372961f4bd111f3d2aaf0ab91",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si2",
+    "sha256": "c89cfe5a743b325dc4e15080e9f996ad2a10198cdc3f760dc6788b6fb60c6eb4",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A464": {
+  "doi": "10.1007/s10668-020-00861-4",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "4ec8ebb18a851536593ec1a1775ecb35dd9a0465d0f1468f27a2a3b2968f7473",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A343": {
+  "doi": "10.1007/s11144-023-02360-9",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "58b8c64a3cda06fcf9aa4942c03088b78b64c35cc16a38615b30297c3961195e",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A104": {
+  "doi": "10.1007/s11164-018-3436-7",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "7678f77e10314e15642c4fba883e0a6179078a555210ad299fde1c50689245b6",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A572": {
+  "doi": "10.1007/s11244-022-01674-7",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "0f6e731ec1412b777d5367ada56f7ba7cae44114f2087e29d2fb4d02d2c8bdb2",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A670": {
+  "doi": "10.1007/s11270-018-4028-2",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "f42d3838e7be03ec4666f8e9757cb99a1cb43081760c76d0a534ad39cfe90a9c",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A190": {
+  "doi": "10.1007/s11270-023-06099-w",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "e0b27a9a07fe60e61ed3a5ffe453f197e4e66ddb4e0cc9e6c70a7bf2f2e9df19",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "cb9a3a14abdfeed1f91fc74606dfdf93349afa6c063f4a2f1073e79276f1838d",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A233": {
+  "doi": "10.1007/s11270-025-08298-z",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "ccc6c6df5b4bccd4f5075e7024ac244a14567de19fb49e6f4136ce96fd75f730",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A370": {
+  "doi": "10.1007/s11696-019-00804-y",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "71a9c12f9cc3e6fb244b3739001e65f70713c0f7cb0b355a4d2a8c3e7c92e5fa",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "682a668bb3e2f3536e3504bc53ada8af8b7921749430128546cc8602678a96ad",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A117": {
+  "doi": "10.1007/s11696-025-04089-2",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "70ac874a3137fb87ccd766d7b00dc3cd8035d2cf482106118211e7086cb361e2",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A683": {
+  "doi": "10.1007/s11696-026-05212-7",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "6c8366f2791f79cb2f46004e477304d936ad4ecb1036a8787e036cef18c0ca28",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "16438749a2d091d2051a98982df4ab137ab42e0e8be68934fc39fb741cba80ae",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A161": {
+  "doi": "10.1007/s13399-022-03187-5",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "955dad015856bcf0e34f8651f0ec7e6092b60bf73bfb8f4b11ad003ee588f03e",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A684": {
+  "doi": "10.1007/s13762-021-03149-w",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "43c67f20c6f4f7c3b16db322565686d67f5137d589db577c1422afe47f915cad",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A620": {
+  "doi": "10.1007/s13762-022-04664-0",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "7e6002e75b14d8a34eb559eb86f1f0e532011e35ed7926e8d0a56c94b4eb59e1",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A041": {
+  "doi": "10.1007/s13762-025-06738-1",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "f95be048dd56700f9d57663890b98fe6285f55171df30e0fa215657536322ecc",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A393": {
+  "doi": "10.1007/s40201-019-00361-2",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "3b630650d95f28f4d4fea04150367612372418d0d933f5a8530a9c6f852fce52",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A292": {
+  "doi": "10.1007/s41101-026-00518-9",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "b2e56faaba15de478608da16b9bf5ad85fe4f18e069e19ab31e36c3d82fe48cb",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A331": {
+  "doi": "10.1007/s41742-024-00727-x",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "6e60c63ace9226012a7cc3b5aa1f656544f4347fd42d8828b4f4fe421a164734",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "1957adebbbba579cadc309893a24523899422500688b5af6bb698cf249569191",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A135": {
+  "doi": "10.1080/01496395.2018.1463264",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "7b4e5006db57ed3644a9ecfd0372d1a8a6f82ae2dbf1581ba935205a20fe3502",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A247": {
+  "doi": "10.1080/03067319.2019.1704748",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "75833097ce0fa81f5637d8603ad205de415ada63e2542726cffeeb5e154dedc2",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "9cd0ae2607e22e33f81eaa22e50910206c5c6f251432f7a7a7947b7cf5592d3a",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A151": {
+  "doi": "10.1080/03067319.2020.1791328",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "5a9f28466687c8fec2addae8ce0a254349b6e9d0b42d62fe55a46671cf982b7d",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A691": {
+  "doi": "10.1080/03067319.2021.1887859",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "87552a8a503a3c16dd17f4374fbd556cda9a4e3830d2d74ee46739f77a07abcf",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "75b113cf320a2c96ccd37c1cdcc9dfb9d4cd863ef3f302cb606e2e8c9602f60d",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A514": {
+  "doi": "10.1080/03067319.2022.2130060",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "36ca7c740d4a3c81bacd3f433b54d6d6bfcdacf4283144cf65097f6513806ad7",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A663": {
+  "doi": "10.1080/03067319.2023.2217645",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "5c8a5dbf0f991d2d9f29d144d93faf37451106b157c63fd1979e937f2e0b21fd",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A368": {
+  "doi": "10.1080/09593330.2024.2310525",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "d7978ef692c47d2b997067022001701197381900f44e044d459f732dfe76ed34",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "5fec9b0ee92b3ed70554b0a9c66ca948c7029ac8e84a11fd7ae8e049da44b1ac",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A313": {
+  "doi": "10.1080/10934529.2016.1170438",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "2c85b9cee7580234e77a289f8ba0fd9e5ae2da1d44515976b327961759d482a2",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A444": {
+  "doi": "10.2166/wst.2013.731",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "d00aed57a4e92dc352e73a6be52d67bbbf27c9f78d57fded5737450636175e7b",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A599": {
+  "doi": "10.2166/wst.2016.132",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "1e76f01e1ebf8b58df32f915ea9b2456e2ebb17f8f2e2f741957fef9ee6f123d",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A174": {
+  "doi": "10.2166/wst.2017.201",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "e49d1b238cad6e7a09e2a165be9ca84201f23beedfbaa6a65f70413ab5ad15a6",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A637": {
+  "doi": "10.2166/wst.2018.299",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "292b3021e1f32521959bc67db0d85f5b99b3bd7060cc3c52c42f43d95be7326e",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A150": {
+  "doi": "10.2166/wst.2019.111",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "fb2ccd2b625097320092641db425d6b1ed12be2e938956e127e7f3528791bb08",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A085": {
+  "doi": "10.2166/wst.2019.363",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "bd1b89a1adf84fdfa05bd5298ce1853ec7ec5508ea06901e36cb031a5d1228f9",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A690": {
+  "doi": "10.1021/acs.est.0c05836",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "11ff797aefa6585a950c12d7f68445d0382bd65e09c542d37bd6fb7e547a5a51",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "6354b735e9a1c6cd63535bc52f2e7af30c76c4a08608810e1bec31b5ebb5e3cd",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A578": {
+  "doi": "10.1021/acs.est.4c08840",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "6692b80f6bd8dfd0285e96f5dc733615b778b25cfe90e69e21fafdfe1d2f78c1",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "30e373d74cbcd1b68a0f2664edd25e62e036ea1f217606f53859bd4e674d636e",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A477": {
+  "doi": "10.1021/acs.est.5c07324",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "f55420bd353ff4849ae8c72853c84ded25c3ab7c0e498443948bd7cbe216e39b",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "191dd5d6be17495631ef497d8155f817580ba2a2505c265be6ad9b1fad8797b9",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si2",
+    "sha256": "884d3bcc8c4b6feec8b5ac1e865272b64cbf22692b66217a6864535b37c72f85",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A402": {
+  "doi": "10.1021/acs.iecr.3c03847",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "11fb500c31e280480a489fcd7c02bfb1256e0fb7a2402e408a713f42c3adc0f0",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "7a2d3bb5e08b07b3c80eba74ac2747264a6fffde3641cb52b8abc1842dde8750",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A149": {
+  "doi": "10.1021/acs.langmuir.6c01840",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "7bf800413491a5777959aae15240c8a45e3017800b38a4fd56e83903d12c4a27",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "cb663e25c1aacf6f0c4155850e08812ce83c9ef3eeccd6e6d31700c3f80032c7",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A180": {
+  "doi": "10.1002/anie.4329489",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "dc5fe17a8475e483b5b77a96601b11159543a0b462df2e7382772f62dff1898c",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "456419c84eb79698aaf9c86681d209795459413706564e375a5ab58e7cb78741",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A081": {
+  "doi": "10.1002/cem.3434",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "8d15d073fe360c30fc4183f6153eb25af42afdaefb7e9f8f2c84d7b55b981868",
+    "pipeline": "paper-reading/5"
+   },
+   {
+    "label": "si1",
+    "sha256": "286ec42618cee2004ec5511f6f22e7bda0117330a2f8c6e7f488c8024f538878",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A367": {
+  "doi": "10.1002/clen.202100095",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "751db64a34c6d3a8a2e3f2c5835e59bb310b8a2fa2597c0a7661e34cf382a874",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A172": {
+  "doi": "10.2175/106143014X14062131178277",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "7f48492acb0ce8fb2380cf9b76303f50c2361efdbe40b70fae29a53c6ec8218b",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A221": {
+  "doi": "10.1515/cppm-2025-0233",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "674b04f1cd638e0a894799daa297bc900617b1ac37070fb80ef2b85d868a510e",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A709": {
+  "doi": "10.3103/S1063455X20030042",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "a66196d6f2cb796a9b260df16f366fb5714b0e9d6058618b4bfbd44ac14dbf8c",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ },
+ "A652": {
+  "doi": "",
+  "files": [
+   {
+    "label": "main",
+    "sha256": "e5ca98cf495ae97806fd3237d7b3810de0d3a402a5e4e9d473b8f543b7e976ce",
+    "pipeline": "paper-reading/5"
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "A730",
+ "doi": "10.1016/j.envpol.2025.126216",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "73978990f4fd42434568fcab6b073da776e8f29dd272f11d301cbed667046278",
+   "slices_total": 17
+  },
+  {
+   "label": "si1",
+   "sha256": "30319cad793c1066eb9a43f95842619641a0e3cfe81cfce96d836bef3312bac8",
+   "slices_total": 8
+  }
+ ],
+ "paired_sets": []
+}

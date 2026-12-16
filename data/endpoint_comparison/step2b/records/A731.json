@@ -1,0 +1,610 @@
+{
+ "id": "A731",
+ "doi": "10.1016/j.eti.2021.101761",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "5a93024859581ba93f3a857154ea3bda9a0d2ec9d01c48eae806c2fafb5c4066",
+   "slices_total": 13
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Box-Behnken design runs (BBD-RSM), Table 2",
+   "varied": "solution pH (2, 6, 10), irradiation time (60, 90, 120 min), catalyst dose (1, 2, 3 g/L), initial CIP concentration (5, 10, 15 mg/L)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "run 1",
+     "settings": "solution pH 6, irradiation time 60 min, catalyst dose 1 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 43.89,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 38.89,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 2",
+     "settings": "solution pH 10, irradiation time 120 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 38.01,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 33.01,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 3",
+     "settings": "solution pH 6, irradiation time 90 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 80.8,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 75.99,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 4",
+     "settings": "solution pH 6, irradiation time 60 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 15 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 27.56,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 22.56,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 5",
+     "settings": "solution pH 6, irradiation time 90 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 81.6,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 76.6,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 6",
+     "settings": "solution pH 6, irradiation time 90 min, catalyst dose 3 g/L N-doped TiO2-SiO2, initial CIP 5 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 93.23,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 88.23,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 7",
+     "settings": "solution pH 6, irradiation time 90 min, catalyst dose 3 g/L N-doped TiO2-SiO2, initial CIP 15 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 57.23,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 52.23,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 8",
+     "settings": "solution pH 6, irradiation time 120 min, catalyst dose 3 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 79.88,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 60.1,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 9",
+     "settings": "solution pH 2, irradiation time 90 min, catalyst dose 3 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 50.33,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 45.33,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 10",
+     "settings": "solution pH 6, irradiation time 60 min, catalyst dose 3 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 25.15,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 20.15,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 11",
+     "settings": "solution pH 6, irradiation time 90 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 80.89,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 75.89,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 12",
+     "settings": "solution pH 10, irradiation time 90 min, catalyst dose 3 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 36.96,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 35.96,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 13",
+     "settings": "solution pH 10, irradiation time 90 min, catalyst dose 1 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 29.56,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 24.56,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 14",
+     "settings": "solution pH 10, irradiation time 90 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 5 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 61.82,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 45.12,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 15",
+     "settings": "solution pH 6, irradiation time 60 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 5 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 66.06,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 61.06,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 16",
+     "settings": "solution pH 6, irradiation time 90 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 81.15,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 76.15,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 17",
+     "settings": "solution pH 6, irradiation time 120 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 5 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 98.36,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 96.36,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 18",
+     "settings": "solution pH 6, irradiation time 120 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 15 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 69.11,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 64.11,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 19",
+     "settings": "solution pH 2, irradiation time 120 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 57.33,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 52.33,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 20",
+     "settings": "solution pH 2, irradiation time 60 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 19.14,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 15.94,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 21",
+     "settings": "solution pH 2, irradiation time 90 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 15 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 41.56,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 36.56,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 22",
+     "settings": "solution pH 6, irradiation time 90 min, catalyst dose 1 g/L N-doped TiO2-SiO2, initial CIP 15 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 48.99,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 43.99,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 23",
+     "settings": "solution pH 10, irradiation time 90 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 15 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 32.23,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 27.23,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 24",
+     "settings": "solution pH 6, irradiation time 90 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 83.56,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 78.56,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 25",
+     "settings": "solution pH 10, irradiation time 60 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 17.66,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 13.66,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 26",
+     "settings": "solution pH 6, irradiation time 90 min, catalyst dose 1 g/L N-doped TiO2-SiO2, initial CIP 5 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 86.78,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 81.78,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 27",
+     "settings": "solution pH 2, irradiation time 90 min, catalyst dose 2 g/L N-doped TiO2-SiO2, initial CIP 5 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 73.86,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 63.86,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 28",
+     "settings": "solution pH 6, irradiation time 120 min, catalyst dose 1 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 54.86,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 49.86,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 29",
+     "settings": "solution pH 2, irradiation time 90 min, catalyst dose 1 g/L N-doped TiO2-SiO2, initial CIP 10 mg/L; 100 W halogen lamp (400-700 nm), 250 mL slurry reactor",
+     "parent_value": 37.69,
+     "parent_unit": "% CIP degradation efficiency",
+     "carbon_value": 30.69,
+     "carbon_unit": "% TOC removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

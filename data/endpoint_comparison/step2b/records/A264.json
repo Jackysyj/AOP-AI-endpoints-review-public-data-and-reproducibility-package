@@ -1,0 +1,18 @@
+{
+ "id": "A264",
+ "doi": "10.1016/j.jclepro.2021.129934",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "7c96897cad5f12844636be64747bc1e2c1ec17888f0a8db75077c5e3c272830a",
+   "slices_total": 14
+  },
+  {
+   "label": "si1",
+   "sha256": "8bc002d66312ba10a4f07769d090d6730eefa75245a3262c7f5275911a49a86a",
+   "slices_total": 1
+  }
+ ],
+ "paired_sets": []
+}

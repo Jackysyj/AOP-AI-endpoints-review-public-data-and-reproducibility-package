@@ -1,0 +1,18 @@
+{
+ "id": "A338",
+ "doi": "10.1016/j.jhazmat.2026.141618",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "6328dd713d7f66bd7db1b6d4f39dacc58cde693420412ad1cd40d0f421911006",
+   "slices_total": 20
+  },
+  {
+   "label": "si1",
+   "sha256": "a9262ced2a89ec231d33562b266ebbf2441741392561a9c8704e67e23db9baad",
+   "slices_total": 11
+  }
+ ],
+ "paired_sets": []
+}

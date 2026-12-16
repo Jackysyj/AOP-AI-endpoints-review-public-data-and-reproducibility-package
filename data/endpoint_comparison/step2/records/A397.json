@@ -1,0 +1,13 @@
+{
+ "id": "A397",
+ "doi": "10.4491/eer.2019.246",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "8c07dd7cdc037384803c224b081fb900dab28d4132892eeeeb274dae557a5d7c",
+   "slices_total": 11
+  }
+ ],
+ "paired_sets": []
+}

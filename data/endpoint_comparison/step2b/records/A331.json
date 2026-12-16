@@ -1,0 +1,18 @@
+{
+ "id": "A331",
+ "doi": "10.1007/s41742-024-00727-x",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "6e60c63ace9226012a7cc3b5aa1f656544f4347fd42d8828b4f4fe421a164734",
+   "slices_total": 19
+  },
+  {
+   "label": "si1",
+   "sha256": "1957adebbbba579cadc309893a24523899422500688b5af6bb698cf249569191",
+   "slices_total": 1
+  }
+ ],
+ "paired_sets": []
+}

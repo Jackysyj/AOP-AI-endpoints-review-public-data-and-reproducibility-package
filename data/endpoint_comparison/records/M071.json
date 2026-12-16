@@ -1,0 +1,29 @@
+{
+ "id": "M071",
+ "doi": "10.1016/j.jwpe.2024.106910",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "0aa2305e8a37d6fa54ec66b17d5fb108c6261992d64fe3fd687b798f6cc44581",
+   "slices_total": 16
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "RSM-CCD design runs (30 runs), CIP removal and COD removal per run; values not printed in this paper",
+   "varied": "current intensity 5-100 mA (levels 5, 28.75, 52.5, 76.25, 100), operation time 5-25 min (5, 10, 15, 20, 25), initial CIP 10-150 mg/L (10, 45, 80, 115, 150), initial pH 2-7 (2, 3.25, 4.5, 5.75, 7) (Table 1)",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": false,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": []
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+id,n,replicate_groups,replicate_runs,df,parent_best_is_replicate,carbon_best_is_replicate,sd_parent,sd_carbon_pp,state,given_up_pp,state_averaged,given_up_averaged_pp,parent_best_averaged,carbon_best_averaged,same_choice_changed,gap_over_sd,gap_averaged_over_sd,gap_gt_2sd,gap_gt_2.8sd,gap_averaged_gt_2sd,gap_averaged_gt_2.8sd
+M068,100,2,8,6,False,True,2.06,1.606,no,3.0,no,3.0,Part B run 38 (EF),Part B run 57 (EF),False,1.87,1.87,False,False,False,False
+A015,83,1,7,6,False,False,7.278,6.88,yes,0.0,yes,0.0,run 51,run 51,False,0.0,0.0,False,False,False,False
+A354,64,5,20,15,True,False,5.493,3.797,no,9.58,no,11.17,Table S3 row 61 (mean of 4),Table S3 row 41,False,2.52,2.94,True,False,True,True
+M005,50,1,8,7,False,False,1.172,4.867,no,7.6,no,7.6,run 41,run 16; run 34,False,1.56,1.56,False,False,False,False
+A555,31,1,7,6,False,False,0.524,0.533,no,1.88,no,1.88,run 9,run 20,False,3.53,3.53,True,True,True,True
+M081,30,1,6,5,False,False,1.829,1.009,yes,0.0,yes,0.0,Run 17,Run 17,False,0.0,0.0,False,False,False,False
+A668,29,1,5,4,False,False,0.566,0.37,no,9.8,no,9.8,Std 19 (run order 26),Std 6 (run order 16),False,26.48,26.48,True,True,True,True
+A731,29,1,5,4,False,False,1.139,1.108,yes,0.0,yes,0.0,run 17,run 17,False,0.0,0.0,False,False,False,False
+M013,28,1,3,2,False,False,0.001,0.212,yes,0.0,yes,0.0,"experiment 28a (additional experiment, optimal conditions)","experiment 28a (additional experiment, optimal conditions)",False,0.0,0.0,False,False,False,False
+A315,20,1,6,5,False,False,0.571,1.606,yes,0.0,yes,0.0,run 9,run 9,False,0.0,0.0,False,False,False,False
+A405,17,1,4,3,False,False,1.191,0.428,no,4.78,no,4.78,Run 10,Run 11,False,11.17,11.17,True,True,True,True
+A375,12,1,4,3,False,False,1.049,0.64,no,2.47,no,2.47,run 8,run 7,False,3.86,3.86,True,True,True,True

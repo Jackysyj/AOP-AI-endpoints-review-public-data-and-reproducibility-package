@@ -1,0 +1,3491 @@
+{
+ "id": "A417",
+ "doi": "10.1016/j.biombioe.2025.108255",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "7726724532a5f194fdb836c35f9d02d0058c677f2b015182015fce5503935a96",
+   "slices_total": 18
+  },
+  {
+   "label": "si1",
+   "sha256": "cedaa00da2ffe9581b64f41a7f270e3abf8be6f9de649e74c90ee0ea35ee67c4",
+   "slices_total": 2
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Fe2+/PMS, initial pH series (Fig. 1a, Section 3.2.1) [colour vs COD]",
+   "varied": "initial pH 3, 5, 7, 9 (Fe2+ 2 mM, PMS 5 mM, 60 min fixed)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "pH 3",
+     "settings": "pH 3, Fe2+ 2 mM, PMS 5 mM, 60 min",
+     "parent_value": 93.2,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 37.5,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 5",
+     "settings": "pH 5, Fe2+ 2 mM, PMS 5 mM, 60 min",
+     "parent_value": 93.7,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 36.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 7",
+     "settings": "pH 7, Fe2+ 2 mM, PMS 5 mM, 60 min",
+     "parent_value": 93.7,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 35.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 9",
+     "settings": "pH 9, Fe2+ 2 mM, PMS 5 mM, 60 min",
+     "parent_value": 95.7,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 37.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS, initial pH series (Fig. 1a, Section 3.2.1) [colour vs TOC]",
+   "varied": "initial pH 3, 5, 7, 9 (Fe2+ 2 mM, PMS 5 mM, 60 min fixed)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "pH 3",
+     "settings": "pH 3, Fe2+ 2 mM, PMS 5 mM, 60 min",
+     "parent_value": 93.2,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 28,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 5",
+     "settings": "pH 5, Fe2+ 2 mM, PMS 5 mM, 60 min",
+     "parent_value": 93.7,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 29.4,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 7",
+     "settings": "pH 7, Fe2+ 2 mM, PMS 5 mM, 60 min",
+     "parent_value": 93.7,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 27.7,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 9",
+     "settings": "pH 9, Fe2+ 2 mM, PMS 5 mM, 60 min",
+     "parent_value": 95.7,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 27.8,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.18]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS, reaction time series (Fig. 1b, Section 3.2.2); reaction time as run factor (reader's judgement, see notes) [colour vs COD]",
+   "varied": "reaction time 10, 30, 60, 120, 180 min (pH 7, Fe2+ 2 mM, PMS 5 mM fixed)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "10 min",
+     "settings": "pH 7, Fe2+ 2 mM, PMS 5 mM, 10 min",
+     "parent_value": 92.1,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 29.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "30 min",
+     "settings": "pH 7, Fe2+ 2 mM, PMS 5 mM, 30 min",
+     "parent_value": 93.0,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 38.1,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "60 min",
+     "settings": "pH 7, Fe2+ 2 mM, PMS 5 mM, 60 min",
+     "parent_value": 95.3,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 40,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "120 min",
+     "settings": "pH 7, Fe2+ 2 mM, PMS 5 mM, 120 min",
+     "parent_value": 94.9,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 41.6,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "180 min",
+     "settings": "pH 7, Fe2+ 2 mM, PMS 5 mM, 180 min",
+     "parent_value": 93.9,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 35.6,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.11]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS, reaction time series (Fig. 1b, Section 3.2.2); reaction time as run factor (reader's judgement, see notes) [colour vs TOC]",
+   "varied": "reaction time 10, 30, 60, 120, 180 min (pH 7, Fe2+ 2 mM, PMS 5 mM fixed)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "10 min",
+     "settings": "pH 7, Fe2+ 2 mM, PMS 5 mM, 10 min",
+     "parent_value": 92.1,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 28.2,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "30 min",
+     "settings": "pH 7, Fe2+ 2 mM, PMS 5 mM, 30 min",
+     "parent_value": 93.0,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 31.8,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "60 min",
+     "settings": "pH 7, Fe2+ 2 mM, PMS 5 mM, 60 min",
+     "parent_value": 95.3,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 32,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "120 min",
+     "settings": "pH 7, Fe2+ 2 mM, PMS 5 mM, 120 min",
+     "parent_value": 94.9,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 29.3,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "180 min",
+     "settings": "pH 7, Fe2+ 2 mM, PMS 5 mM, 180 min",
+     "parent_value": 93.9,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 27.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.11]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS, Fe2+ concentration series (Fig. 1c, Section 3.2.3) [colour vs COD]",
+   "varied": "Fe2+ 2, 3, 4 mM (pH 7, PMS 5 mM, 30 min fixed)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "Fe2+ 2 mM",
+     "settings": "Fe2+ 2 mM, PMS 5 mM, pH 7, 30 min",
+     "parent_value": 94.5,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 32.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fe2+ 3 mM",
+     "settings": "Fe2+ 3 mM, PMS 5 mM, pH 7, 30 min",
+     "parent_value": 93.7,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 37.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe2+ 4 mM",
+     "settings": "Fe2+ 4 mM, PMS 5 mM, pH 7, 30 min",
+     "parent_value": 93.3,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 39.1,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS, Fe2+ concentration series (Fig. 1c, Section 3.2.3) [colour vs TOC]",
+   "varied": "Fe2+ 2, 3, 4 mM (pH 7, PMS 5 mM, 30 min fixed)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Fe2+ 2 mM",
+     "settings": "Fe2+ 2 mM, PMS 5 mM, pH 7, 30 min",
+     "parent_value": 94.5,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 25.1,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fe2+ 3 mM",
+     "settings": "Fe2+ 3 mM, PMS 5 mM, pH 7, 30 min",
+     "parent_value": 93.7,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 27.0,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Fe2+ 4 mM",
+     "settings": "Fe2+ 4 mM, PMS 5 mM, pH 7, 30 min",
+     "parent_value": 93.3,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 31,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS, PMS concentration series (Fig. 1d, Section 3.2.4) [colour vs COD]",
+   "varied": "PMS 5, 10, 15 mM (pH 7, Fe2+ 4 mM, 30 min fixed)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "PMS 5 mM",
+     "settings": "PMS 5 mM, Fe2+ 4 mM, pH 7, 30 min",
+     "parent_value": 93.3,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 35.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "PMS 10 mM",
+     "settings": "PMS 10 mM, Fe2+ 4 mM, pH 7, 30 min",
+     "parent_value": 97.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 36.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.6]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.6]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PMS 15 mM",
+     "settings": "PMS 15 mM, Fe2+ 4 mM, pH 7, 30 min",
+     "parent_value": 95.26,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 35.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.6]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.6]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS, PMS concentration series (Fig. 1d, Section 3.2.4) [colour vs TOC]",
+   "varied": "PMS 5, 10, 15 mM (pH 7, Fe2+ 4 mM, 30 min fixed)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "PMS 5 mM",
+     "settings": "PMS 5 mM, Fe2+ 4 mM, pH 7, 30 min",
+     "parent_value": 93.3,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 22.9,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "PMS 10 mM",
+     "settings": "PMS 10 mM, Fe2+ 4 mM, pH 7, 30 min",
+     "parent_value": 97.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 26.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.6]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.6]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PMS 15 mM",
+     "settings": "PMS 15 mM, Fe2+ 4 mM, pH 7, 30 min",
+     "parent_value": 95.26,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 24.67,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.6]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.6]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS/AC, initial pH series x carbon type CAC/RAC (Fig. 2a/2b, Section 3.3.1) [colour vs COD]",
+   "varied": "initial pH 3, 5, 7, 9 for each carbon (CAC, RAC); Fe2+ 2 mM, PMS 5 mM, AC 2 g/L, 10 min fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "CAC pH 3",
+     "settings": "Fe2+/PMS/CAC, pH 3, Fe2+ 2 mM, PMS 5 mM, CAC 2 g/L, 10 min",
+     "parent_value": 92.4,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 83.8,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC pH 5",
+     "settings": "Fe2+/PMS/CAC, pH 5, same",
+     "parent_value": 96.8,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 82.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC pH 7",
+     "settings": "Fe2+/PMS/CAC, pH 7, same",
+     "parent_value": 98.7,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 86.1,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC pH 9",
+     "settings": "Fe2+/PMS/CAC, pH 9, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 86.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC pH 3",
+     "settings": "Fe2+/PMS/RAC, pH 3, Fe2+ 2 mM, PMS 5 mM, RAC 2 g/L, 10 min",
+     "parent_value": 94.4,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 86.2,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC pH 5",
+     "settings": "Fe2+/PMS/RAC, pH 5, same",
+     "parent_value": 95.0,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 85.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC pH 7",
+     "settings": "Fe2+/PMS/RAC, pH 7, same",
+     "parent_value": 96.8,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 83.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC pH 9",
+     "settings": "Fe2+/PMS/RAC, pH 9, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 88.5,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS/AC, initial pH series x carbon type CAC/RAC (Fig. 2a/2b, Section 3.3.1) [colour vs TOC]",
+   "varied": "initial pH 3, 5, 7, 9 for each carbon (CAC, RAC); Fe2+ 2 mM, PMS 5 mM, AC 2 g/L, 10 min fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "CAC pH 3",
+     "settings": "Fe2+/PMS/CAC, pH 3, Fe2+ 2 mM, PMS 5 mM, CAC 2 g/L, 10 min",
+     "parent_value": 92.4,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 81.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC pH 5",
+     "settings": "Fe2+/PMS/CAC, pH 5, same",
+     "parent_value": 96.8,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 75.6,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC pH 7",
+     "settings": "Fe2+/PMS/CAC, pH 7, same",
+     "parent_value": 98.7,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 79.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC pH 9",
+     "settings": "Fe2+/PMS/CAC, pH 9, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 71.4,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC pH 3",
+     "settings": "Fe2+/PMS/RAC, pH 3, Fe2+ 2 mM, PMS 5 mM, RAC 2 g/L, 10 min",
+     "parent_value": 94.4,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 71.2,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC pH 5",
+     "settings": "Fe2+/PMS/RAC, pH 5, same",
+     "parent_value": 95.0,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 72.9,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC pH 7",
+     "settings": "Fe2+/PMS/RAC, pH 7, same",
+     "parent_value": 96.8,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 74.7,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC pH 9",
+     "settings": "Fe2+/PMS/RAC, pH 9, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 73.9,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.16]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS/AC, reaction time series x carbon type CAC/RAC (Fig. 3a/3b, Section 3.3.2); reaction time as run factor (reader's judgement, see notes) [colour vs COD]",
+   "varied": "reaction time 10, 30, 60, 120, 180 min for each carbon (CAC, RAC); Fe2+ 2 mM, PMS 5 mM, AC 2 g/L, pH 7 fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "CAC 10 min",
+     "settings": "Fe2+/PMS/CAC, 10 min, Fe2+ 2 mM, PMS 5 mM, CAC 2 g/L, pH 7",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 89.6,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.18]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC 30 min",
+     "settings": "Fe2+/PMS/CAC, 30 min, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 87.1,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 60 min",
+     "settings": "Fe2+/PMS/CAC, 60 min, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 91.6,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 120 min",
+     "settings": "Fe2+/PMS/CAC, 120 min, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 90.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 180 min",
+     "settings": "Fe2+/PMS/CAC, 180 min, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 93,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.18]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 10 min",
+     "settings": "Fe2+/PMS/RAC, 10 min, Fe2+ 2 mM, PMS 5 mM, RAC 2 g/L, pH 7",
+     "parent_value": 98.1,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 84.2,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 30 min",
+     "settings": "Fe2+/PMS/RAC, 30 min, same",
+     "parent_value": 98.2,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 84.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 60 min",
+     "settings": "Fe2+/PMS/RAC, 60 min, same",
+     "parent_value": 97.3,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 91.2,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 120 min",
+     "settings": "Fe2+/PMS/RAC, 120 min, same",
+     "parent_value": 96.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 89.8,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 180 min",
+     "settings": "Fe2+/PMS/RAC, 180 min, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 88,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS/AC, reaction time series x carbon type CAC/RAC (Fig. 3a/3b, Section 3.3.2); reaction time as run factor (reader's judgement, see notes) [colour vs TOC]",
+   "varied": "reaction time 10, 30, 60, 120, 180 min for each carbon (CAC, RAC); Fe2+ 2 mM, PMS 5 mM, AC 2 g/L, pH 7 fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "CAC 10 min",
+     "settings": "Fe2+/PMS/CAC, 10 min, Fe2+ 2 mM, PMS 5 mM, CAC 2 g/L, pH 7",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 81.8,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC 30 min",
+     "settings": "Fe2+/PMS/CAC, 30 min, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 86.0,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 60 min",
+     "settings": "Fe2+/PMS/CAC, 60 min, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 84.2,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 120 min",
+     "settings": "Fe2+/PMS/CAC, 120 min, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 87.3,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 180 min",
+     "settings": "Fe2+/PMS/CAC, 180 min, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 85.0,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.18]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 10 min",
+     "settings": "Fe2+/PMS/RAC, 10 min, Fe2+ 2 mM, PMS 5 mM, RAC 2 g/L, pH 7",
+     "parent_value": 98.1,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 82.6,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 30 min",
+     "settings": "Fe2+/PMS/RAC, 30 min, same",
+     "parent_value": 98.2,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 85.1,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 60 min",
+     "settings": "Fe2+/PMS/RAC, 60 min, same",
+     "parent_value": 97.3,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 87.8,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 120 min",
+     "settings": "Fe2+/PMS/RAC, 120 min, same",
+     "parent_value": 96.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 84.2,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.4]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 180 min",
+     "settings": "Fe2+/PMS/RAC, 180 min, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 85.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS/AC, PMS dose series x carbon type CAC/RAC (Fig. 4a/4b, Section 3.3.3) [colour vs COD]",
+   "varied": "PMS 1, 2.5, 5, 10, 15 mM for each carbon (CAC, RAC); Fe2+ 2 mM, AC 2 g/L, pH 7, 10 min fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "CAC PMS 1 mM",
+     "settings": "Fe2+/PMS/CAC, PMS 1 mM, Fe2+ 2 mM, CAC 2 g/L, pH 7, 10 min",
+     "parent_value": 83.4,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 83.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC PMS 2.5 mM",
+     "settings": "Fe2+/PMS/CAC, PMS 2.5 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 91.1,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC PMS 5 mM",
+     "settings": "Fe2+/PMS/CAC, PMS 5 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 92.9,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC PMS 10 mM",
+     "settings": "Fe2+/PMS/CAC, PMS 10 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 82.5,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC PMS 15 mM",
+     "settings": "Fe2+/PMS/CAC, PMS 15 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 73.1,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC PMS 1 mM",
+     "settings": "Fe2+/PMS/RAC, PMS 1 mM, Fe2+ 2 mM, RAC 2 g/L, pH 7, 10 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 85.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC PMS 2.5 mM",
+     "settings": "Fe2+/PMS/RAC, PMS 2.5 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 86.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC PMS 5 mM",
+     "settings": "Fe2+/PMS/RAC, PMS 5 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 92.9,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC PMS 10 mM",
+     "settings": "Fe2+/PMS/RAC, PMS 10 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 83.8,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC PMS 15 mM",
+     "settings": "Fe2+/PMS/RAC, PMS 15 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 72.8,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS/AC, PMS dose series x carbon type CAC/RAC (Fig. 4a/4b, Section 3.3.3) [colour vs TOC]",
+   "varied": "PMS 1, 2.5, 5, 10, 15 mM for each carbon (CAC, RAC); Fe2+ 2 mM, AC 2 g/L, pH 7, 10 min fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "CAC PMS 1 mM",
+     "settings": "Fe2+/PMS/CAC, PMS 1 mM, Fe2+ 2 mM, CAC 2 g/L, pH 7, 10 min",
+     "parent_value": 83.4,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 83.8,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC PMS 2.5 mM",
+     "settings": "Fe2+/PMS/CAC, PMS 2.5 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 85,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC PMS 5 mM",
+     "settings": "Fe2+/PMS/CAC, PMS 5 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 88.2,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC PMS 10 mM",
+     "settings": "Fe2+/PMS/CAC, PMS 10 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 77.4,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC PMS 15 mM",
+     "settings": "Fe2+/PMS/CAC, PMS 15 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 71.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC PMS 1 mM",
+     "settings": "Fe2+/PMS/RAC, PMS 1 mM, Fe2+ 2 mM, RAC 2 g/L, pH 7, 10 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 82,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC PMS 2.5 mM",
+     "settings": "Fe2+/PMS/RAC, PMS 2.5 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 84.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC PMS 5 mM",
+     "settings": "Fe2+/PMS/RAC, PMS 5 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 84.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC PMS 10 mM",
+     "settings": "Fe2+/PMS/RAC, PMS 10 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 80.8,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC PMS 15 mM",
+     "settings": "Fe2+/PMS/RAC, PMS 15 mM, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 75.3,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS/AC, carbon dose series x carbon type CAC/RAC (Fig. 5a/5b, Section 3.3.4) [colour vs COD]",
+   "varied": "AC dose 0.25, 0.5, 1.0, 2.0 g/L for each carbon (CAC, RAC); Fe2+ 2 mM, PMS 5 mM, pH 7, 10 min fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "CAC 0.25 g/L",
+     "settings": "Fe2+/PMS/CAC, CAC 0.25 g/L, Fe2+ 2 mM, PMS 5 mM, pH 7, 10 min",
+     "parent_value": 95.0,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 60.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC 0.5 g/L",
+     "settings": "Fe2+/PMS/CAC, CAC 0.5 g/L, same",
+     "parent_value": 96.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 64.3,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 1.0 g/L",
+     "settings": "Fe2+/PMS/CAC, CAC 1.0 g/L, same",
+     "parent_value": 96.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 80.1,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 2.0 g/L",
+     "settings": "Fe2+/PMS/CAC, CAC 2 g/L, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 82.3,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 0.25 g/L",
+     "settings": "Fe2+/PMS/RAC, RAC 0.25 g/L, Fe2+ 2 mM, PMS 5 mM, pH 7, 10 min",
+     "parent_value": 97.1,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 55.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 0.5 g/L",
+     "settings": "Fe2+/PMS/RAC, RAC 0.5 g/L, same",
+     "parent_value": 92.5,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 68.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 1.0 g/L",
+     "settings": "Fe2+/PMS/RAC, RAC 1.0 g/L, same",
+     "parent_value": 96.1,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 71.9,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 2.0 g/L",
+     "settings": "Fe2+/PMS/RAC, RAC 2 g/L, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 78.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fe2+/PMS/AC, carbon dose series x carbon type CAC/RAC (Fig. 5a/5b, Section 3.3.4) [colour vs TOC]",
+   "varied": "AC dose 0.25, 0.5, 1.0, 2.0 g/L for each carbon (CAC, RAC); Fe2+ 2 mM, PMS 5 mM, pH 7, 10 min fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "CAC 0.25 g/L",
+     "settings": "Fe2+/PMS/CAC, CAC 0.25 g/L, Fe2+ 2 mM, PMS 5 mM, pH 7, 10 min",
+     "parent_value": 95.0,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 60.8,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC 0.5 g/L",
+     "settings": "Fe2+/PMS/CAC, CAC 0.5 g/L, same",
+     "parent_value": 96.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 68.8,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 1.0 g/L",
+     "settings": "Fe2+/PMS/CAC, CAC 1.0 g/L, same",
+     "parent_value": 96.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 83.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 2.0 g/L",
+     "settings": "Fe2+/PMS/CAC, CAC 2 g/L, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 84.2,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 0.25 g/L",
+     "settings": "Fe2+/PMS/RAC, RAC 0.25 g/L, Fe2+ 2 mM, PMS 5 mM, pH 7, 10 min",
+     "parent_value": 97.1,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 65.1,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 0.5 g/L",
+     "settings": "Fe2+/PMS/RAC, RAC 0.5 g/L, same",
+     "parent_value": 92.5,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 72.8,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 1.0 g/L",
+     "settings": "Fe2+/PMS/RAC, RAC 1.0 g/L, same",
+     "parent_value": 96.1,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 71.0,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.11]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 2.0 g/L",
+     "settings": "Fe2+/PMS/RAC, RAC 2 g/L, same",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 82.7,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p8.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Adsorption only (activated carbon, no oxidant stated), carbon dose series x CAC/RAC (Fig. 6a/6b, Section 3.4.1) [colour vs COD]",
+   "varied": "AC dose for each carbon (CAC, RAC), pH 7, 120 min; Fig. 6 axis shows 0.25, 0.5, 1.0, 2.0 g/L while the text gives 0.5 to 3 g/L",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "CAC lowest dose (Fig. 6: 0.25 g/L; text: 0.5 g/L)",
+     "settings": "CAC alone, pH 7, 120 min, lowest dose",
+     "parent_value": 62.2,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 30.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC 0.5 g/L (Fig. 6)",
+     "settings": "CAC alone, pH 7, 120 min, 0.5 g/L per Fig. 6a axis",
+     "parent_value": 75.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 55.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 1.0 g/L (Fig. 6)",
+     "settings": "CAC alone, pH 7, 120 min, 1.0 g/L per Fig. 6a axis",
+     "parent_value": 88.0,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 71.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC highest dose (Fig. 6: 2.0 g/L; text: 3 g/L)",
+     "settings": "CAC alone, pH 7, 120 min, highest dose",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 77.3,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC lowest dose (Fig. 6: 0.25 g/L)",
+     "settings": "RAC alone, pH 7, 120 min, lowest dose",
+     "parent_value": 62.9,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 24.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 0.5 g/L (Fig. 6)",
+     "settings": "RAC alone, pH 7, 120 min, 0.5 g/L per Fig. 6b axis",
+     "parent_value": 82.1,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 49.5,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 1.0 g/L (Fig. 6)",
+     "settings": "RAC alone, pH 7, 120 min, 1.0 g/L per Fig. 6b axis",
+     "parent_value": 93.4,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 63.8,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC highest dose (Fig. 6: 2.0 g/L; text: 3 g/L)",
+     "settings": "RAC alone, pH 7, 120 min, highest dose",
+     "parent_value": 97.94,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 76.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Adsorption only (activated carbon, no oxidant stated), carbon dose series x CAC/RAC (Fig. 6a/6b, Section 3.4.1) [colour vs TOC]",
+   "varied": "AC dose for each carbon (CAC, RAC), pH 7, 120 min; Fig. 6 axis shows 0.25, 0.5, 1.0, 2.0 g/L while the text gives 0.5 to 3 g/L",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "CAC lowest dose (Fig. 6: 0.25 g/L; text: 0.5 g/L)",
+     "settings": "CAC alone, pH 7, 120 min, lowest dose",
+     "parent_value": 62.2,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 46,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC 0.5 g/L (Fig. 6)",
+     "settings": "CAC alone, pH 7, 120 min, 0.5 g/L per Fig. 6a axis",
+     "parent_value": 75.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 60.2,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 1.0 g/L (Fig. 6)",
+     "settings": "CAC alone, pH 7, 120 min, 1.0 g/L per Fig. 6a axis",
+     "parent_value": 88.0,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 73.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC highest dose (Fig. 6: 2.0 g/L; text: 3 g/L)",
+     "settings": "CAC alone, pH 7, 120 min, highest dose",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 78.2,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC lowest dose (Fig. 6: 0.25 g/L)",
+     "settings": "RAC alone, pH 7, 120 min, lowest dose",
+     "parent_value": 62.9,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 37.7,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 0.5 g/L (Fig. 6)",
+     "settings": "RAC alone, pH 7, 120 min, 0.5 g/L per Fig. 6b axis",
+     "parent_value": 82.1,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 50.9,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 1.0 g/L (Fig. 6)",
+     "settings": "RAC alone, pH 7, 120 min, 1.0 g/L per Fig. 6b axis",
+     "parent_value": 93.4,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 67.0,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC highest dose (Fig. 6: 2.0 g/L; text: 3 g/L)",
+     "settings": "RAC alone, pH 7, 120 min, highest dose",
+     "parent_value": 97.94,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 75.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Adsorption only (activated carbon, no oxidant stated), contact time series x CAC/RAC (Fig. 7a/7b, Section 3.4.2); contact time as run factor (reader's judgement, see notes) [colour vs COD]",
+   "varied": "contact time 10, 30, 60, 120, 180 min for each carbon (CAC, RAC); pH 7, AC 2 g/L",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "CAC 10 min",
+     "settings": "CAC alone 2 g/L, pH 7, 10 min",
+     "parent_value": 79.0,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 57.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC 30 min",
+     "settings": "CAC alone 2 g/L, pH 7, 30 min",
+     "parent_value": 82.4,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 62.8,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 60 min",
+     "settings": "CAC alone 2 g/L, pH 7, 60 min",
+     "parent_value": 85.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 63.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 120 min",
+     "settings": "CAC alone 2 g/L, pH 7, 120 min",
+     "parent_value": 89.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 75.2,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 180 min",
+     "settings": "CAC alone 2 g/L, pH 7, 180 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 78.9,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 10 min",
+     "settings": "RAC alone 2 g/L, pH 7, 10 min",
+     "parent_value": 88.9,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 48.3,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 30 min",
+     "settings": "RAC alone 2 g/L, pH 7, 30 min",
+     "parent_value": 90.0,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 50.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 60 min",
+     "settings": "RAC alone 2 g/L, pH 7, 60 min",
+     "parent_value": 90.5,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 50.0,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 120 min",
+     "settings": "RAC alone 2 g/L, pH 7, 120 min",
+     "parent_value": 95.5,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 60.2,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 180 min",
+     "settings": "RAC alone 2 g/L, pH 7, 180 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 78.7,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Adsorption only (activated carbon, no oxidant stated), contact time series x CAC/RAC (Fig. 7a/7b, Section 3.4.2); contact time as run factor (reader's judgement, see notes) [colour vs TOC]",
+   "varied": "contact time 10, 30, 60, 120, 180 min for each carbon (CAC, RAC); pH 7, AC 2 g/L",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "CAC 10 min",
+     "settings": "CAC alone 2 g/L, pH 7, 10 min",
+     "parent_value": 79.0,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 65.8,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC 30 min",
+     "settings": "CAC alone 2 g/L, pH 7, 30 min",
+     "parent_value": 82.4,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 64.6,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 60 min",
+     "settings": "CAC alone 2 g/L, pH 7, 60 min",
+     "parent_value": 85.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 70.4,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 120 min",
+     "settings": "CAC alone 2 g/L, pH 7, 120 min",
+     "parent_value": 89.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 71.1,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CAC 180 min",
+     "settings": "CAC alone 2 g/L, pH 7, 180 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 77.2,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 10 min",
+     "settings": "RAC alone 2 g/L, pH 7, 10 min",
+     "parent_value": 88.9,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 56.3,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC 30 min",
+     "settings": "RAC alone 2 g/L, pH 7, 30 min",
+     "parent_value": 90.0,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 61.1,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 60 min",
+     "settings": "RAC alone 2 g/L, pH 7, 60 min",
+     "parent_value": 90.5,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 65.2,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 120 min",
+     "settings": "RAC alone 2 g/L, pH 7, 120 min",
+     "parent_value": 95.5,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 67.2,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "RAC 180 min",
+     "settings": "RAC alone 2 g/L, pH 7, 180 min",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 68,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Comparison of processes: PMS, Fe2+, PMS/Fe2+, CAC, RAC, CAC/PMS, RAC/PMS, Fe2+/CAC/PMS, Fe2+/RAC/PMS (Fig. 8, Section 3.5) [colour vs COD]",
+   "varied": "oxidant/catalyst/adsorbent system (9 systems)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "PMS alone",
+     "settings": "PMS alone; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 65,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 10.1,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fe2+ alone",
+     "settings": "Fe2+ alone; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 68.5,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 26.8,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PMS/Fe2+",
+     "settings": "PMS/Fe2+; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 92.1,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 29.4,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC alone",
+     "settings": "CAC alone (adsorption); pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 71.7,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 60.3,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC alone",
+     "settings": "RAC alone (adsorption); pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 75.4,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 42.9,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC/PMS",
+     "settings": "CAC/PMS; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 82.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 55.8,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC/PMS",
+     "settings": "RAC/PMS; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 81.2,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 52.3,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fe2+/PMS/CAC",
+     "settings": "Fe2+/PMS/CAC; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 90.2,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fe2+/PMS/RAC",
+     "settings": "Fe2+/PMS/RAC; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 90.2,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Comparison of processes: PMS, Fe2+, PMS/Fe2+, CAC, RAC, CAC/PMS, RAC/PMS, Fe2+/CAC/PMS, Fe2+/RAC/PMS (Fig. 8, Section 3.5) [colour vs TOC]",
+   "varied": "oxidant/catalyst/adsorbent system (9 systems)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "PMS alone",
+     "settings": "PMS alone; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 65,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 17.8,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fe2+ alone",
+     "settings": "Fe2+ alone; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 68.5,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 40.1,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "PMS/Fe2+",
+     "settings": "PMS/Fe2+; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 92.1,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 28.2,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC alone",
+     "settings": "CAC alone (adsorption); pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 71.7,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 56,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC alone",
+     "settings": "RAC alone (adsorption); pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 75.4,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 52.9,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "CAC/PMS",
+     "settings": "CAC/PMS; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 82.6,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 61.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RAC/PMS",
+     "settings": "RAC/PMS; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 81.2,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 59.4,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fe2+/PMS/CAC",
+     "settings": "Fe2+/PMS/CAC; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 84.5,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Fe2+/PMS/RAC",
+     "settings": "Fe2+/PMS/RAC; pH, reagent doses and time for Fig. 8 not stated in Section 3.5",
+     "parent_value": 100,
+     "parent_unit": "% colour removal (Pt-Co)",
+     "carbon_value": 83,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p10.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

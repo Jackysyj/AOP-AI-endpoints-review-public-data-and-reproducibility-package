@@ -1,0 +1,5 @@
+sample (eligible): 41/93
+uncertain stratum (eligible, settled): 0/2
+census stratum: 29/45
+the 53: 32/52
+O1 agrees with the coded tables' wet_check_any for every sampled study: True

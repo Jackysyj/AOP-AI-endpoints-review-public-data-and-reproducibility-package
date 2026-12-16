@@ -1,0 +1,18 @@
+{
+ "id": "A402",
+ "doi": "10.1021/acs.iecr.3c03847",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "11fb500c31e280480a489fcd7c02bfb1256e0fb7a2402e408a713f42c3adc0f0",
+   "slices_total": 11
+  },
+  {
+   "label": "si1",
+   "sha256": "7a2d3bb5e08b07b3c80eba74ac2747264a6fffde3641cb52b8abc1842dde8750",
+   "slices_total": 6
+  }
+ ],
+ "paired_sets": []
+}

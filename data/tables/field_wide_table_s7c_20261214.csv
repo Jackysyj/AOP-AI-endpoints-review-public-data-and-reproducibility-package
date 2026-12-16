@@ -1,0 +1,22 @@
+id,domain,domain_zh,field,field_zh,pct,ci_low,ci_high,boot_low,boot_high,bound_low,bound_high,frame_pct,frame_ci_low,frame_ci_high,census_k,census_n,sample_k,sample_n
+A1_ep_target_loss,All eligible,全部符合条件,"Models a target loss (parent compound, color, or rate constant)",建模目标物消失（母体化合物、颜色或速率常数）,82.9,75.8,88.2,76.3,88.9,77.0,83.8,83.2,75.6,88.8,35,45,79,95
+A1_ep_tocod_bulk,All eligible,全部符合条件,Models TOC or COD,建模 TOC 或 COD,12.7,7.9,19.9,7.1,19.0,12.1,18.9,12.7,7.6,20.4,6,45,12,95
+A1_ep_target_and_tocod,All eligible,全部符合条件,Models both a target loss and TOC or COD,同时建模目标物消失和 TOC 或 COD,5.0,2.3,10.9,1.2,9.1,4.8,11.7,5.4,2.4,11.6,0,45,5,95
+A1_ep_other_only,All eligible,全部符合条件,Models neither (another quantity only),两者都不建模（只建模其他量）,9.4,5.6,15.4,4.6,14.5,9.0,15.8,9.5,5.5,15.9,4,45,9,95
+A2_val_random_cv_only,All eligible,全部符合条件,Random split or cross-validation only,只用随机划分或交叉验证,83.4,75.9,89.0,76.2,89.5,77.5,84.3,84.1,75.9,89.9,33,45,80,95
+A2_val_status_ambiguous,All eligible,全部符合条件,"Split stated without how it was drawn, or conflicting statements",说明了划分但没说怎样划分，或说法矛盾,25.3,18.6,33.4,17.8,32.9,23.6,30.4,25.1,18.0,33.7,13,45,24,95
+A2_val_grouped,All eligible,全部符合条件,Grouped split,分组划分,5.7,2.8,11.2,1.7,10.3,5.3,12.1,5.3,2.4,11.5,5,45,5,95
+A2_val_external,All eligible,全部符合条件,External data,外部数据,8.2,4.8,13.8,3.7,13.0,8.1,14.9,7.9,4.3,14.0,6,45,8,95
+A2_val_grouped_or_external,All eligible,全部符合条件,Grouped split or external data,分组划分或外部数据,11.0,6.7,17.4,6.1,16.8,10.5,17.3,10.2,5.9,17.2,10,45,10,95
+A2_val_none_of_three,All eligible,全部符合条件,"No random split, cross-validation, grouped split, or external data",随机划分、交叉验证、分组划分和外部数据都没有,5.6,2.6,11.6,1.5,10.2,5.3,12.1,5.7,2.5,12.2,2,45,5,95
+A3_wet_any,All eligible,全部符合条件,Any wet check,任一湿实验检验,43.5,35.1,52.2,35.0,52.4,41.3,48.1,42.1,33.3,51.5,29,45,41,95
+A3_wet_at_model_choice,All eligible,全部符合条件,Wet check at a condition or material chosen by the model,在模型所选的条件或材料下的湿实验检验,32.3,24.7,41.1,24.4,40.7,30.7,37.5,31.0,23.0,40.3,24,45,30,95
+A3_wet_prospective,All eligible,全部符合条件,"Prospective wet check (new conditions, new material, real water, or another laboratory's data or a larger scale)",前瞻性湿实验检验（新条件、新材料、实际水体，或另一实验室或更大规模的数据）,22.1,16.1,29.5,15.4,29.0,21.2,28.0,21.1,14.8,29.0,17,45,21,95
+A3_wet_optimum_only,All eligible,全部符合条件,Only a run at the model-selected optimum,只在模型选出的最优条件下重跑,21.4,15.0,29.5,14.3,28.9,20.1,26.9,21.0,14.4,29.7,12,45,20,95
+A5_claim_practical_application,All eligible,全部符合条件,Claim: practical application (abstract or conclusions),说法：实际应用（摘要或结论中明说）,49.9,41.6,58.2,41.7,58.6,47.2,54.0,48.7,39.9,57.5,31,45,47,95
+A5_claim_environmentally_friendly,All eligible,全部符合条件,Claim: green or sustainable (abstract or conclusions),说法：绿色或可持续（摘要或结论中明说）,24.8,18.3,32.7,17.6,32.8,23.5,30.3,24.6,17.7,33.0,13,45,24,95
+A5_claim_safe_or_detoxified,All eligible,全部符合条件,Claim: safe or detoxified (abstract or conclusions),说法：安全或已解毒（摘要或结论中明说）,11.7,7.1,18.7,6.0,17.4,11.1,17.9,11.6,6.7,19.2,6,45,11,95
+A5_claim_any,All eligible,全部符合条件,Any of the three claims (abstract or conclusions),三类说法中任一（摘要或结论中明说）,59.5,51.2,67.3,51.4,68.2,56.3,63.1,58.4,49.5,66.7,35,45,56,95
+A5_practical_application_six_eq_0,Claim: practical application,说法：实际应用,None of the six,六项都没有,39.8,29.0,51.7,27.5,52.0,34.7,47.3,38.2,26.6,51.2,18,31,18,47
+A5_environmentally_friendly_six_eq_0,Claim: green or sustainable,说法：绿色或可持续,None of the six,六项都没有,34.4,20.3,51.9,17.7,53.3,26.6,49.1,33.0,18.2,52.0,7,13,8,24
+A5_safe_bioassay,Claim: safe or detoxified,说法：安全或已解毒,Toxicity bioassay,毒性生物测试,68.9,43.5,86.4,42.3,93.0,43.4,81.3,71.5,43.6,89.1,2,6,8,11

@@ -1,0 +1,29 @@
+name,value,definition
+env_n_coded,52,studies with round-2 records
+env_byproducts,0,any by-product measured (H1)
+env_halide_present,27,halide present in a test water (H2)
+env_halide_no_byproduct,27,"halide present, no by-product measured"
+env_residual_oxidant_measured,3,"residual oxidant measured in treated samples (H3, rule 2)"
+env_oxidant_added,37,"studies with an added oxidant (H4 printed, range, or ambiguous, or ozone fed as a gas)"
+env_energy_metric,9,energy or cost metric reported (H5)
+env_solid,41,studies with a solid catalyst or electrode material (H6 applicable)
+env_leaching,5,"of these, leaching measured"
+env_leaching_limit,4,leaching compared with a limit
+env_tox_any,5,any toxicity test or prediction (H7)
+env_tox_bioassay,3,"bioassay of treated water or products (H7, rule 3)"
+env_tox_insilico_only,1,toxicity predicted in silico only
+env_products_any,9,products identified by measurement (H8)
+env_products_confirmed,3,products confirmed with standards or quantified
+env_matrix_any,12,any matrix constituent tested (H9)
+env_claim_practical,38,claims practical application (H12)
+env_claim_green,14,claims environmentally friendly or sustainable
+env_claim_safe,6,"claims safe, less toxic or detoxified"
+env_claim_safe_with_bioassay,2,safety claims with a bioassay of treated water or products
+env_claim_practical_realwater,9,practical claims with any real water
+env_claim_green_energy,1,green claims with an energy or cost metric
+env_treat_none_of_six,26,treatment-performance claimants with none of six environmental checks
+env_treat_n,45,treatment-performance claimants (round-2 records available)
+env_treat_at_most_one,35,claimants with at most one of the six checks
+env_treat_max_six,3,most checks reported by any claimant (of six)
+env_max_six_all,3,most checks reported by any of the coded studies (of six)
+env_any_three,6,studies with at least three of the six checks

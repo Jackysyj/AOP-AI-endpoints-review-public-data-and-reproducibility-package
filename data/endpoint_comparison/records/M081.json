@@ -1,0 +1,635 @@
+{
+ "id": "M081",
+ "doi": "10.1016/j.ces.2025.121257",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "f3af7931b70b1cbd5716cc7356ff4c12f87423ad95fe937da62377694f3e4dc3",
+   "slices_total": 26
+  },
+  {
+   "label": "si1",
+   "sha256": "31b29ee1081511f87dea57a8bb01516671cf138c216bb6d6aa459e1cd0641587",
+   "slices_total": 3
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "CCD design runs, Table 1 (30 runs), visible-light BTNs/H2O2 photocatalysis",
+   "varied": "BTNs loading x1 (0.5-1.5 g/L; run 24 printed as 0.2), H2O2 x2 (0.03-0.15 mol/L), initial PCs concentration x3 (20-60 mg/L, set by dilution of the wastewater), pH x4 (4, 7, 11)",
+   "sampling_relation": "same_run_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "Run 1",
+     "settings": "BTNs (x1) 1.5 g/L; H2O2 (x2) 0.03 mol/L; PCs (x3) 60 mg/L; pH (x4) 4",
+     "parent_value": 71.02,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 74.37,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 1 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 1 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 2",
+     "settings": "BTNs (x1) 0.5 g/L; H2O2 (x2) 0.15 mol/L; PCs (x3) 20 mg/L; pH (x4) 11",
+     "parent_value": 54.96,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 63.82,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 2 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 2 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 3",
+     "settings": "BTNs (x1) 0.5 g/L; H2O2 (x2) 0.15 mol/L; PCs (x3) 20 mg/L; pH (x4) 4",
+     "parent_value": 78.45,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 74.05,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 3 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 3 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 4",
+     "settings": "BTNs (x1) 1 g/L; H2O2 (x2) 0.09 mol/L; PCs (x3) 40 mg/L; pH (x4) 7",
+     "parent_value": 88.49,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 92.11,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 4 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 4 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 5",
+     "settings": "BTNs (x1) 1 g/L; H2O2 (x2) 0.09 mol/L; PCs (x3) 40 mg/L; pH (x4) 11",
+     "parent_value": 71.08,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 75.22,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 5 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 5 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 6",
+     "settings": "BTNs (x1) 0.5 g/L; H2O2 (x2) 0.03 mol/L; PCs (x3) 20 mg/L; pH (x4) 11",
+     "parent_value": 49.25,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 55.66,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 6 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 6 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 7",
+     "settings": "BTNs (x1) 1.5 g/L; H2O2 (x2) 0.03 mol/L; PCs (x3) 20 mg/L; pH (x4) 11",
+     "parent_value": 74.92,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 80.54,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 7 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 7 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 8",
+     "settings": "BTNs (x1) 1 g/L; H2O2 (x2) 0.09 mol/L; PCs (x3) 60 mg/L; pH (x4) 7",
+     "parent_value": 80.23,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 85.4,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 8 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 8 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 9",
+     "settings": "BTNs (x1) 1 g/L; H2O2 (x2) 0.03 mol/L; PCs (x3) 40 mg/L; pH (x4) 7",
+     "parent_value": 78.93,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 83.12,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 9 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 9 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 10",
+     "settings": "BTNs (x1) 1.5 g/L; H2O2 (x2) 0.15 mol/L; PCs (x3) 60 mg/L; pH (x4) 4",
+     "parent_value": 48.56,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 55.2,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 10 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 10 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 11",
+     "settings": "BTNs (x1) 1 g/L; H2O2 (x2) 0.09 mol/L; PCs (x3) 40 mg/L; pH (x4) 7",
+     "parent_value": 85.79,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 89.32,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 11 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 11 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 12",
+     "settings": "BTNs (x1) 0.5 g/L; H2O2 (x2) 0.03 mol/L; PCs (x3) 60 mg/L; pH (x4) 4",
+     "parent_value": 72.18,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 75.55,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 12 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 12 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 13",
+     "settings": "BTNs (x1) 1.5 g/L; H2O2 (x2) 0.03 mol/L; PCs (x3) 20 mg/L; pH (x4) 4",
+     "parent_value": 82.64,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 88.5,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 13 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 13 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 14",
+     "settings": "BTNs (x1) 1.5 g/L; H2O2 (x2) 0.15 mol/L; PCs (x3) 60 mg/L; pH (x4) 11",
+     "parent_value": 51.42,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 56.44,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 14 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 14 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 15",
+     "settings": "BTNs (x1) 1 g/L; H2O2 (x2) 0.09 mol/L; PCs (x3) 40 mg/L; pH (x4) 7",
+     "parent_value": 85.91,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 90.09,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 15 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 15 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 16",
+     "settings": "BTNs (x1) 1 g/L; H2O2 (x2) 0.15 mol/L; PCs (x3) 40 mg/L; pH (x4) 7",
+     "parent_value": 74.38,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 79.6,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 16 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 16 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 17",
+     "settings": "BTNs (x1) 1.5 g/L; H2O2 (x2) 0.09 mol/L; PCs (x3) 40 mg/L; pH (x4) 7",
+     "parent_value": 90.89,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 93.27,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 17 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 17 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 18",
+     "settings": "BTNs (x1) 1 g/L; H2O2 (x2) 0.09 mol/L; PCs (x3) 20 mg/L; pH (x4) 7",
+     "parent_value": 86.01,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 92.76,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 18 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 18 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 19",
+     "settings": "BTNs (x1) 1 g/L; H2O2 (x2) 0.09 mol/L; PCs (x3) 40 mg/L; pH (x4) 4",
+     "parent_value": 81.83,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 86.43,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 19 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 19 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 20",
+     "settings": "BTNs (x1) 1 g/L; H2O2 (x2) 0.09 mol/L; PCs (x3) 40 mg/L; pH (x4) 7",
+     "parent_value": 89.65,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 91.41,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 20 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 20 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 21",
+     "settings": "BTNs (x1) 1 g/L; H2O2 (x2) 0.09 mol/L; PCs (x3) 40 mg/L; pH (x4) 7",
+     "parent_value": 84.81,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 90.98,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 21 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 21 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 22",
+     "settings": "BTNs (x1) 1.5 g/L; H2O2 (x2) 0.03 mol/L; PCs (x3) 60 mg/L; pH (x4) 11",
+     "parent_value": 71.69,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 78.78,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 22 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 22 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 23",
+     "settings": "BTNs (x1) 1 g/L; H2O2 (x2) 0.09 mol/L; PCs (x3) 40 mg/L; pH (x4) 7",
+     "parent_value": 87.18,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 90.21,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 23 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 23 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 24",
+     "settings": "BTNs (x1) 0.2 g/L; H2O2 (x2) 0.03 mol/L; PCs (x3) 60 mg/L; pH (x4) 11",
+     "parent_value": 56.28,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 72.2,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 24 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 24 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 25",
+     "settings": "BTNs (x1) 0.5 g/L; H2O2 (x2) 0.15 mol/L; PCs (x3) 60 mg/L; pH (x4) 11",
+     "parent_value": 55.65,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 58.31,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 25 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 25 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 26",
+     "settings": "BTNs (x1) 0.5 g/L; H2O2 (x2) 0.09 mol/L; PCs (x3) 40 mg/L; pH (x4) 7",
+     "parent_value": 81.97,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 87.21,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 26 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 26 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 27",
+     "settings": "BTNs (x1) 1.5 g/L; H2O2 (x2) 0.15 mol/L; PCs (x3) 20 mg/L; pH (x4) 4",
+     "parent_value": 75.39,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 78.83,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 27 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 27 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 28",
+     "settings": "BTNs (x1) 0.5 g/L; H2O2 (x2) 0.15 mol/L; PCs (x3) 60 mg/L; pH (x4) 4",
+     "parent_value": 63.3,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 66.28,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 28 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 28 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 29",
+     "settings": "BTNs (x1) 1.5 g/L; H2O2 (x2) 0.15 mol/L; PCs (x3) 20 mg/L; pH (x4) 11",
+     "parent_value": 69.64,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 74.04,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 29 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 29 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "Run 30",
+     "settings": "BTNs (x1) 0.5 g/L; H2O2 (x2) 0.03 mol/L; PCs (x3) 20 mg/L; pH (x4) 4",
+     "parent_value": 67.86,
+     "parent_unit": "% PCs degradation (Y1, Exp.)",
+     "carbon_value": 71.31,
+     "carbon_unit": "% COD degradation (Y2, Exp.)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 30 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.15] Table 1, Run 30 (Y1 Exp. and Y2 Exp.)",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

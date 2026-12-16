@@ -1,0 +1,30 @@
+id,doi,decision,reason_from_earlier_record
+S53_17285,10.1007/s11356-021-17285-w,excluded,COD only in a real wastewater; no carbon on the naproxen solutions
+S53_19230,10.1007/s11356-022-19230-x,excluded,"TOC at one condition (optimum), outside the modelled runs"
+S53_109367,10.1016/j.envres.2020.109367,excluded,COD and TOC only in a real wastewater at the optimum
+S53_120967,10.1016/j.fuel.2021.120967,excluded,TOC for one run (time series only)
+S53_0c00192,10.1021/acsestwater.0c00192,excluded,no parent measure (TOC of an RO concentrate is the endpoint)
+S53_65500,10.1038/s41467-025-65500-w,excluded,"TOC at one condition, relation to parent runs unclear"
+S53_ijcre2015,10.1515/ijcre-2015-0220,excluded,TOC at the optimum only (time series)
+S53_catal11101206,10.3390/catal11101206,excluded,no parent measure (TOC of a wastewater is the endpoint)
+S53_molecules28135119,10.3390/molecules28135119,excluded,no separate parent measure (TOC reported as the target removal)
+S53_6c04918,10.1021/acs.est.6c04918,two_condition_from_record,"two catalysts, parent and TOC at 90 min"
+M007,10.1016/j.psep.2020.06.020,excluded,COD at the GA optimum only (time series)
+M008,10.5004/dwt.2020.26384,excluded,COD single value at the optimum
+M010,10.1080/19443994.2014.937761,excluded,COD at one condition
+M014,10.1016/j.seppur.2017.09.016,excluded,TOC at one condition
+M019,10.1016/j.envpol.2020.115500,excluded,no parent measure (COD of palm oil mill effluent is the endpoint)
+M031,10.1021/acs.iecr.3c01743,excluded,TOC at the optimum only (time series)
+M034,10.1016/j.ese.2023.100244,excluded,no parent measure (TOC of a wastewater is the endpoint)
+M039,10.1016/j.cherd.2022.04.032,excluded,"TOC and COD only in a real wastewater, not paired with the parent"
+M044,10.1515/ijcre-2021-0170,excluded,TOC at one condition (time series)
+M048,10.1016/j.envres.2023.115696,excluded,"no parent measure (TOC, COD, BOD of seawater are the endpoints)"
+M055,10.1016/j.cherd.2026.07.048,excluded,TOC at the optimum only (time series)
+M058,10.1016/j.seppur.2026.139783,excluded,no parent or color measure (COD of a wastewater is the endpoint)
+M059,10.1021/acs.est.5c03277,excluded,"TOC and COD only in a real wastewater, model endpoint is computed"
+M061,10.1016/j.watres.2025.124616,two_condition_from_record,"two oxidant systems, 2-MIB and DOC at 20 min (matrix carbon)"
+M069,10.1016/j.jwpe.2026.109671,excluded,no parent measure (plant COD; model predicts pH)
+M083,10.1016/j.seppur.2025.135232,excluded,two target compounds at one condition each
+M088,10.1016/j.jallcom.2026.191039,excluded,"TOC at one time point for two pollutants, one condition each"
+M091,10.1016/j.jece.2026.123620,excluded,TOC and COD at the optimum only (time series)
+M098,10.1039/d6ra06722k,excluded,TOC at one condition (time series)

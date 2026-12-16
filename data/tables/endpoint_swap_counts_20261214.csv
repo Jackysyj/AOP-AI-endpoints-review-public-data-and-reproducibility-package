@@ -1,0 +1,149 @@
+name,value,definition
+frame1_studies,46,"step 1: studies read in full (the coded studies and the 93 eligible field-sample studies; 95 were read) that measured TOC, DOC, or COD in their own experiments"
+frame1_coded,14,step 1 frame: of the coded studies
+frame1_sample,32,step 1 frame: of the field-sample studies
+frame1_excluded,27,step 1: excluded on the existing full-text record (data/endpoint_comparison/triage.csv)
+frame1_two_condition,2,step 1: two-condition sets recorded from the existing record
+frame1_reread,17,step 1: studies read again in full
+frame2_records,166,step 2 frame: eligible records not read in full whose abstract code for TOC or COD was yes or unclear
+frame2_open,40,"step 2: of these, publisher version free to read (step 2a)"
+frame2_read,39,step 2a: open-access studies read in full (one file could not be converted)
+frame2_closed,126,step 2 frame: records not open access (step 2b)
+frame2b_read,122,"step 2b: of the records not open access, obtained and read in full"
+frame2b_not_obtained,4,step 2b: records not obtained
+frame2_read_all,161,step 2: records read in full (steps 2a and 2b)
+frame2_not_read,5,"step 2: records not read (not obtained, or not convertible)"
+si_pending,5,"step-2a studies, not counting on their main text, whose text points to an SI file with the measures that could not be obtained: A103 A167 A235 A518 A732"
+missing_studies,10,"records of the step-2 frame not read, plus studies read without the SI file they point to (bounds, protocol 7.8)"
+si_partial_files,6,"SI files over 20 slices read in the parts reporting carbon measures (protocols): M064 si1, M064 si2, M077 si1, A239 si2, A408 si1, A477 si2"
+si_partial_studies,5,studies with an SI file read in part
+tier1_studies,52,"studies with a paired set of three or more conditions (tier 1), steps 1, 2a and 2b"
+tier1_from_coded,1,tier-1 studies among the coded studies
+tier1_from_sample,10,tier-1 studies among the field-sample studies
+tier1_from_step2,9,tier-1 studies among the step-2a open-access studies
+tier1_from_step2b,32,tier-1 studies among the step-2b studies
+tier1_earlier,20,tier-1 studies of steps 1 and 2a
+tier1_printed_only,31,tier-1 studies with a tier-1 set whose values are all printed (no figure reading; flags as)
+primary_figure_read,28,largest sets that include values read from a figure (flag figure_read or estimate)
+figure_rechecked,7,"of these, sets whose figure values a separate run of the model first checked on 15 December 2026 (data/tables/endpoint_swap_figure_recheck_20261215.md): A113 A550 M026 M064 M065 M067 S53_09321"
+figure_corrected,1,"of these, analyzed sets in which values were corrected: M026"
+figure_corrected_min,0.7,"smallest amount by which those values were lowered, percentage points"
+figure_corrected_max,1.4,"largest amount by which those values were lowered, percentage points"
+primary_figure_read_changed,1,analyzed sets counted as read from a figure here but not by the analysis column any_estimate: A564; tier-1 sets of any study: A274 A524 A564
+first_choice_yes,25,largest sets: first choice yes (Table S13)
+first_choice_tied,7,largest sets: first choice tied (Table S13)
+first_choice_no,20,largest sets: first choice no (Table S13)
+no_carbon_given_up,25,largest sets: the condition first by parent removal is the only one first and is first by carbon removal (carbon given up 0)
+carbon_given_up,27,largest sets with carbon given up above 0 (ties at the parent maximum averaged)
+given_up_min,1.0,"smallest carbon given up above 0, percentage points"
+given_up_max,31.6,"largest carbon given up, percentage points"
+given_up_median,5.5,"median carbon given up among the sets giving up some, percentage points"
+given_up_lt10,23,"sets giving up some carbon, less than 10 percentage points"
+given_up_ge10,4,sets giving up 10 percentage points or more
+same_first_choice,32,largest sets in which a condition first by parent removal (alone or tied) is first by carbon removal
+printed_sets,24,largest sets with no value read from a figure
+printed_no_carbon_given_up,12,"of these, carbon given up 0"
+printed_carbon_given_up,12,"of these, carbon given up above 0"
+printed_given_up_min,1.9,"of these, smallest carbon given up above 0, percentage points"
+printed_given_up_max,13.7,"of these, largest carbon given up, percentage points"
+printed_first_choice_tied,2,"of these, first choice tied"
+printed_first_choice_no,10,"of these, first choice no"
+spearman_sets,46,largest sets with four or more conditions (Spearman computed)
+spearman_high,36,"of these, Spearman rho 0.5 or above"
+spearman_high_min,0.60,smallest rho of those 0.5 or above
+spearman_high_max,1.0,largest rho of those 0.5 or above
+spearman_low,10,sets with rho below 0.5
+spearman_low_min,−0.27,smallest rho below 0.5
+spearman_low_max,0.49,largest rho below 0.5
+near_tie_sets,21,largest sets with two or more conditions within 1 percentage point of the best parent removal
+near_tie_best_min,81,"lowest best parent removal among the near-tie sets, % (converted as in analyze_20261211.py)"
+near_tie_spread_min,2,"smallest range of carbon removal among those conditions, percentage points"
+near_tie_spread_max,46,"largest range of carbon removal among those conditions, percentage points"
+near_tie_choice_sets,14,near-tie sets whose whole set is of operating choices (rule file 2026-12-14): A041 A107 A172 A239 A295 A345 A354 A375 A417 A524 A550 A718 M005 M067
+near_tie_other_sets,7,near-tie sets that also or only vary something not an operating choice: A113 A135 A141 A267 A446 A668 M064
+near_tie_other_not,3,"of these, only factors that are not operating choices"
+near_tie_other_mixed,4,"of these, mixed"
+near_tie_choice_best_min,81,"lowest best parent removal among the operating-choice near-tie sets, %"
+near_tie_choice_best_max,100,"highest best parent removal among the operating-choice near-tie sets, %"
+near_tie_choice_best_ge90,12,operating-choice near-tie sets with a best parent removal of 90% or more (the ceiling measure of the abstract)
+near_tie_choice_spread_min,2.5,"smallest range of carbon removal among the near-tie conditions of the operating-choice sets, percentage points"
+near_tie_choice_spread_max,46,"largest range of carbon removal among the near-tie conditions of the operating-choice sets, percentage points"
+op_sets,37,"analyzed sets of operating choices only (post hoc split, rule file 2026-12-14)"
+op_not_sets,7,analyzed sets varying only what is not an operating choice
+op_mixed_sets,8,analyzed sets varying both
+op_no_carbon_given_up,17,operating-choice sets: carbon given up 0
+op_carbon_given_up,20,operating-choice sets: carbon given up above 0
+op_given_up_min,1.0,"operating-choice sets: smallest carbon given up above 0, percentage points"
+op_given_up_max,31.6,"operating-choice sets: largest carbon given up, percentage points"
+op_first_choice_tied,5,operating-choice sets: first choice tied
+op_first_choice_no,15,operating-choice sets: first choice no
+op_blind_agree,52,sets classified alike by Claude and by a model instance reading blind (of all analyzed sets); Claude's first reading of A564 was undecided and was settled from the record after the blind class was seen
+earlier_given_up,8,steps 1 and 2a: largest sets with carbon given up above 0
+later_given_up,19,step 2b: largest sets with carbon given up above 0
+fisher_p,0.255,"Fisher's exact test, two-sided, carbon given up above 0 against none, steps 1 and 2a against step 2b (protocol 7.7)"
+share_none,0.481,share of tier-1 studies giving up no carbon
+share_none_low,0.403,"lower bound, every missing study tier 1 and giving up carbon (protocol 7.8)"
+share_none_high,0.565,"upper bound, every missing study tier 1 and giving up none"
+share_no,0.385,share of tier-1 studies with first choice no
+share_no_low,0.323,lower bound for first choice no
+share_no_high,0.484,upper bound for first choice no
+stratum_color,24,analyzed sets with color as the parent measure
+stratum_color_no,12,"of these, first choice no"
+stratum_named,15,analyzed sets with a named compound as the parent measure
+stratum_named_no,4,"of these, first choice no"
+stratum_lumped,11,"analyzed sets with a lumped class (total phenols, UV254, A254, total PAHs, a mixture) as the parent measure"
+stratum_lumped_no,3,"of these, first choice no"
+stratum_rate,2,analyzed sets with a rate constant as the parent measure
+stratum_rate_no,1,"of these, first choice no"
+stratum_color_yes,9,analyzed sets with color as the parent measure: first choice yes
+stratum_color_tied,3,color: first choice tied
+stratum_named_yes,9,analyzed sets with a named compound as the parent measure: first choice yes
+stratum_named_tied,2,named compound: first choice tied
+stratum_named_given_up,6,named compound: sets giving up some TOC or COD removal
+stratum_named_given_up_min,1.0,"named compound: smallest removal given up above 0, percentage points"
+stratum_named_given_up_max,9.6,"named compound: largest removal given up, percentage points"
+stratum_lumped_yes,6,analyzed sets with a lumped class as the parent measure: first choice yes
+stratum_lumped_tied,2,lumped class: first choice tied
+stratum_rate_yes,1,analyzed sets with a rate constant as the parent measure: first choice yes
+stratum_rate_tied,0,rate constant: first choice tied
+stratum_toc_itself,20,analyzed sets with TOC itself as the bulk organic measure
+stratum_doc,4,analyzed sets with DOC as the bulk organic measure
+stratum_real,23,analyzed sets in real water or wastewater
+stratum_real_no,7,"of these, first choice no"
+stratum_spiked,3,analyzed sets in real water dosed with the target
+stratum_spiked_no,1,"of these, first choice no"
+stratum_synthetic,26,analyzed sets in a synthetic solution of the target
+stratum_synthetic_no,12,"of these, first choice no"
+tier1_rate_2a,9,tier-1 studies among the step-2a studies read
+tier1_rate_2b,32,tier-1 studies among the step-2b studies read
+stratum_cod,28,analyzed sets with COD as the bulk organic measure
+stratum_cod_no,12,"of these, first choice no"
+stratum_toc,24,analyzed sets with TOC or DOC as the bulk organic measure
+stratum_toc_no,8,"of these, first choice no"
+a731_runs,29,A731 (10.1016/j.eti.2021.101761): runs of its Box-Behnken table (Table 2 of the study)
+a731_diff,5.00,"A731: the most common difference between the printed ciprofloxacin and TOC removals, percentage points"
+a731_diff5,20,A731: runs whose printed TOC removal is 5.00 percentage points below the printed ciprofloxacin removal
+excl_sets,51,analyzed sets without A731 (post hoc)
+excl_no_carbon_given_up,24,without A731: carbon given up 0
+excl_first_choice_tied,7,without A731: first choice tied
+excl_first_choice_no,20,without A731: first choice no
+excl_printed_sets,23,without A731: sets with no value read from a figure
+excl_printed_no_carbon_given_up,11,"without A731, printed values only: carbon given up 0"
+excl_printed_first_choice_tied,2,"without A731, printed values only: first choice tied"
+excl_printed_first_choice_no,10,"without A731, printed values only: first choice no"
+example_runs,50,M005 (10.1016/j.eti.2021.101550): runs in the designed experiment (SI Table S2 of the study)
+example_near_tie,14,M005: runs within 1 percentage point of the best isophorone conversion
+example_parent_min,98.6,"M005: lowest isophorone conversion among those runs, %"
+example_parent_max,99.6,"M005: highest isophorone conversion, %"
+example_toc_min,58.6,"M005: lowest TOC removal among those runs, %"
+example_toc_max,74.2,"M005: highest TOC removal among those runs, %"
+example_center_n,8,M005: replicate runs at the design centre (coded levels all 0)
+example_center_toc_min,43.8,"M005: lowest TOC removal among the centre replicates, %"
+example_center_toc_max,59.8,"M005: highest TOC removal among the centre replicates, %"
+example_center_parent_min,95.2,"M005: lowest isophorone conversion among the centre replicates, %"
+example_center_parent_max,99.0,"M005: highest isophorone conversion among the centre replicates, %"
+example2_near_tie,4,M067 (10.1016/j.jenvman.2025.124873): conditions within 1 percentage point of the best color removal
+example2_parent_min,99.5,"M067: lowest color removal among those conditions, %"
+example2_parent_max,100,"M067: highest color removal among those conditions, %"
+example2_toc_min,39,"M067: lowest TOC removal among those conditions, % (read from the study's Fig. 3e,f)"
+example2_toc_max,63,"M067: highest TOC removal among those conditions, % (read from the study's Fig. 3f)"

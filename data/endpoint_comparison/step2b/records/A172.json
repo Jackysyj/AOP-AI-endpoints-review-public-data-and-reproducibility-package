@@ -1,0 +1,246 @@
+{
+ "id": "A172",
+ "doi": "10.2175/106143014X14062131178277",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "7f48492acb0ce8fb2380cf9b76303f50c2361efdbe40b70fae29a53c6ec8218b",
+   "slices_total": 6
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Initial pH series at H2O2 200 mg/L, UV/H2O2 (Fig. 1), values at 60 min",
+   "varied": "initial pH 3, 5, 7, 9 (pH controlled during the run); H2O2 200 mg/L, 15 W 254 nm lamp, 2.8 L batch, 22 C fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "pH 3",
+     "settings": "pH 3; H2O2 200 mg/L; UV 15 W; 60 min",
+     "parent_value": 91,
+     "parent_unit": "% color removal efficiency",
+     "carbon_value": 67,
+     "carbon_unit": "% COD removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 5",
+     "settings": "pH 5; H2O2 200 mg/L; UV 15 W; 60 min",
+     "parent_value": 75,
+     "parent_unit": "% color removal efficiency",
+     "carbon_value": 60,
+     "carbon_unit": "% COD removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 7",
+     "settings": "pH 7; H2O2 200 mg/L; UV 15 W; 60 min",
+     "parent_value": 61,
+     "parent_unit": "% color removal efficiency",
+     "carbon_value": 59,
+     "carbon_unit": "% COD removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 9",
+     "settings": "pH 9; H2O2 200 mg/L; UV 15 W; 60 min",
+     "parent_value": 59,
+     "parent_unit": "% color removal efficiency",
+     "carbon_value": 43,
+     "carbon_unit": "% COD removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.1]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "H2O2 dose series at pH 3, UV/H2O2 (Fig. 2), values at 60 min, with the UV-alone run from the text",
+   "varied": "initial H2O2 dose 0 (UV alone), 50, 100, 200, 300, 400 mg/L; pH 3, 15 W 254 nm lamp, 2.8 L batch, 22 C fixed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "UV alone (no H2O2)",
+     "settings": "UV only, 15 W; 60 min irradiation; pH not stated explicitly for this run (paragraph on the pH 3 dose experiments)",
+     "parent_value": 4,
+     "parent_unit": "% color removal efficiency",
+     "carbon_value": 3,
+     "carbon_unit": "% COD removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H2O2 50 mg/L",
+     "settings": "pH 3; H2O2 50 mg/L; UV 15 W; 60 min",
+     "parent_value": 74,
+     "parent_unit": "% color removal efficiency",
+     "carbon_value": 63,
+     "carbon_unit": "% COD removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.8]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 100 mg/L",
+     "settings": "pH 3; H2O2 100 mg/L; UV 15 W; 60 min",
+     "parent_value": 79,
+     "parent_unit": "% color removal efficiency",
+     "carbon_value": 65,
+     "carbon_unit": "% COD removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.8]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 200 mg/L",
+     "settings": "pH 3; H2O2 200 mg/L; UV 15 W; 60 min",
+     "parent_value": 91,
+     "parent_unit": "% color removal efficiency",
+     "carbon_value": 67,
+     "carbon_unit": "% COD removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.8]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 300 mg/L",
+     "settings": "pH 3; H2O2 300 mg/L; UV 15 W; 60 min",
+     "parent_value": 93,
+     "parent_unit": "% color removal efficiency",
+     "carbon_value": 68,
+     "carbon_unit": "% COD removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.8]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 400 mg/L",
+     "settings": "pH 3; H2O2 400 mg/L; UV 15 W; 60 min",
+     "parent_value": 94,
+     "parent_unit": "% color removal efficiency",
+     "carbon_value": 72,
+     "carbon_unit": "% COD removal efficiency",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

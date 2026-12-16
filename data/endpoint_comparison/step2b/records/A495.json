@@ -1,0 +1,18 @@
+{
+ "id": "A495",
+ "doi": "10.1016/j.psep.2025.107059",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "0d0a3f6bd9ed5433f3fe8ba1de3df0d43108ff286c0888ab64f290418d16d293",
+   "slices_total": 14
+  },
+  {
+   "label": "si1",
+   "sha256": "ed502de468de71c6970dce0a27e0d4ebf105a732cca485d714c1f0010b62fae0",
+   "slices_total": 6
+  }
+ ],
+ "paired_sets": []
+}

@@ -1,0 +1,31 @@
+paper_id,doi,draw_order,role,own_experiments,has_degradation_experiment,toc_reporting,toc_metric_types,toc_locators,n_paired_units,has_choice_set,n_choice_sets,choice_set_factors,top_agree,rank_agree,has_design_choice_set_excl_control,has_choice_set_excl_control_and_matrix,any_top_change,n_slices,codes_from,second_reader,second_reader_cells_agree,second_reader_cells_total,adjudicated
+P518,10.1016/j.apcatb.2023.122886,1,main,yes,yes,none,,,0,no,0,,,,no,no,,17,final,no,,,no
+P244,10.1016/j.jwpe.2025.107887,2,main,yes,yes,single_condition,TOC,[p10.1];[p9.9],1,no,0,,,,no,no,,16,final,no,,,no
+P394,10.1016/j.apcatb.2023.123029,3,main,yes,yes,none,,,0,no,0,,,,no,no,,15,final,no,,,no
+P038,10.1016/j.seppur.2024.128089,4,main,yes,yes,none,,,0,no,0,,,,no,no,,12,final,no,,,no
+P397,10.1016/j.apcatb.2025.125068,6,main,yes,yes,two_or_more_conditions,TOC;COD,[p11.12];[p11.3];[p11.6];[p7.10];[p7.4],9,yes,2,catalyst|system_control,G1:yes|G2:yes,G1:no|G2:NA,yes,yes,no,19,final,yes,8,8,no
+P018,10.1016/j.seppur.2022.122020,7,main,yes,yes,single_condition,mineralization_unspecified,[p1.9],1,no,0,,,,no,no,,13,final,no,,,no
+P176,10.1016/j.jhazmat.2023.132002,8,main,yes,yes,none,,,0,no,0,,,,no,no,,16,final,no,,,no
+P448,10.1016/j.cej.2025.167386,9,main,yes,no,none,,,0,no,0,,,,no,no,,13,final,yes,4,5,yes
+P510,10.1016/j.apcatb.2023.123356,10,main,yes,yes,none,,,0,no,0,,,,no,no,,15,final,yes,5,5,no
+P505,10.1016/j.watres.2023.120507,11,main,yes,yes,none,,,0,no,0,,,,no,no,,13,final,no,,,no
+P233,10.1016/j.cej.2023.141613,12,main,yes,yes,single_condition,TOC,[p12.2],1,no,0,,,,no,no,,17,final,no,,,no
+P371,10.1016/j.jhazmat.2024.135915,13,main,yes,yes,single_condition,TOC,[p10.3],1,no,0,,,,no,no,,13,final,yes,5,5,no
+P307,10.1016/j.apcatb.2024.124071,14,main,yes,yes,single_condition,TOC,[p7.5],1,no,0,,,,no,no,,18,final,no,,,no
+P409,10.1016/j.apcatb.2022.121928,15,main,yes,yes,none,,,0,no,0,,,,no,no,,20,final,yes,5,5,no
+P268,10.1016/j.cej.2024.157976,16,main,yes,yes,single_condition,TOC,[p15.1],1,no,0,,,,no,no,,25,final,no,,,no
+P530,10.1016/j.jece.2020.104938,17,main,yes,no,none,,,0,no,0,,,,no,no,,12,final,no,,,yes
+P483,10.1016/j.seppur.2022.122203,18,main,yes,yes,none,,,0,no,0,,,,no,no,,12,final,no,,,no
+P290,10.1016/j.jece.2024.112470,19,main,yes,yes,none,,,0,no,0,,,,no,no,,12,final,no,,,no
+P345,10.1016/j.ces.2023.118666,20,main,yes,yes,single_condition,TOC,[p9.4],1,no,0,,,,no,no,,17,final,no,,,no
+P141,10.1016/j.cej.2025.161492,21,main,yes,yes,none,,,0,no,0,,,,no,no,,15,final,no,,,no
+P401,10.1016/j.seppur.2020.117492,22,main,yes,yes,two_or_more_conditions,DOC,[p6.1];[p6.1]; [p6.5],3,yes,1,water_matrix,G1:tie,G1:no,yes,no,no,11,final,yes,8,8,no
+P378,10.1016/j.jcis.2024.11.230,23,main,yes,yes,none,,,0,no,0,,,,no,no,,14,final,no,,,no
+P447,10.1016/j.apcatb.2025.125898,24,main,yes,yes,two_or_more_conditions,TOC,[p5.10],2,yes,1,catalyst,G1:yes,G1:NA,yes,yes,no,16,final,yes,8,8,no
+P230,10.1016/j.envres.2023.117571,25,main,yes,yes,single_condition,TOC,[p7.17],1,no,0,,,,no,no,,15,final,no,,,no
+P285,10.1016/j.jallcom.2025.180188,26,main,yes,yes,none,,,0,no,0,,,,no,no,,12,final,no,,,no
+P225,10.1016/j.jece.2024.114847,27,main,yes,yes,none,,,0,no,0,,,,no,no,,14,final,yes,5,5,no
+P509,10.1016/j.apcatb.2024.124601,28,main,yes,yes,none,,,0,no,0,,,,no,no,,15,final,no,,,no
+P218,10.1016/j.seppur.2023.123549,29,main,yes,yes,single_condition,TOC,"[p10.18]-[p11.1]; also [p11.5], [p1.8]",1,no,0,,,,no,no,,19,final,no,,,no
+P414,10.1016/j.jhazmat.2023.131202,30,main,yes,yes,none,,,0,no,0,,,,no,no,,18,final,no,,,no
+P269,10.1016/j.cej.2025.159712,31,reserve,yes,yes,two_or_more_conditions,TOC,[p4.6];[p5.7],2,no,0,,,,no,no,,14,final,yes,5,8,yes

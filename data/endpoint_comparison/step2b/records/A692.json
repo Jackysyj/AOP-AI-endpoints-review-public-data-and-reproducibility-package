@@ -1,0 +1,34 @@
+{
+ "id": "A692",
+ "doi": "10.1016/j.seppur.2025.132182",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "a1f4c6e85f60acd2fc865e5473e57ba7dbfb6fc77dc0cd2bd5319521ad15641f",
+   "slices_total": 14
+  },
+  {
+   "label": "si1",
+   "sha256": "62486971d310c73f24e121a991fbe08232bfb5bb34f0100390c4afccff365aba",
+   "slices_total": 5
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Classical Fenton on real jeans-wash wastewater: Fe2+ dose x H2O2 dose grid, contour plots Figs. 2 (dye removal) and 3 (TOC removal); per-run values not printed",
+   "varied": "FeSO4 (Fe2+) dose 0-3 mM (0-835 ppm) and H2O2 dose 0-4500 ppm ([p3.5]); pH 3, 20 C, 150 rpm, 50 mL, 2 h held constant ([p5.5])",
+   "sampling_relation": "same_run_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": false,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": []
+  }
+ ]
+}

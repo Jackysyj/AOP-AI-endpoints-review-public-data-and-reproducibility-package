@@ -1,0 +1,19 @@
+key,doi,field,old_status,old_value,new_status,new_value,code_changed,reader
+10_1002_jctb_7697,10.1002/jctb.7697,D3,ambiguous,confirmation_at_optimum,not_found,none_found,1,gB_B2a
+10_1002_jctb_7697,10.1002/jctb.7697,F2,reported,on_request,reported,full_dataset_in_paper_or_si,1,gB_B2a
+10_1016_j_ces_2026_124220,10.1016/j.ces.2026.124220,F2,reported,on_request,reported,full_dataset_in_paper_or_si,1,gB_B2d
+10_1016_j_envres_2025_122811,10.1016/j.envres.2025.122811,A6,reported,compiled_mixed,reported,compiled_mixed;synthetic_or_pure,1,gB_B2d
+10_1016_j_envres_2025_122811,10.1016/j.envres.2025.122811,A7,not_applicable,not_applicable,reported,bench,1,gB_B2d
+10_1016_j_jhazmat_2024_134309,10.1016/j.jhazmat.2024.134309,A6,reported,compiled_mixed,reported,compiled_mixed;synthetic_or_pure,1,gB_B2a
+10_1016_j_jhazmat_2026_141330,10.1016/j.jhazmat.2026.141330,A6,reported,compiled_mixed,reported,compiled_mixed;synthetic_or_pure,1,gB_B2c
+10_1016_j_jhazmat_2026_141330,10.1016/j.jhazmat.2026.141330,H3,not_found,not_stated,reported,quenched_before_analysis,1,gB_B2c
+10_1016_j_jhazmat_2026_141330,10.1016/j.jhazmat.2026.141330,H4,reported,printed,reported,printed,0,gB_B2c
+10_1016_j_jhazmat_2026_142422,10.1016/j.jhazmat.2026.142422,D1,reported,random_split,ambiguous,random_split,1,gB_B2c
+10_1016_j_seppur_2025_135277,10.1016/j.seppur.2025.135277,C3,not_found,,reported,"k_UV (UV photolysis alone, fluence-based first order) about 1e-5 to 8.0e-3 cm2/mJ across the 28 MPs (Fig. S10, read from image)",1,gB_B2c
+10_1016_j_seppur_2025_135277,10.1016/j.seppur.2025.135277,H2,not_found,none_reported,reported,chloride,1,gB_B2c
+10_1016_j_watres_2026_127126,10.1016/j.watres.2026.127126,A6,reported,compiled_mixed,reported,compiled_mixed;synthetic_or_pure,1,gB_B2a
+10_1016_j_watres_2026_127126,10.1016/j.watres.2026.127126,D3,reported,new_conditions_prospective,reported,new_conditions_prospective;confirmation_at_optimum,1,gB_B2a
+10_1016_j_watres_2026_127126,10.1016/j.watres.2026.127126,D4,not_found,not_stated,reported,stated_before_split,1,gB_B2a
+10_1016_j_watres_2026_127126,10.1016/j.watres.2026.127126,H3,not_found,not_stated,reported,quenched_before_analysis,1,gB_B2a
+10_1016_j_watres_2026_127126,10.1016/j.watres.2026.127126,H4,reported,range_only,reported,printed,1,gB_B2a
+10_1021_acs_est_6c04918,10.1021/acs.est.6c04918,H3,not_found,not_stated,reported,quenched_before_analysis,1,gB_B2b

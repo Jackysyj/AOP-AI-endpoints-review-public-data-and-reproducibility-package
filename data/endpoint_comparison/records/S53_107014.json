@@ -1,0 +1,115 @@
+{
+ "id": "S53_107014",
+ "doi": "10.1016/j.jwpe.2025.107014",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "e998b97ac9cee3823b4ba83a0eede324538ae025e9aff69809119b175c720fea",
+   "slices_total": 18
+  },
+  {
+   "label": "si",
+   "sha256": "ed71bfe7d6190aa4706ab73bbace89e27f28d2ea56c3b8b55e8b53bf7b29123c",
+   "slices_total": 4
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Ionic strength, mixed-ion series (control, 1.0, 2.5, 5.0 mM of nitrate + carbonate + chloride): ACT from main text [p11.11]-[p11.12], COD from SI Fig. S18",
+   "varied": "water composition: no added ions versus nitrate, carbonate and chloride added together at 1.0, 2.5 and 5.0 mM",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": false,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "no added ions (control)",
+     "settings": "24BC biochar 6 g/L, PMS 5 mM (optimal conditions named in [p11.8]), [ACT]o 0.66 mM (100 mg/L); no added ions",
+     "parent_value": 99.0,
+     "parent_unit": "% ACT degradation, reached after 20 min (text)",
+     "carbon_value": 0.133187772925764,
+     "carbon_unit": "COD remaining fraction (C/Co) at 30 min, from the embedded data of the Fig. S18 chart (parser-listed, not printed as numbers)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.11]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si",
+      "locator": "[p7.17]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "mixed ions 1.0 mM",
+     "settings": "24BC biochar 6 g/L, PMS 5 mM (optimal conditions named in [p11.8]), [ACT]o 0.66 mM (100 mg/L); nitrate, carbonate and chloride together at 1.0 mM",
+     "parent_value": 99.0,
+     "parent_unit": "% ACT degradation, reached in <10 min (text; ACT data not shown in the paper)",
+     "carbon_value": 0.39,
+     "carbon_unit": "COD remaining fraction (C/Co) at 30 min, from the embedded data of the Fig. S18 chart (parser-listed, not printed as numbers)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.11]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si",
+      "locator": "[p7.17]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "mixed ions 2.5 mM",
+     "settings": "24BC biochar 6 g/L, PMS 5 mM (optimal conditions named in [p11.8]), [ACT]o 0.66 mM (100 mg/L); nitrate, carbonate and chloride together at 2.5 mM",
+     "parent_value": 99.0,
+     "parent_unit": "% ACT degradation, reached in <10 min (text; ACT data not shown in the paper)",
+     "carbon_value": 0.717821782178218,
+     "carbon_unit": "COD remaining fraction (C/Co) at 30 min, from the embedded data of the Fig. S18 chart (parser-listed, not printed as numbers)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.11]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si",
+      "locator": "[p7.17]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "mixed ions 5.0 mM",
+     "settings": "24BC biochar 6 g/L, PMS 5 mM (optimal conditions named in [p11.8]), [ACT]o 0.66 mM (100 mg/L); nitrate, carbonate and chloride together at 5.0 mM",
+     "parent_value": 99.0,
+     "parent_unit": "% ACT degradation, reached in <10 min (text; ACT data not shown in the paper)",
+     "carbon_value": 0.536585365853659,
+     "carbon_unit": "COD remaining fraction (C/Co) at 30 min, from the embedded data of the Fig. S18 chart (parser-listed, not printed as numbers)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.11]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si",
+      "locator": "[p7.17]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

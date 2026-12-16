@@ -1,0 +1,10 @@
+# Python environment of the build scripts
+name: aop-ai-evidence
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.9
+  - matplotlib-base=3.9.4
+  - numpy=2.0.2
+  - pillow=11.3.0

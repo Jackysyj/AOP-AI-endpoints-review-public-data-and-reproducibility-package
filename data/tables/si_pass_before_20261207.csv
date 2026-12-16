@@ -1,0 +1,10 @@
+name,value,after,table,definition
+with_si_files,21,36,recode_counts_20261122.csv,"before the SI reading of 2026-12: coded studies with at least one SI file available (first pass, plus SI files read in 2026-12)"
+pre_split,24,25,recode_counts_20261122.csv,before the SI reading of 2026-12: preprocessing on all data before the split
+pre_split_lit,13,14,recode_counts_20261122.csv,"before the SI reading of 2026-12: of literature-data studies, preprocessing before split"
+at_optimum_own,16,15,recode_counts_20261122.csv,"before the SI reading of 2026-12: of own-data studies, wet run at the optimum"
+no_wet_check,20,21,recode_counts_20261122.csv,before the SI reading of 2026-12: no wet check of any kind
+no_wet_check_own,14,15,recode_counts_20261122.csv,"before the SI reading of 2026-12: of own-data studies, no wet check"
+data_available,22,24,recode_counts_20261122.csv,before the SI reading of 2026-12: data in a repository or in full in the paper or SI
+env_halide_present,26,27,env_counts_20261122.csv,before the SI reading of 2026-12: halide present in a test water (H2)
+env_halide_no_byproduct,26,27,env_counts_20261122.csv,"before the SI reading of 2026-12: halide present, no by-product measured"

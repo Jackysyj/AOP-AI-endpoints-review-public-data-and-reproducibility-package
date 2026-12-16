@@ -1,0 +1,16 @@
+name,value,definition
+unc_drawn,15,uncertain records drawn (protocol B4)
+unc_read,13,drawn records read and coded
+unc_not_obtained,2,drawn records not obtained or not coded (not replaced)
+unc_eligible,2,records read that are eligible on full text (adjudicated)
+unc_eligible_pct,15.4,share eligible among the records read (%)
+unc_eligible_ci_low,4.3,"Wilson 95% CI, lower (%)"
+unc_eligible_ci_high,42.2,"Wilson 95% CI, upper (%)"
+unc_eligible_bound_low,13.3,bound: records not obtained all not eligible (%)
+unc_eligible_bound_high,26.7,bound: records not obtained all eligible (%)
+unc_eligible_reader,4,eligible as the readers coded them (before adjudication)
+unc_borderline_changed,2,eligibility changed at adjudication
+unc_retracted,1,records read that carry a retraction notice
+unc_eligible_pct_no_retracted,16.7,share eligible without the retracted record (%)
+unc_eligible_claim_treat,0,eligible records claiming treatment-performance prediction
+unc_population_eligible_est,19,estimated eligible studies among the 124 uncertain records (rounded to a whole study)

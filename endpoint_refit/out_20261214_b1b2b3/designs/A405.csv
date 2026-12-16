@@ -1,0 +1,18 @@
+label,B-TiO2 dose [mg/L],pH [],Irradiation time [h],coded_1,coded_2,coded_3,parent,parent_kind,carbon,parent_figure_read,carbon_figure_read
+Run 1,550,9,4,1.000000,1.000000,0.000000,75,removal,86.52,False,False
+Run 2,550,8,3,1.000000,0.000000,-1.000000,75,removal,85.3,False,False
+Run 3,400,9,4,-1.000000,1.000000,0.000000,55,removal,87.57,False,False
+Run 4,400,8,3,-1.000000,0.000000,-1.000000,45,removal,78.26,False,False
+Run 5,475,8,4,0.000000,0.000000,0.000000,67.32,removal,87.75,False,False
+Run 6,475,8,4,0.000000,0.000000,0.000000,65,removal,88.7,False,False
+Run 7,475,7,3,0.000000,-1.000000,-1.000000,55,removal,85.91,False,False
+Run 8,550,8,5,1.000000,0.000000,1.000000,64,removal,81.74,False,False
+Run 9,475,9,3,0.000000,1.000000,-1.000000,58,removal,87.83,False,False
+Run 10,400,8,5,-1.000000,0.000000,1.000000,91,removal,85.65,False,False
+Run 11,475,9,5,0.000000,1.000000,1.000000,88,removal,90.43,False,False
+Run 12,475,7,5,0.000000,-1.000000,1.000000,60,removal,88.26,False,False
+Run 13,475,8,4,0.000000,0.000000,0.000000,67.62,removal,87.85,False,False
+Run 14,550,7,4,1.000000,-1.000000,0.000000,39,removal,86,False,False
+Run 15,400,7,4,-1.000000,-1.000000,0.000000,61,removal,82.52,False,False
+Run 16,475,8,4,0.000000,0.000000,0.000000,66.21,removal,88.18,False,False
+Optimum validation (Table 5),429.31,8.89,5,-0.609200,0.890000,1.000000,88.68,removal,89.74,False,False

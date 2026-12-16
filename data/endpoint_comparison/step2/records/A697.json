@@ -1,0 +1,23 @@
+{
+ "id": "A697",
+ "doi": "10.1007/s42114-026-02019-8",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "c3314f1df4c53116e1e44b66114ca729b97db94abf956b2b6ab780bee64c842a",
+   "slices_total": 27
+  },
+  {
+   "label": "si1",
+   "sha256": "32917561d8e98bf7cee1ccae0e985fc0bb04067b22d654f7dce649d58941b7f3",
+   "slices_total": 1
+  },
+  {
+   "label": "si2",
+   "sha256": "938552091c87db962cd618e96eafd3834cc49446c5307ba45f04e75fb70dffde",
+   "slices_total": 5
+  }
+ ],
+ "paired_sets": []
+}

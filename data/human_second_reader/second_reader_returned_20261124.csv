@@ -1,0 +1,20 @@
+item_no,doi,field_name,reviewer_status
+1,10.1021/acs.est.2c08771,removal_percent,not reported
+2,10.1016/j.jclepro.2018.05.267,reported_ros_or_mechanism,not reported
+3,10.1016/j.cej.2024.152081,external_or_experimental_validation,reported
+4,10.1016/j.cej.2024.152081,reported_ros_or_mechanism,reported
+5,10.1016/j.cej.2026.178937,external_or_experimental_validation,not reported
+6,10.1016/j.jwpe.2025.107014,apparent_rate_constant,not reported
+7,10.1016/j.jwpe.2025.107014,external_or_experimental_validation,not reported
+8,10.1016/j.fuel.2021.120967,apparent_rate_constant,not reported
+9,10.1016/j.fuel.2021.120967,validation_scheme,ambiguous
+10,10.1016/j.jenvman.2026.130684,external_or_experimental_validation,not reported
+11,10.1016/j.jenvman.2026.130684,reported_ros_or_mechanism,not reported
+12,10.1016/j.cej.2023.147266,removal_percent,not reported
+13,10.1016/j.dwt.2024.100721,apparent_rate_constant,not reported
+14,10.1016/j.dwt.2024.100721,external_or_experimental_validation,not reported
+15,10.1016/j.dwt.2024.100721,reported_ros_or_mechanism,reported
+16,10.1016/j.jwpe.2022.102759,apparent_rate_constant,not reported
+17,10.1016/j.jwpe.2022.102759,external_or_experimental_validation,not reported
+18,10.1016/j.jwpe.2022.102759,reported_ros_or_mechanism,not reported
+23,10.1016/j.envres.2020.109367,apparent_rate_constant,ambiguous

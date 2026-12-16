@@ -1,0 +1,875 @@
+{
+ "id": "A274",
+ "doi": "10.1016/j.seppur.2026.138651",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "fb7102539ebc48716f46bd43c9e4f3b6349333cc512baa17a9475d698c3c7ad9",
+   "slices_total": 21
+  },
+  {
+   "label": "si1",
+   "sha256": "de83698a525c52080558b75e9b3d71f758d82b8fb79331333e701dd2f9881f6c",
+   "slices_total": 39
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "PhOH (phenol): O3 alone vs O3 + Bi2O3/CeO2(OVs), Fig. 3b-c and Fig. S14",
+   "varied": "oxidant system: ozone alone vs ozone plus 0.2 g/L Bi2O3/CeO2(OVs) catalyst",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "O3 alone",
+     "settings": "500 mL, pH 7.0, [pollutant] 30 mg/L, [O3] 30 mg/L, O3 flow 0.5 L/min, 25 C, no catalyst (Fig. 3 caption [p7.9])",
+     "parent_value": 97,
+     "parent_unit": "% removal at 30 min (read off Fig. 3b: Ct/C0 about 0.03)",
+     "carbon_value": 48.7,
+     "carbon_unit": "% mineralization (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3 + Bi2O3/CeO2(OVs)",
+     "settings": "as above plus [catalyst] 0.2 g/L (Fig. 3 caption [p7.9])",
+     "parent_value": 99.0,
+     "parent_unit": "% removal at 30 min",
+     "carbon_value": 86.7,
+     "carbon_unit": "% mineralization (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "PNP (p-nitrophenol): O3 alone vs O3 + Bi2O3/CeO2(OVs), Fig. 3b-c and Fig. S14",
+   "varied": "oxidant system: ozone alone vs ozone plus 0.2 g/L Bi2O3/CeO2(OVs) catalyst",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "O3 alone",
+     "settings": "500 mL, pH 7.0, [pollutant] 30 mg/L, [O3] 30 mg/L, O3 flow 0.5 L/min, 25 C, no catalyst (Fig. 3 caption [p7.9])",
+     "parent_value": 99.5,
+     "parent_unit": "% removal at 30 min (read off Fig. 3b: Ct/C0 about 0.005)",
+     "carbon_value": 27.6,
+     "carbon_unit": "% mineralization (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3 + Bi2O3/CeO2(OVs)",
+     "settings": "as above plus [catalyst] 0.2 g/L (Fig. 3 caption [p7.9])",
+     "parent_value": 99.8,
+     "parent_unit": "% removal at 30 min",
+     "carbon_value": 94.6,
+     "carbon_unit": "% mineralization (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "BPA (bisphenol A): O3 alone vs O3 + Bi2O3/CeO2(OVs), Fig. 3b-c and Fig. S14",
+   "varied": "oxidant system: ozone alone vs ozone plus 0.2 g/L Bi2O3/CeO2(OVs) catalyst",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "O3 alone",
+     "settings": "500 mL, pH 7.0, [pollutant] 30 mg/L, [O3] 30 mg/L, O3 flow 0.5 L/min, 25 C, no catalyst (Fig. 3 caption [p7.9])",
+     "parent_value": 85,
+     "parent_unit": "% removal at 30 min (read off Fig. 3b: Ct/C0 about 0.15)",
+     "carbon_value": 29.8,
+     "carbon_unit": "% mineralization (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3 + Bi2O3/CeO2(OVs)",
+     "settings": "as above plus [catalyst] 0.2 g/L (Fig. 3 caption [p7.9])",
+     "parent_value": 94.4,
+     "parent_unit": "% removal at 30 min",
+     "carbon_value": 70.2,
+     "carbon_unit": "% mineralization (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Quin (quinoline): O3 alone vs O3 + Bi2O3/CeO2(OVs), Fig. 3b-c and Fig. S14",
+   "varied": "oxidant system: ozone alone vs ozone plus 0.2 g/L Bi2O3/CeO2(OVs) catalyst",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "O3 alone",
+     "settings": "500 mL, pH 7.0, [pollutant] 30 mg/L, [O3] 30 mg/L, O3 flow 0.5 L/min, 25 C, no catalyst (Fig. 3 caption [p7.9])",
+     "parent_value": 82,
+     "parent_unit": "% removal at 30 min (read off Fig. 3b: Ct/C0 about 0.18)",
+     "carbon_value": 14.7,
+     "carbon_unit": "% mineralization (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3 + Bi2O3/CeO2(OVs)",
+     "settings": "as above plus [catalyst] 0.2 g/L (Fig. 3 caption [p7.9])",
+     "parent_value": 87.9,
+     "parent_unit": "% removal at 30 min",
+     "carbon_value": 66.3,
+     "carbon_unit": "% mineralization (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Py (pyridine): O3 alone vs O3 + Bi2O3/CeO2(OVs), Fig. 3b-c and Fig. S14",
+   "varied": "oxidant system: ozone alone vs ozone plus 0.2 g/L Bi2O3/CeO2(OVs) catalyst",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "O3 alone",
+     "settings": "500 mL, pH 7.0, [pollutant] 30 mg/L, [O3] 30 mg/L, O3 flow 0.5 L/min, 25 C, no catalyst (Fig. 3 caption [p7.9])",
+     "parent_value": 46,
+     "parent_unit": "% removal at 30 min (read off Fig. 3b: Ct/C0 about 0.54)",
+     "carbon_value": 6.2,
+     "carbon_unit": "% mineralization (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3 + Bi2O3/CeO2(OVs)",
+     "settings": "as above plus [catalyst] 0.2 g/L (Fig. 3 caption [p7.9])",
+     "parent_value": 58.2,
+     "parent_unit": "% removal at 30 min",
+     "carbon_value": 51.7,
+     "carbon_unit": "% mineralization (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Ind (indole): O3 alone vs O3 + Bi2O3/CeO2(OVs), Fig. 3b-c and Fig. S14",
+   "varied": "oxidant system: ozone alone vs ozone plus 0.2 g/L Bi2O3/CeO2(OVs) catalyst",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "O3 alone",
+     "settings": "500 mL, pH 7.0, [pollutant] 30 mg/L, [O3] 30 mg/L, O3 flow 0.5 L/min, 25 C, no catalyst (Fig. 3 caption [p7.9])",
+     "parent_value": 99,
+     "parent_unit": "% removal at 30 min (read off Fig. 3b: Ct/C0 about 0.01)",
+     "carbon_value": 31.1,
+     "carbon_unit": "% mineralization (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3 + Bi2O3/CeO2(OVs)",
+     "settings": "as above plus [catalyst] 0.2 g/L (Fig. 3 caption [p7.9])",
+     "parent_value": 98.7,
+     "parent_unit": "% removal at 30 min",
+     "carbon_value": 69.4,
+     "carbon_unit": "% mineralization (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "PNP: catalyst dosage 0.1-0.8 g/L, Fig. 3e and SI Fig. S16",
+   "varied": "Bi2O3/CeO2(OVs) dosage 0.1, 0.2, 0.4, 0.8 g/L",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "rate_constant"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "0.1 g/L",
+     "settings": "catalyst 0.1 g/L; other settings per Fig. 3 caption ([PNP] 30 mg/L, pH 7.0, O3 30 mg/L) or per SI Fig. S16 caption ([PNP] 100 mg/L), see notes",
+     "parent_value": 0.23072,
+     "parent_unit": "min-1 (k, printed fit equation y=0.23072x+0.59006)",
+     "carbon_value": 76.0,
+     "carbon_unit": "% mineralization",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.60]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "0.2 g/L",
+     "settings": "catalyst 0.2 g/L",
+     "parent_value": 0.24332,
+     "parent_unit": "min-1 (k, printed fit equation y=0.24332x+0.79969)",
+     "carbon_value": 94.6,
+     "carbon_unit": "% mineralization",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.60]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "0.4 g/L",
+     "settings": "catalyst 0.4 g/L",
+     "parent_value": 0.25353,
+     "parent_unit": "min-1 (k, printed fit equation y=0.25353x+0.70844)",
+     "carbon_value": 94.5,
+     "carbon_unit": "% mineralization (about, read off Fig. 3e bar)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.60]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "0.8 g/L",
+     "settings": "catalyst 0.8 g/L",
+     "parent_value": 0.22252,
+     "parent_unit": "min-1 (k, printed fit equation y=0.22252x+1.04556)",
+     "carbon_value": 93,
+     "carbon_unit": "% mineralization (about, read off Fig. 3e bar)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.60]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "PNP: ozone concentration 5-45 mg/L, Fig. 3f and SI Fig. S17",
+   "varied": "O3 concentration 5, 15, 30, 45 mg/L",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "rate_constant"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "O3 5 mg/L",
+     "settings": "[O3] 5 mg/L; [PNP] 30 mg/L, catalyst 0.2 g/L, 0.5 L/min (S17 caption: initial pH 5.0; Fig. 3 caption: pH 7.0)",
+     "parent_value": 0.12073,
+     "parent_unit": "min-1 (k of the fit whose points match this run's Ct/C0 in panel a; the printed legend of panel b gives 0.24417 for this concentration)",
+     "carbon_value": 53.7,
+     "carbon_unit": "% mineralization (data label printed on Fig. 3f)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.62]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.6]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3 15 mg/L",
+     "settings": "[O3] 15 mg/L",
+     "parent_value": 0.1527,
+     "parent_unit": "min-1 (k, printed fit equation y=0.15270x+0.42878)",
+     "carbon_value": 57.8,
+     "carbon_unit": "% mineralization (data label printed on Fig. 3f)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.62]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.6]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3 30 mg/L",
+     "settings": "[O3] 30 mg/L",
+     "parent_value": 0.24417,
+     "parent_unit": "min-1 (k of the fit whose points match this run's Ct/C0 in panel a; the printed legend of panel b gives 0.12073 for this concentration)",
+     "carbon_value": 94.6,
+     "carbon_unit": "% mineralization (data label printed on Fig. 3f)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.62]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.6]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "O3 45 mg/L",
+     "settings": "[O3] 45 mg/L",
+     "parent_value": 0.23534,
+     "parent_unit": "min-1 (k, printed fit equation y=0.23534x+0.91121)",
+     "carbon_value": 96.9,
+     "carbon_unit": "% mineralization (data label printed on Fig. 3f)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.62]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.6]",
+      "figure_read": true,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "PNP: initial PNP concentration 30-100 mg/L, Fig. 3g and SI Fig. S18",
+   "varied": "initial PNP concentration 30, 50, 70, 100 mg/L",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "rate_constant"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "PNP 30 mg/L",
+     "settings": "[PNP] 30 mg/L; catalyst 0.2 g/L, O3 30 mg/L, 0.5 L/min, initial pH 5.0 (S18 caption)",
+     "parent_value": 0.24783,
+     "parent_unit": "min-1 (k, printed fit equation y=0.24783x+0.76588)",
+     "carbon_value": 77,
+     "carbon_unit": "% mineralization (about, read off Fig. 3g)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.64]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "PNP 50 mg/L",
+     "settings": "[PNP] 50 mg/L",
+     "parent_value": 0.31276,
+     "parent_unit": "min-1 (k, printed fit equation y=0.31276x+0.01208)",
+     "carbon_value": 64,
+     "carbon_unit": "% mineralization (about, read off Fig. 3g)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.64]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "PNP 70 mg/L",
+     "settings": "[PNP] 70 mg/L",
+     "parent_value": 0.16564,
+     "parent_unit": "min-1 (k of the fit whose points match this run's Ct/C0 in panel a; the printed legend of panel b gives 0.09466 for this concentration)",
+     "carbon_value": 49,
+     "carbon_unit": "% mineralization (about, read off Fig. 3g)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.64]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "PNP 100 mg/L",
+     "settings": "[PNP] 100 mg/L",
+     "parent_value": 0.09466,
+     "parent_unit": "min-1 (k of the fit whose points match this run's Ct/C0 in panel a; the printed legend of panel b gives 0.16564 for this concentration)",
+     "carbon_value": 94.5,
+     "carbon_unit": "% mineralization (about, read off Fig. 3g)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.64]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.7]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "PNP: initial pH 3.0-11.0, Fig. 7d and SI Fig. S49",
+   "varied": "pH 3.0, 5.0, 7.0, 9.0, 11.0",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "rate_constant"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "pH 3.0",
+     "settings": "pH 3.0; catalyst 0.2 g/L, O3 30 mg/L, 0.5 L/min, 30 min; [PNP] 30 mg/L per Fig. 7 caption, 100 mg/L per SI Fig. S49 caption",
+     "parent_value": 0.19834,
+     "parent_unit": "min-1 (k, printed fit equation y=0.19834x+0.76449)",
+     "carbon_value": 76.5,
+     "carbon_unit": "% mineralization (about, read off Fig. 7d)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.136]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.9]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 5.0",
+     "settings": "pH 5.0",
+     "parent_value": 0.23345,
+     "parent_unit": "min-1 (k, printed fit equation y=0.23345x+0.94062)",
+     "carbon_value": 94.5,
+     "carbon_unit": "% mineralization (about, read off Fig. 7d)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.136]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.9]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 7.0",
+     "settings": "pH 7.0",
+     "parent_value": 0.20095,
+     "parent_unit": "min-1 (k, printed fit equation y=0.20095x+0.83247)",
+     "carbon_value": 99.5,
+     "carbon_unit": "% mineralization (about, read off Fig. 7d)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.136]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.9]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 9.0",
+     "settings": "pH 9.0",
+     "parent_value": 0.18799,
+     "parent_unit": "min-1 (k, printed fit equation y=0.18799x+0.45912)",
+     "carbon_value": 99,
+     "carbon_unit": "% mineralization (about, read off Fig. 7d)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.136]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.9]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "pH 11.0",
+     "settings": "pH 11.0",
+     "parent_value": 0.17962,
+     "parent_unit": "min-1 (k, printed fit equation y=0.17962x+0.23753)",
+     "carbon_value": 94,
+     "carbon_unit": "% mineralization (about, read off Fig. 7d)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p3.136]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.9]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "PNP: catalyst reuse, five consecutive cycles, Fig. 3h and SI Fig. S19a",
+   "varied": "number of uses of the same catalyst (1st to 5th cycle)",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "1st use of catalyst",
+     "settings": "1st cycle, each cycle 60 min on Fig. 3h; [PNP] 30 mg/L, catalyst 0.2 g/L, O3 30 mg/L, 0.5 L/min (S19 caption: initial pH 5.06; Fig. 3 caption: pH 7.0)",
+     "parent_value": 100,
+     "parent_unit": "% removal at end of cycle (about; Ct/C0 about 0 read off Fig. 3h)",
+     "carbon_value": 94.5,
+     "carbon_unit": "% mineralization (about, read off SI Fig. S19a)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p3.66]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "2nd use of catalyst",
+     "settings": "2nd cycle, each cycle 60 min on Fig. 3h; [PNP] 30 mg/L, catalyst 0.2 g/L, O3 30 mg/L, 0.5 L/min (S19 caption: initial pH 5.06; Fig. 3 caption: pH 7.0)",
+     "parent_value": 100,
+     "parent_unit": "% removal at end of cycle (about; Ct/C0 about 0 read off Fig. 3h)",
+     "carbon_value": 94,
+     "carbon_unit": "% mineralization (about, read off SI Fig. S19a)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p3.66]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "3rd use of catalyst",
+     "settings": "3rd cycle, each cycle 60 min on Fig. 3h; [PNP] 30 mg/L, catalyst 0.2 g/L, O3 30 mg/L, 0.5 L/min (S19 caption: initial pH 5.06; Fig. 3 caption: pH 7.0)",
+     "parent_value": 100,
+     "parent_unit": "% removal at end of cycle (about; Ct/C0 about 0 read off Fig. 3h)",
+     "carbon_value": 92.5,
+     "carbon_unit": "% mineralization (about, read off SI Fig. S19a)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p3.66]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "4th use of catalyst",
+     "settings": "4th cycle, each cycle 60 min on Fig. 3h; [PNP] 30 mg/L, catalyst 0.2 g/L, O3 30 mg/L, 0.5 L/min (S19 caption: initial pH 5.06; Fig. 3 caption: pH 7.0)",
+     "parent_value": 100,
+     "parent_unit": "% removal at end of cycle (about; Ct/C0 about 0 read off Fig. 3h)",
+     "carbon_value": 91.5,
+     "carbon_unit": "% mineralization (about, read off SI Fig. S19a)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p3.66]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "5th use of catalyst",
+     "settings": "5th cycle; same settings",
+     "parent_value": 99.0,
+     "parent_unit": "% degradation efficiency (printed for the five-cycle test)",
+     "carbon_value": 90.2,
+     "carbon_unit": "% mineralization",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.10]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.10]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

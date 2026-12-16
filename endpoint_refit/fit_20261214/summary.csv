@@ -1,0 +1,32 @@
+group,name,value
+all,studies,12
+all,same optimum,3
+all,different optimum,9
+printed values only,studies,12
+printed values only,same optimum,3
+printed values only,different optimum,9
+poor fit,studies,2
+poor fit,same optimum,1
+poor fit,different optimum,1
+operating conditions only (without A354),studies,11
+operating conditions only (without A354),same optimum,3
+operating conditions only (without A354),different optimum,8
+all,carbon_given_up_pp min,0
+all,carbon_given_up_pp max,7.64906
+all,distance min,0
+all,distance max,0.774597
+all,near_max_C_span min,0.7866
+all,near_max_C_span max,16.8245
+all,near_max_fraction min,3.10461e-05
+all,near_max_fraction max,0.335602
+"all, parent as removal",parent_given_up_pp min,0
+"all, parent as removal",parent_given_up_pp max,16.8088
+endpoint-swap first choice = yes,studies,5
+endpoint-swap first choice = yes,refit same optimum,1
+endpoint-swap first choice = tied,studies,0
+endpoint-swap first choice = tied,refit same optimum,0
+endpoint-swap first choice = no,studies,7
+endpoint-swap first choice = no,refit same optimum,2
+authors' equations,studies with both equations used,6
+authors' equations,same optimum,2
+authors' equations,agrees with the refit on same/different,5

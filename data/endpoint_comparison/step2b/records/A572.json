@@ -1,0 +1,90 @@
+{
+ "id": "A572",
+ "doi": "10.1007/s11244-022-01674-7",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "0f6e731ec1412b777d5367ada56f7ba7cae44114f2087e29d2fb4d02d2c8bdb2",
+   "slices_total": 6
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Catalyst use cycles RX1 (fresh CoFe2O4), RX2 (first reuse), RX3 (second reuse), Table 2",
+   "varied": "use cycle of the CoFe2O4 catalyst (fresh, first reuse, second reuse; catalyst filtered, washed and dried at 50 C between runs); otherwise the same nominal conditions: 40 ppm sodium diclofenac, 0.2 g/L catalyst, 1.2 mL/L H2O2, UVC, 25 C, 500 mL tubular reactor",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "RX1 / Rt (fresh catalyst, first use)",
+     "settings": "40 ppm sodium diclofenac, 0.2 g/L CoFe2O4 (first use), 1.2 mL/L H2O2, UVC, 25 C; values at 240 min (initial A 1.03, initial TOC 47.12 ppm)",
+     "parent_value": 0.07,
+     "parent_unit": "absorbance at 274 nm, remaining (initial 1.03)",
+     "carbon_value": 6.68,
+     "carbon_unit": "TOC, ppm, remaining (initial 47.12 ppm)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RX2 / Rv1 (first reuse of the catalyst)",
+     "settings": "same conditions, catalyst used for the second time; values at 240 min (initial A 1.01, initial TOC 44.35 ppm)",
+     "parent_value": 0.02,
+     "parent_unit": "absorbance at 274 nm, remaining (initial 1.01)",
+     "carbon_value": 9.25,
+     "carbon_unit": "TOC, ppm, remaining (initial 44.35 ppm)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "RX3 / Rv2 (second reuse of the catalyst)",
+     "settings": "same conditions, catalyst used for the third time; values at 240 min (initial A 1.01, initial TOC 55.99 ppm)",
+     "parent_value": 0.05,
+     "parent_unit": "absorbance at 274 nm, remaining (initial 1.01)",
+     "carbon_value": 8.81,
+     "carbon_unit": "TOC, ppm, remaining (initial 55.99 ppm)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.12]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.12]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

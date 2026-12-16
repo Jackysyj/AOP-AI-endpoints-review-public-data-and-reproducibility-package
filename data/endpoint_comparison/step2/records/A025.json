@@ -1,0 +1,13 @@
+{
+ "id": "A025",
+ "doi": "10.5004/dwt.2021.26797",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "267502cfa7396afdaa385e09a956b43bc165ba212763a8c5f235bec4877a38db",
+   "slices_total": 8
+  }
+ ],
+ "paired_sets": []
+}

@@ -1,0 +1,722 @@
+{
+ "_about": "Design specification per endpoint-swap study (model-side refit, protocol protocols/2026-12-13_endpoint_refit_protocol.md). One entry per study in the endpoint-swap tier-1 list. status 'design': a planned multi-factor design whose primary-set settings parse into numbers; 'not_eligible': reason given. Factor regexes read each run's printed settings string in the endpoint-swap record (comma decimals allowed). box_low/box_high: the factorial (+/-1) levels, i.e. the search region of the protocol. operating false: not an operating choice, held at the box centre during the optimum search. Levels and box limits are taken from the records' 'varied' and 'notes' fields and the paper slices cited there; written 2026-12-13 before any fitting.",
+ "M005": {
+  "status": "design",
+  "design": "Rotatable central composite design, 5 factors: 32 factorial runs, 10 axial runs (alpha 2.378), 8 centre replicates (Table S2, SI)",
+  "settings_source": "printed",
+  "coded_regex": "= *(-?[\\d.]+), *(-?[\\d.]+), *(-?[\\d.]+), *(-?[\\d.]+), *(-?[\\d.]+) *\\(Table S2\\)",
+  "factors": [
+   {
+    "name": "Temperature",
+    "unit": "degC",
+    "centre": 235.0,
+    "step": 15.0,
+    "box_low": 220.0,
+    "box_high": 250.0,
+    "operating": true
+   },
+   {
+    "name": "O2 partial pressure",
+    "unit": "MPa",
+    "centre": 1.35,
+    "step": 0.25,
+    "box_low": 1.1,
+    "box_high": 1.6,
+    "operating": true
+   },
+   {
+    "name": "Reaction time",
+    "unit": "min",
+    "centre": 90.0,
+    "step": 30.0,
+    "box_low": 60.0,
+    "box_high": 120.0,
+    "operating": true
+   },
+   {
+    "name": "Catalyst dose",
+    "unit": "g/L",
+    "centre": 7.5,
+    "step": 2.5,
+    "box_low": 5.0,
+    "box_high": 10.0,
+    "operating": true
+   },
+   {
+    "name": "Initial pH",
+    "unit": "",
+    "centre": 6.0,
+    "step": 2.0,
+    "box_low": 4.0,
+    "box_high": 8.0,
+    "operating": true
+   }
+  ],
+  "levels_note": "Coded levels from Table S2; actual = centre + step x coded. Centres and steps from the decoded runs of Table S10 and the axial levels of Table S10 (199.32/270.68 degC, 0.76/1.94 MPa, 18.65/161.35 min, 1.55/13.45 g/L, pH 1.24/10.76); Table S1 prints the pressure centre as 1.4 MPa, Table S10 as 1.35 MPa."
+ },
+ "M013": {
+  "status": "design",
+  "design": "Central composite design, 4 reagent doses: 16 factorial runs, 8 star runs (alpha 2), 3 centre replicates, plus one added run at the authors' selected optimum (Table 1)",
+  "settings_source": "printed",
+  "factors": [
+   {
+    "name": "H2O2",
+    "unit": "mg/L",
+    "regex": "\\[H2O2\\]o ([\\d.]+) mg/L",
+    "box_low": 325.0,
+    "box_high": 775.0,
+    "operating": true
+   },
+   {
+    "name": "Fe(II)",
+    "unit": "mg/L",
+    "regex": "\\[Fe\\(II\\)\\]o ([\\d.]+) mg/L",
+    "box_low": 8.75,
+    "box_high": 16.25,
+    "operating": true
+   },
+   {
+    "name": "Oxalic acid",
+    "unit": "mg/L",
+    "regex": "\\[H2C2O4\\]o ([\\d.]+) mg/L",
+    "box_low": 25.0,
+    "box_high": 75.0,
+    "operating": true
+   },
+   {
+    "name": "Persulfate",
+    "unit": "mg/L",
+    "regex": "\\[S2O8 2-\\]o ([\\d.]+) mg/L",
+    "box_low": 250.0,
+    "box_high": 750.0,
+    "operating": true
+   }
+  ],
+  "levels_note": "Factorial levels read from the run settings (experiments 1-16); star levels 100/1000, 5/20, 0/100, 0/1000 mg/L. The added run 28a (100, 20, 100, 0 mg/L) lies at a corner of the star range, outside the factorial box."
+ },
+ "M068": {
+  "status": "design",
+  "design": "Central composite design, 4 factors, 27 runs (3 centre replicates), plus 73 additional runs at intermediate levels; electro-Fenton set (Table S2, SI)",
+  "settings_source": "printed",
+  "factors": [
+   {
+    "name": "Initial pH",
+    "unit": "",
+    "regex": "pH ([\\d,.]+);",
+    "box_low": 2.5,
+    "box_high": 3.5,
+    "operating": true
+   },
+   {
+    "name": "Current",
+    "unit": "A",
+    "regex": "current ([\\d,.]+) A",
+    "box_low": 0.4,
+    "box_high": 0.8,
+    "operating": true
+   },
+   {
+    "name": "H2O2",
+    "unit": "mM",
+    "regex": "H2O2 ([\\d,.]+) mM",
+    "box_low": 68.0,
+    "box_high": 132.0,
+    "operating": true
+   },
+   {
+    "name": "Time",
+    "unit": "min",
+    "regex": "time ([\\d,.]+) min",
+    "box_low": 30.0,
+    "box_high": 60.0,
+    "operating": true
+   }
+  ],
+  "levels_note": "Factorial levels from the CCD runs (pH 2.5/3.5, 0.4/0.8 A, 68/132 mM, 30/60 min); axial 2/4, 0.2/1.0 A, 36/164 mM, 15/75 min (Methods [p3.18])."
+ },
+ "M081": {
+  "status": "design",
+  "design": "Face-centred central composite design, 4 factors: 16 factorial, 8 axial, 6 centre runs (Table 1)",
+  "settings_source": "printed",
+  "factors": [
+   {
+    "name": "BTNs loading",
+    "unit": "g/L",
+    "regex": "BTNs \\(x1\\) ([\\d.]+) g/L",
+    "box_low": 0.5,
+    "box_high": 1.5,
+    "operating": true
+   },
+   {
+    "name": "H2O2",
+    "unit": "mol/L",
+    "regex": "H2O2 \\(x2\\) ([\\d.]+) mol/L",
+    "box_low": 0.03,
+    "box_high": 0.15,
+    "operating": true
+   },
+   {
+    "name": "Initial phenolics",
+    "unit": "mg/L",
+    "regex": "PCs \\(x3\\) ([\\d.]+) mg/L",
+    "box_low": 20.0,
+    "box_high": 60.0,
+    "operating": false
+   },
+   {
+    "name": "pH",
+    "unit": "",
+    "regex": "pH \\(x4\\) ([\\d.]+)",
+    "box_low": 4.0,
+    "box_high": 11.0,
+    "operating": true
+   }
+  ],
+  "levels_note": "Levels 0.5/1/1.5 g/L, 0.03/0.09/0.15 mol/L, 20/40/60 mg/L, pH 4/7/11 (centre pH 7 is not the midpoint of 4 and 11). Run 24 prints BTNs 0.2 g/L, below the lowest design level (recorded as printed). Initial phenolics is set by diluting the wastewater: not an operating choice, held at the box centre (40 mg/L) in the search."
+ },
+ "A315": {
+  "status": "design",
+  "design": "Central composite design, 3 factors: 8 factorial, 6 axial (alpha 1.682), 6 centre runs (Table 8)",
+  "settings_source": "printed",
+  "factors": [
+   {
+    "name": "Current density",
+    "unit": "A/m2",
+    "regex": "current density ([\\d.]+) A/m2",
+    "box_low": 50.0,
+    "box_high": 150.0,
+    "operating": true
+   },
+   {
+    "name": "Initial pH",
+    "unit": "",
+    "regex": "pH ([\\d.]+),",
+    "box_low": 5.0,
+    "box_high": 9.0,
+    "operating": true
+   },
+   {
+    "name": "Time",
+    "unit": "min",
+    "regex": "time ([\\d.]+) min",
+    "box_low": 60.0,
+    "box_high": 120.0,
+    "operating": true
+   }
+  ],
+  "levels_note": "Factorial and axial levels from Table 2 of the paper (50/150 A/m2, pH 5/9, 60/120 min; axial 15.91/184.09, 3.64/10.36, 39.55/140.45)."
+ },
+ "A405": {
+  "status": "design",
+  "design": "Box-Behnken design, 3 factors, 17 runs with 5 centre replicates (Table 2), plus the authors' optimum validation run (Table 5)",
+  "settings_source": "printed",
+  "factors": [
+   {
+    "name": "B-TiO2 dose",
+    "unit": "mg/L",
+    "regex": "TiO2 dosage ([\\d.]+) mg/[lL]",
+    "box_low": 400.0,
+    "box_high": 550.0,
+    "operating": true
+   },
+   {
+    "name": "pH",
+    "unit": "",
+    "regex": "pH ([\\d.]+)",
+    "box_low": 7.0,
+    "box_high": 9.0,
+    "operating": true
+   },
+   {
+    "name": "Irradiation time",
+    "unit": "h",
+    "regex": "irradiation time ([\\d.]+) h",
+    "box_low": 3.0,
+    "box_high": 5.0,
+    "operating": true
+   }
+  ],
+  "levels_note": "Levels 400/475/550 mg/L, pH 7/8/9, 3/4/5 h. Run 17's COD is excluded as in the endpoint-swap test (value printed below the table, row not certain)."
+ },
+ "A555": {
+  "status": "design",
+  "design": "Central composite design, 4 factors, 5 levels: 16 factorial, 8 axial (alpha 2), 7 centre runs (Table 2)",
+  "settings_source": "printed",
+  "factors": [
+   {
+    "name": "Initial pH",
+    "unit": "",
+    "regex": "pH ([\\d.]+),",
+    "box_low": 5.0,
+    "box_high": 9.0,
+    "operating": true
+   },
+   {
+    "name": "Current density",
+    "unit": "A/m2",
+    "regex": "current density ([\\d.]+) A/m2",
+    "box_low": 150.0,
+    "box_high": 250.0,
+    "operating": true
+   },
+   {
+    "name": "HRT",
+    "unit": "min",
+    "regex": "HRT ([\\d.]+) min",
+    "box_low": 75.0,
+    "box_high": 125.0,
+    "operating": true
+   },
+   {
+    "name": "NaCl",
+    "unit": "g/L",
+    "regex": "NaCl ([\\d.]+) g/L",
+    "box_low": 1.5,
+    "box_high": 2.5,
+    "operating": true
+   }
+  ],
+  "levels_note": "Five levels per factor (pH 3-11, 100-300 A/m2, 50-150 min, 1-3 g/L, Table 1 [p3.10]); factorial levels are the second and fourth."
+ },
+ "A268": {
+  "status": "not_eligible",
+  "reason": "settings and values read from a bar chart (Fig. 5a-b); nine runs at 3, 5 and 4 levels of pH, H2O2 and Fe2+ that follow no named design; the record says the pH bars differ by under one pixel"
+ },
+ "M026": {
+  "status": "not_eligible",
+  "reason": "one numeric factor (Fe2+ dose), other factors fixed; values read from a figure"
+ },
+ "S53_09321": {
+  "status": "not_eligible",
+  "reason": "one numeric factor (H2O2 dose), other factors fixed"
+ },
+ "A427": {
+  "status": "not_eligible",
+  "reason": "one numeric factor (catalyst dose), other factors fixed"
+ },
+ "M065": {
+  "status": "not_eligible",
+  "reason": "one numeric factor (ozone dose), other factors fixed"
+ },
+ "A275": {
+  "status": "not_eligible",
+  "reason": "one numeric factor (pH of the ozonation step), other factors fixed"
+ },
+ "A072": {
+  "status": "not_eligible",
+  "reason": "one numeric factor (initial dye concentration, three levels)"
+ },
+ "A550": {
+  "status": "not_eligible",
+  "reason": "carbon type (categorical) crossed with one numeric factor (dose); values read from a figure"
+ },
+ "M067": {
+  "status": "not_eligible",
+  "reason": "process (categorical, with or without UV) crossed with three Fe2+ doses; six runs; values read from a figure"
+ },
+ "M064": {
+  "status": "not_eligible",
+  "reason": "categorical factors only (catalyst, quencher)"
+ },
+ "M077": {
+  "status": "not_eligible",
+  "reason": "categorical factor only (catalyst)"
+ },
+ "M086": {
+  "status": "not_eligible",
+  "reason": "categorical factor only (catalyst)"
+ },
+ "A113": {
+  "status": "not_eligible",
+  "reason": "categorical factor only (water matrix)"
+ },
+ "_about_20261214": "Entries added 2026-12-14 for the 32 new tier-1 studies of endpoint-swap step 2b (outcomes file data/endpoint_comparison/working/endswap_step1_2a_2b_outcomes_si_all_b1b2b3_20261214.csv), before any fitting, by endpoint_refit/scripts/extend_specs_20261214.py; the 12-13 entries are copied unchanged.",
+ "A015": {
+  "status": "design",
+  "design": "Central composite design, 6 factors: 64 factorial (2^6), 12 axial (alpha about 1.05), 7 centre runs; 83 runs (SI Table S5)",
+  "settings_source": "printed",
+  "factors": [
+   {
+    "name": "Initial pH",
+    "unit": "",
+    "regex": "pH ([\\d.]+);",
+    "box_low": 2.5,
+    "box_high": 9.0,
+    "operating": true
+   },
+   {
+    "name": "Catalyst dose",
+    "unit": "g/L",
+    "regex": "catalyst dosage ([\\d.]+) g/L",
+    "box_low": 0.2,
+    "box_high": 1.0,
+    "operating": true
+   },
+   {
+    "name": "Temperature",
+    "unit": "degC",
+    "regex": "temperature ([\\d.]+) ",
+    "box_low": 20.0,
+    "box_high": 60.0,
+    "operating": true
+   },
+   {
+    "name": "H2O2",
+    "unit": "g/L",
+    "regex": "H2O2 conc\\. ([\\d.]+) g/L",
+    "box_low": 0.2,
+    "box_high": 2.0,
+    "operating": true
+   },
+   {
+    "name": "Shaking speed",
+    "unit": "rpm",
+    "regex": "shaking speed ([\\d.]+) rpm",
+    "box_low": 75.0,
+    "box_high": 245.0,
+    "operating": true
+   },
+   {
+    "name": "Reaction time",
+    "unit": "min",
+    "regex": "reaction time ([\\d.]+) min",
+    "box_low": 10.0,
+    "box_high": 100.0,
+    "operating": true
+   }
+  ],
+  "levels_note": "SI Table S2 [p1.15] prints -alpha/-1/0/+1/+alpha: pH 2.3349/2.5/5.75/9.0/9.1651; catalyst 0.1796/0.20/0.6/1.0/1.02032 g/L; temperature 18.984/20/40/60/61.016 C; H2O2 0.15428/0.20/1.1/2.0/2.04572 g/L; shaking 70.682/75/160/245/249.318 rpm; time 7.714/10/55/100/102.286 min (the runs of Table S5 print the low catalyst axial level as 0.17968, per the record). Real textile wastewater; all six are operating choices. Initial COD and colour of each run are not printed (record notes)."
+ },
+ "A375": {
+  "status": "design",
+  "design": "Two-level factorial 2^3 plus 4 centre repeats, 12 runs, called a CCD by the authors; no axial runs (Table 1 [p4.5]; [p4.1]: 'factorial scheme with two levels (2^3) + 4 repetitions at the central point')",
+  "settings_source": "printed",
+  "factors": [
+   {
+    "name": "Volumetric flow rate Qv",
+    "unit": "L/h",
+    "regex": "Qv ([\\d.]+) L h-1",
+    "box_low": 55.0,
+    "box_high": 85.0,
+    "operating": true
+   },
+   {
+    "name": "Current density j",
+    "unit": "mA/cm2",
+    "regex": "j ([\\d.]+) mA cm-2",
+    "box_low": 5.0,
+    "box_high": 15.0,
+    "operating": true
+   },
+   {
+    "name": "NaCl",
+    "unit": "g/L",
+    "regex": "NaCl ([\\d.]+) g L-1",
+    "box_low": 2.0,
+    "box_high": 3.0,
+    "operating": true
+   }
+  ],
+  "levels_note": "Levels 55/70/85 L/h, 5/10/15 mA/cm2, 2.0/2.5/3.0 g/L; with only factorial and centre runs the square terms cannot be told apart, so the ladder of protocol section 3 decides the model."
+ },
+ "A668": {
+  "status": "design",
+  "design": "Box-Behnken design, 4 factors, 29 runs (Table 5 [p6.1]); [p5.6] says 5 centre points, [p5.10] says 3; Table 5 has 5 centre rows",
+  "settings_source": "printed",
+  "factors": [
+   {
+    "name": "Initial dye concentration",
+    "unit": "ppm",
+    "regex": "initial dye conc ([\\d.]+) ppm",
+    "box_low": 5.0,
+    "box_high": 100.0,
+    "operating": false
+   },
+   {
+    "name": "Catalyst dose",
+    "unit": "mg/L",
+    "regex": "catalyst dosage ([\\d.]+) mg/L",
+    "box_low": 50.0,
+    "box_high": 1500.0,
+    "operating": true
+   },
+   {
+    "name": "Reaction time",
+    "unit": "min",
+    "regex": "reaction time ([\\d.]+) min",
+    "box_low": 60.0,
+    "box_high": 300.0,
+    "operating": true
+   },
+   {
+    "name": "pH",
+    "unit": "",
+    "regex": "pH ([\\d.]+)",
+    "box_low": 2.0,
+    "box_high": 12.0,
+    "operating": true
+   }
+  ],
+  "levels_note": "Levels 5/52.5/100 ppm, 50/775/1500 mg/L, 60/180/300 min, pH 2/7/12. Initial Eosin Y concentration is set when the solution is made: not an operating choice, held at the box centre (52.5 ppm). Table 5 header prints the COD response as 'COD Removal PPM' while Eq. 6 [p10.7] calls it percentage COD removal; values 37.95-91.1 are used as % removal, as in the endpoint-swap test (source inconsistency, reported)."
+ },
+ "A731": {
+  "status": "design",
+  "design": "Box-Behnken design, 4 factors at 3 levels, 29 runs (Table 2 [p4.2]; [p3.8])",
+  "settings_source": "printed",
+  "factors": [
+   {
+    "name": "Solution pH",
+    "unit": "",
+    "regex": "solution pH ([\\d.]+)",
+    "box_low": 2.0,
+    "box_high": 10.0,
+    "operating": true
+   },
+   {
+    "name": "Irradiation time",
+    "unit": "min",
+    "regex": "irradiation time ([\\d.]+) min",
+    "box_low": 60.0,
+    "box_high": 120.0,
+    "operating": true
+   },
+   {
+    "name": "Catalyst dose",
+    "unit": "g/L",
+    "regex": "catalyst dose ([\\d.]+) g/L",
+    "box_low": 1.0,
+    "box_high": 3.0,
+    "operating": true
+   },
+   {
+    "name": "Initial CIP concentration",
+    "unit": "mg/L",
+    "regex": "initial CIP ([\\d.]+) mg/L",
+    "box_low": 5.0,
+    "box_high": 15.0,
+    "operating": false
+   }
+  ],
+  "levels_note": "Levels pH 2/6/10, 60/90/120 min, 1/2/3 g/L, 5/10/15 mg/L. Initial ciprofloxacin concentration is set when the solution is made: not an operating choice, held at the box centre (10 mg/L). In 20 of the 29 printed runs TOC removal is exactly CIP degradation minus 5.00 percentage points (counted from out_20261214_b1b2b3/designs/A731.csv; reported, not judged)."
+ },
+ "A354": {
+  "status": "design",
+  "design": "Catalyst-preparation data set of 64 rows (SI Table S3 [p4.2]); rows 1-43 have the layout of a five-factor central composite design (32 factorial, 10 axial at about +/-2.38, 1 centre; the paper does not name a design); row 44 nearly repeats row 16; rows 45-64 are four repeats each of five formulations outside that layout (Fe 0.09-0.17, NH3 4.95-5.35, PEG 0.19, t 1.25, T 26.5)",
+  "settings_source": "printed",
+  "factors": [
+   {
+    "name": "PEG addition",
+    "unit": "% (main text [p3.16])",
+    "regex": "PEG ([\\d.]+)",
+    "box_low": 0.06,
+    "box_high": 0.14,
+    "operating": true
+   },
+   {
+    "name": "t (calcination time, reader's reading of the head)",
+    "unit": "h",
+    "regex": "\\bt ([\\d.]+)",
+    "box_low": 4.0,
+    "box_high": 8.0,
+    "operating": true
+   },
+   {
+    "name": "T (aging time, reader's reading of the head)",
+    "unit": "h",
+    "regex": "\\bT ([\\d.]+)",
+    "box_low": 20.0,
+    "box_high": 28.0,
+    "operating": true
+   },
+   {
+    "name": "Ammonia addition",
+    "unit": "mL",
+    "regex": "NH3 ([\\d.]+)",
+    "box_low": 7.406,
+    "box_high": 9.522,
+    "operating": true
+   },
+   {
+    "name": "Iron doping",
+    "unit": "% (main text [p3.16])",
+    "regex": "Fe ([\\d.]+)",
+    "box_low": 0.02,
+    "box_high": 0.04,
+    "operating": true
+   }
+  ],
+  "levels_note": "Factors are catalyst-preparation variables, not reaction conditions; ozonation conditions are fixed. Counted as operating choices: section 6 of the protocol names only the initial pollutant concentration set by dilution or spiking and the water matrix as non-operating, and the endpoint-swap test classes this study's near-tie set as an operating choice (catalyst preparation). Box = factorial levels of rows 1-32. The paper says 64 catalysts were made, seven duplicate sets were discarded and 57 used ([p3.16]); Table S3 prints 64 rows and does not say which were discarded. Rows 46 and 47, and 62 and 63, are identical. Eight rows (45, 55, 56, 60-64) print parent conversion 100.0. Reaction time is not printed in Table S3 (20-min test, main [p3.6])."
+ },
+ "A082": {
+  "status": "design",
+  "design": "Taguchi L9 orthogonal array, 4 factors at 3 levels, 9 runs (Table 2 [p3.7]; Table 1 [p3.2])",
+  "settings_source": "printed",
+  "factors": [
+   {
+    "name": "pH",
+    "unit": "",
+    "regex": "pH ([\\d.]+),",
+    "box_low": 3.0,
+    "box_high": 4.0,
+    "operating": true
+   },
+   {
+    "name": "Reaction time",
+    "unit": "min",
+    "regex": "reaction time ([\\d.]+) min",
+    "box_low": 10.0,
+    "box_high": 60.0,
+    "operating": true
+   },
+   {
+    "name": "H2O2/COD",
+    "unit": "ratio",
+    "regex": "H2O2/COD ([\\d.]+)",
+    "box_low": 0.5,
+    "box_high": 1.5,
+    "operating": true
+   },
+   {
+    "name": "H2O2/Fe2+",
+    "unit": "ratio",
+    "regex": "H2O2/Fe2\\+ ([\\d.]+)",
+    "box_low": 1.5,
+    "box_high": 2.5,
+    "operating": true
+   }
+  ],
+  "levels_note": "Levels pH 3.0/3.5/4.0, 10/30/60 min, 0.5/1.0/1.5, 1.5/2.0/2.5 (ratios printed with unit 'mg L-1'). Nine runs for four three-level factors: the margins of protocol section 2 decide."
+ },
+ "A135": {
+  "status": "design",
+  "design": "Ten runs of a 2^3 rotatable central composite design with axial and centre points (Table 1 [p4.9] gives levels only, no run table; [p4.5]); the primary set holds the Tests plotted in Figs. 10-12",
+  "settings_source": "not printed for every run",
+  "factors": [
+   {
+    "name": "RB5 concentration",
+    "unit": "ppm",
+    "regex": "RB5 ([\\d.]+) ppm",
+    "box_low": 40.0,
+    "box_high": 80.0,
+    "operating": false
+   },
+   {
+    "name": "NaCl",
+    "unit": "M",
+    "regex": "NaCl ([\\d.]+) M",
+    "box_low": 0.03,
+    "box_high": 0.1,
+    "operating": true
+   },
+   {
+    "name": "Current density",
+    "unit": "mA/cm2",
+    "regex": "([\\d.]+) mA cm-2",
+    "box_low": 3.0,
+    "box_high": 10.0,
+    "operating": true
+   }
+  ],
+  "levels_note": "Levels -1.68/-1/0/+1/+1.68: 26.4/40/60/80/93.6 ppm, 0.0062/0.03/0.065/0.1/0.1238 M, 0.62/3.0/6.5/10.0/12.38 mA/cm2 ([p4.9]). The paper prints no run table. Settings are printed in the text for Tests 2, 4, 11, 18 ([p11.6], [p11.7]) and 13, 14 ([p12.3]); Tests 3, 7 and 12 have their full settings only in the figure legends (Figs. 11, 12, OCR text), with one factor in the caption; Test 9 has only its dye concentration in the Fig. 10 caption ([p10.8]), the other two factors are inferred and Fig. 10 has no legend (record notes). All ten 30-min COD values and four colour values are read from figures. Protocol section 2 item 2 (settings printed in a table or the text, not read from a figure) is not met."
+ },
+ "A041": {
+  "status": "not_eligible",
+  "reason": "single-factor series: H2O2 dose 100-700 mg/L, other conditions fixed"
+ },
+ "A094": {
+  "status": "not_eligible",
+  "reason": "single-factor series: applied current 0.2-2.0 A, other conditions at the Fenton optimum"
+ },
+ "A107": {
+  "status": "not_eligible",
+  "reason": "single-factor series: PMS dose 0.5, 1.0, 2.0 mM"
+ },
+ "A141": {
+  "status": "not_eligible",
+  "reason": "single-factor series: initial SMT concentration 10-90 mg/L"
+ },
+ "A172": {
+  "status": "not_eligible",
+  "reason": "single-factor series: H2O2 dose 0-400 mg/L at pH 3"
+ },
+ "A239": {
+  "status": "not_eligible",
+  "reason": "category comparison only: pretreatment before UF (none, VUV, VUV/H2O2, VUV/chlorine, VUV/PS)"
+ },
+ "A267": {
+  "status": "not_eligible",
+  "reason": "catalyst reuse cycles 1-10 x process (Fenton, photo-Fenton): no numeric operating factor varied by design"
+ },
+ "A274": {
+  "status": "not_eligible",
+  "reason": "single-factor series: pH 3-11"
+ },
+ "A295": {
+  "status": "not_eligible",
+  "reason": "validation runs of GA-proposed conditions: only the oxalate/Fe3+ ratio R varies (9.4-10.2), Fe3+ fixed"
+ },
+ "A308": {
+  "status": "not_eligible",
+  "reason": "one-factor-at-a-time groups within four oxidant systems (category factor: UV/H2O2 or UV/PS, with or without Fe(II)); values are heatmap cell labels"
+ },
+ "A345": {
+  "status": "not_eligible",
+  "reason": "electrode configuration comparison (category) with Fe loading of the anode preparation as the only number"
+ },
+ "A368": {
+  "status": "not_eligible",
+  "reason": "three optimised conditions (RSM optimum and two cost-reduced optima), not a design table; three runs cannot support even the linear model"
+ },
+ "A417": {
+  "status": "not_eligible",
+  "reason": "reaction-time series x activated-carbon type (category): one numeric factor only"
+ },
+ "A446": {
+  "status": "not_eligible",
+  "reason": "catalyst reuse cycles 1-5, operating settings the same"
+ },
+ "A477": {
+  "status": "not_eligible",
+  "reason": "three different real wastewaters under the same conditions (water matrix only)"
+ },
+ "A478": {
+  "status": "not_eligible",
+  "reason": "applied current (0.35, 0.55, 0.75 A) x process (EF alone or with sepiolite, category): one numeric factor only"
+ },
+ "A524": {
+  "status": "not_eligible",
+  "reason": "category comparison only: oxygen injection method"
+ },
+ "A525": {
+  "status": "not_eligible",
+  "reason": "single-factor series: initial dye concentration 50-100 mg/L"
+ },
+ "A530": {
+  "status": "not_eligible",
+  "reason": "category comparison only: catalyst"
+ },
+ "A564": {
+  "status": "not_eligible",
+  "reason": "category comparison only: added metal ion"
+ },
+ "A572": {
+  "status": "not_eligible",
+  "reason": "catalyst use cycles (fresh, first and second reuse), nominal settings the same"
+ },
+ "A578": {
+  "status": "not_eligible",
+  "reason": "four leachate streams (water matrix) x two oxidant conditions: no design over numeric operating factors"
+ },
+ "A663": {
+  "status": "not_eligible",
+  "reason": "category comparison only: eleven oxidant/activation systems and season"
+ },
+ "A683": {
+  "status": "not_eligible",
+  "reason": "category comparison only: catalyst"
+ },
+ "A718": {
+  "status": "not_eligible",
+  "reason": "single-factor series: nZVI dose 40-250 mg/L, H2O2 tied to it at five times the nZVI dose"
+ }
+}

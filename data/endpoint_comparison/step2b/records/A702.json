@@ -1,0 +1,18 @@
+{
+ "id": "A702",
+ "doi": "10.1016/j.mssp.2021.105725",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "36635e51c756be3ca53ba4f96576c10ec3ea5e12bf19e900e10994720881437b",
+   "slices_total": 15
+  },
+  {
+   "label": "si1",
+   "sha256": "b399f0f85616117fcad723b1c36d4317eafdb0c771eeb985db4e969ee5bd4fc1",
+   "slices_total": 1
+  }
+ ],
+ "paired_sets": []
+}

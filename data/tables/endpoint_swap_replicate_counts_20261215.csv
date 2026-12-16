@@ -1,0 +1,13 @@
+name,value,definition
+sets_with_replicates,12,analyzed sets with two or more runs at one setting of every design factor
+first_choice_changed,0,"of these, sets whose first choice (yes, tied, no) changes when replicate runs are averaged first"
+with_gap,7,"of the sets with replicates, sets giving up some TOC or COD removal"
+gap_gt_2sd,5,"of these, the removal given up exceeds twice the pooled standard deviation of TOC or COD removal among the replicates"
+gap_gt_rl,4,"of these, it exceeds 2.8 standard deviations (repeatability limit, ISO 5725)"
+sd_factor,2,threshold used to describe the removal given up against the replicate scatter (standard deviations)
+rl_factor,2.8,"repeatability limit of ISO 5725: 2.8 times the repeatability standard deviation, the difference that two single results exceed in about 5% of cases"
+best_is_replicate,2,"of the sets with replicates, sets in which a replicated setting is first by the parent measure or by TOC or COD removal: M068, A354"
+sd_min,0.2,"smallest pooled replicate standard deviation of TOC or COD removal, percentage points"
+sd_max,6.9,"largest pooled replicate standard deviation of TOC or COD removal, percentage points"
+gap_gt_2sd_min,1.9,"smallest removal given up among the sets in which it exceeds two standard deviations, percentage points"
+gap_gt_2sd_max,9.8,"largest removal given up among them, percentage points"

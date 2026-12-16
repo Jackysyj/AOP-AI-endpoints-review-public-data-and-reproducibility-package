@@ -1,0 +1,102 @@
+name,value,definition
+studies_coded,52,AI studies of AOPs coded on the 28-field scheme
+own_experiments,33,studies modelling the authors' own experiments (two with a minority of literature records)
+own_mixed,2,"of these, studies that add a minority of literature records"
+literature_compiled,17,studies modelling literature-compiled data
+first_year,2015,earliest publication year among the coded studies
+computed_descriptors,2,studies modelling computed descriptors
+with_si_files,35,"coded studies with at least one SI file available (first pass, plus SI files read in 2026-12)"
+with_si_files_first_pass,20,coded studies with an SI file in the first reading pass
+si_pass_checked,32,"coded studies without an SI file in the first pass, whose publisher pages were checked for SI in 2026-12"
+si_pass_read,15,coded studies whose SI files were read in 2026-12
+si_pass_no_si,15,"of those checked, studies whose publisher page offers no SI (printed as a word)"
+si_pass_not_obtained,2,"of those checked, studies whose SI could not be downloaded; coded from the main text (printed as a word)"
+si_pass_changed,9,"of these, records with at least one field changed by the SI"
+si_pass_field_changes,17,fields changed by the SI reading of 2026-12
+files_read,93,main-text and SI files in the reading pass
+papers_read,63,papers read in the pass (the coded studies and 11 read for claim checks only)
+quotes_checked,2466,verbatim quotes checked at their page and block
+figures_opened,383,figure images opened by readers
+claim_units_checked,97,manuscript statements checked against cited sources
+claim_units_partly,19,statements found only partly supported and rewritten
+claim_treatment,45,studies claiming treatment-performance prediction
+claim_treatment_tocod,12,"of these, TOC or COD measured"
+claim_treatment_realwater,8,"of these, any real water"
+claim_treatment_grouped_external,8,"of these, grouped or external test"
+claim_treatment_prospective,15,"of these, prospective wet test"
+claim_mechanism,20,studies claiming mechanism insight
+claim_mechanism_wet,6,"of these, quenching, probe or EPR"
+claim_design,24,studies claiming design guidance or screening
+claim_design_made,6,"of these, proposed material made"
+claim_control,3,studies claiming operation or control
+tocod_measured,14,TOC or COD measured
+products_measured,9,transformation products measured
+toxicity_bioassay,4,toxicity by bioassay
+real_water,12,any real water
+real_water_only,5,A6 coded only real wastewater or only real water dosed with the target (12-11 checker)
+lab_water_trigger,47,Table 3 trigger: studies not using only a real water (all coded studies minus real_water_only)
+lab_trigger_realww,2,"Table 3 lab-water row: of the lab_water_trigger studies, those that also used a real wastewater (12-11 recheck)"
+lab_trigger_spiked,5,"Table 3 lab-water row: of the lab_water_trigger studies, those that also used a real water dosed with the target and no real wastewater"
+pilot,4,pilot scale
+random_or_cv,50,random split or cross-validation
+grouped,5,grouped split
+external,6,external data
+pre_split,25,preprocessing on all data before the split
+pre_split_lit,12,"of literature-data studies, preprocessing before split"
+at_optimum,22,wet run at the model-selected optimum
+at_optimum_own,16,"of own-data studies, wet run at the optimum"
+new_conditions,12,prospective new conditions
+material_made,6,model-proposed material made and tested
+realwater_test,4,model choice tested in real water
+other_lab,3,another laboratory's published data or a larger scale used to test the model
+no_wet_check,20,no wet check of any kind
+no_wet_check_own,15,"of own-data studies, no wet check"
+score_test_own,14,own-data studies whose printed score is a test-set score
+score_unstated_own,17,own-data studies whose printed score is pooled or not tied to a split
+score_test_lit,11,literature-data studies with a test-set score
+r_as_r2_own,4,own-data studies printing R where R2 is stated
+r_flag_own,11,"own-data studies printing R as or instead of R2, or where R and R2 cannot be told apart"
+heldout_r2_n,27,studies with a held-out R2 printed as R2
+heldout_r2_min,0.7172,lowest held-out R2 printed
+heldout_r2_max,0.9999,highest held-out R2 printed
+attribution,44,"model attribution (SHAP, importance, sensitivity, partial dependence)"
+attribution_wet,13,"attribution with quenching, probe or EPR"
+attribution_nowet,31,"attribution without quenching, probe or EPR"
+as_mechanism,14,attribution read as mechanism
+as_mechanism_nowet,12,"attribution read as mechanism, no quenching, probe or EPR"
+wet_mechanism,15,"quenching, probe or EPR"
+data_available,23,data in a repository or in full in the paper or SI
+code_public,7,code in a public repository
+min_not_measured,38,TOC or COD not measured
+min_is_endpoint,6,TOC or COD is the modelled endpoint
+min_same_solution,3,TOC or COD on the same solution as the modelled parent or color
+min_other_matrix,2,TOC or COD only in another matrix
+min_unclear,3,"TOC or COD, relation to the modelled endpoint not stated"
+records_median_own,53.0,"median modelling records, own-data studies printing a count"
+records_median_lit,912.0,"median modelling records, literature-data studies"
+records_max_lit,6895,largest literature-compiled dataset
+as_mechanism_lit,8,literature-data studies reading attribution as mechanism
+as_mechanism_own,6,own-data studies reading attribution as mechanism
+as_mechanism_wet,2,"attribution read as mechanism, with quenching, probe or EPR"
+parent_endpoint,21,studies modelling a parent compound
+parent_tocod,3,"of these, TOC or COD"
+parent_products,3,"of these, products"
+parent_tox,1,"of these, bioassay toxicity"
+lit_model_tocod,0,"literature-data studies modelling TOC, COD or a bulk measure"
+lit_model_products,2,literature-data studies modelling products or pathways
+lit_model_toxicity,0,literature-data studies modelling toxicity
+headline_parent,32,"headline removal is a parent, color or lumped-parent removal"
+headline_parent_ge90,26,"of these, headline 90% or more"
+headline_parent_ge95,16,"of these, headline 95% or more"
+headline_parent_ge99,7,"of these, headline 99% or more"
+selective_studies,7,"studies stating a selective oxidant dominates or contributes, or modelling one"
+selective_tocod,1,"of these, TOC or COD measured"
+studies_since2024,32,studies published in 2024 or later
+studies_before2024,20,studies published before 2024
+selective_since2024,7,selective studies published in 2024 or later
+selective_before2024,0,selective studies published before 2024
+selective_model_only,2,"selective studies with no quenching, probe or EPR test of their own (E1 has none of these; 12-11 checker: counted by E1, not by the note)"
+coded_fields,28,fields in the coding scheme
+worksheet_items,19,second-reader items (12 core fields; the items of the retracted study are left out)
+ledger_studies,12,studies in the second-reader subset (without the retracted study)
+ledger_fields,12,core fields in the second-reader subset

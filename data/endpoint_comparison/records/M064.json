@@ -1,0 +1,1928 @@
+{
+ "id": "M064",
+ "doi": "10.1016/j.watres.2025.123572",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "a54a6ec4b8f077ad9f69d7ee6a160db93742cbfab5b3455c221bf97755b124ff",
+   "slices_total": 16
+  },
+  {
+   "label": "si1",
+   "sha256": "bbf5feacefc78e84efd46bc9184b3c8ad3d8f6a460bb532f82b0f7f98700483b",
+   "slices_total": 77
+  },
+  {
+   "label": "si2",
+   "sha256": "f66eea7a62450a361dc1e60f0d793c3c04f19c85b183a994845cda5b461fe818",
+   "slices_total": 26
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "acetylphenothiazine: six catalyst/quencher systems, parent from Fig. S23 (SI) paired with TOC from Fig. 2(b2)-(g2) (main)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA dosed in advance)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.3,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.43,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.131] Fig. S23 panel (a1), image page_0_image_130.jpg, series P241 at 90 min; caption [p1.132]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 1 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 2.7,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.33,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.131] Fig. S23 panel (b1), image page_0_image_130.jpg, series P241 at 90 min; caption [p1.132]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 1 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 1.5,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.34,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.131] Fig. S23 panel (c1), image page_0_image_130.jpg, series P241 at 90 min; caption [p1.132]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 1 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.2,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.53,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.131] Fig. S23 panel (a2), image page_0_image_130.jpg, series P241 at 90 min; caption [p1.132]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 1 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.2,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.47,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.131] Fig. S23 panel (b2), image page_0_image_130.jpg, series P241 at 90 min; caption [p1.132]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 1 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 9.7,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.23,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.131] Fig. S23 panel (c2), image page_0_image_130.jpg, series P241 at 90 min; caption [p1.132]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 1 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "chlorphenothiazine: six catalyst/quencher systems, parent from Fig. S24 (SI) paired with TOC from Fig. 2(b2)-(g2) (main)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA dosed in advance)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.2,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.3,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.133] Fig. S24 panel (a1), image page_0_image_132.jpg, series P233.5 at 90 min; caption [p1.134]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 2 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 4.6,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.17,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.133] Fig. S24 panel (b1), image page_0_image_132.jpg, series P233.5 at 90 min; caption [p1.134]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 2 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.6,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.23,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.133] Fig. S24 panel (c1), image page_0_image_132.jpg, series P233.5 at 90 min; caption [p1.134]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 2 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.3,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.27,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.133] Fig. S24 panel (a2), image page_0_image_132.jpg, series P233.5 at 90 min; caption [p1.134]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 2 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.5,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.15,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.133] Fig. S24 panel (b2), image page_0_image_132.jpg, series P233.5 at 90 min; caption [p1.134]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 2 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 8.1,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.17,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.133] Fig. S24 panel (c2), image page_0_image_132.jpg, series P233.5 at 90 min; caption [p1.134]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 2 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "cyanophenothiazine: six catalyst/quencher systems, parent from Fig. S25 (SI) paired with TOC from Fig. 2(b2)-(g2) (main)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA dosed in advance)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.2,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.46,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.135] Fig. S25 panel (a1), image page_0_image_134.jpg, series P224 at 90 min; caption [p1.136]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 3 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 2.6,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.34,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.135] Fig. S25 panel (b1), image page_0_image_134.jpg, series P224 at 90 min; caption [p1.136]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 3 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.8,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.37,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.135] Fig. S25 panel (c1), image page_0_image_134.jpg, series P224 at 90 min; caption [p1.136]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 3 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.2,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.6,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.135] Fig. S25 panel (a2), image page_0_image_134.jpg, series P224 at 90 min; caption [p1.136]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 3 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.2,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.52,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.135] Fig. S25 panel (b2), image page_0_image_134.jpg, series P224 at 90 min; caption [p1.136]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 3 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 8.0,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.25,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.135] Fig. S25 panel (c2), image page_0_image_134.jpg, series P224 at 90 min; caption [p1.136]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 3 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "methoxyphenothiazine: six catalyst/quencher systems, parent from Fig. S26 (SI) paired with TOC from Fig. 2(b2)-(g2) (main)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA dosed in advance)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.4,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.28,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.137] Fig. S26 panel (a1), image page_0_image_136.jpg, series P229 at 90 min; caption [p1.138]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 4 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 6.4,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.21,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.137] Fig. S26 panel (b1), image page_0_image_136.jpg, series P229 at 90 min; caption [p1.138]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 4 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.8,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.25,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.137] Fig. S26 panel (c1), image page_0_image_136.jpg, series P229 at 90 min; caption [p1.138]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 4 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.5,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.55,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.137] Fig. S26 panel (a2), image page_0_image_136.jpg, series P229 at 90 min; caption [p1.138]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 4 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.5,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.51,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.137] Fig. S26 panel (b2), image page_0_image_136.jpg, series P229 at 90 min; caption [p1.138]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 4 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 7.9,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.23,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.137] Fig. S26 panel (c2), image page_0_image_136.jpg, series P229 at 90 min; caption [p1.138]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 4 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "methylthiophenothiazine: six catalyst/quencher systems, parent from Fig. S27 (SI) paired with TOC from Fig. 2(b2)-(g2) (main)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA dosed in advance)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.2,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.29,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.139] Fig. S27 panel (a1), image page_0_image_138.jpg, series P245 at 90 min; caption [p1.140]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 5 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 4.3,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.21,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.139] Fig. S27 panel (b1), image page_0_image_138.jpg, series P245 at 90 min; caption [p1.140]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 5 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 1.2,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.26,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.139] Fig. S27 panel (c1), image page_0_image_138.jpg, series P245 at 90 min; caption [p1.140]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 5 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.1,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.56,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.139] Fig. S27 panel (a2), image page_0_image_138.jpg, series P245 at 90 min; caption [p1.140]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 5 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.2,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.43,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.139] Fig. S27 panel (b2), image page_0_image_138.jpg, series P245 at 90 min; caption [p1.140]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 5 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 7.9,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.26,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.139] Fig. S27 panel (c2), image page_0_image_138.jpg, series P245 at 90 min; caption [p1.140]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 5 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "phenothiazine: six catalyst/quencher systems, parent from Fig. S28 (SI) paired with TOC from Fig. 2(b2)-(g2) (main)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA dosed in advance)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.3,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.33,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.141] Fig. S28 panel (a1), image page_0_image_140.jpg, series P199 at 90 min; caption [p1.142]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 6 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 5.2,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.26,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.141] Fig. S28 panel (b1), image page_0_image_140.jpg, series P199 at 90 min; caption [p1.142]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 6 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 1.0,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.26,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.141] Fig. S28 panel (c1), image page_0_image_140.jpg, series P199 at 90 min; caption [p1.142]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 6 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.1,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.5,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.141] Fig. S28 panel (a2), image page_0_image_140.jpg, series P199 at 90 min; caption [p1.142]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 6 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.4,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.44,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.141] Fig. S28 panel (b2), image page_0_image_140.jpg, series P199 at 90 min; caption [p1.142]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 6 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 9.8,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.2,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.141] Fig. S28 panel (c2), image page_0_image_140.jpg, series P199 at 90 min; caption [p1.142]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 6 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "phenoxazine: six catalyst/quencher systems, parent from Fig. S29 (SI) paired with TOC from Fig. 2(b2)-(g2) (main)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA dosed in advance)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.2,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.32,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.143] Fig. S29 panel (a1), image page_0_image_142.jpg, series P183 at 90 min; caption [p1.144]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 7 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 6.2,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.19,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.143] Fig. S29 panel (b1), image page_0_image_142.jpg, series P183 at 90 min; caption [p1.144]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 7 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.4,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.27,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.143] Fig. S29 panel (c1), image page_0_image_142.jpg, series P183 at 90 min; caption [p1.144]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 7 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.3,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.24,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.143] Fig. S29 panel (a2), image page_0_image_142.jpg, series P183 at 90 min; caption [p1.144]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 7 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 0.7,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.21,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.143] Fig. S29 panel (b2), image page_0_image_142.jpg, series P183 at 90 min; caption [p1.144]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 7 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C; target 20 uM at 0 min (figure axis)",
+     "parent_value": 7.1,
+     "parent_unit": "uM remaining at 90 min (initial 20 uM)",
+     "carbon_value": 0.18,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)'; bars rise with time, read as fraction removed)",
+     "parent_source": {
+      "file": "si2",
+      "locator": "[p1.143] Fig. S29 panel (c2), image page_0_image_142.jpg, series P183 at 90 min; caption [p1.144]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 7 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "acetylphenothiazine: six catalyst/quencher systems, summed residual concentration and TOC in the same panels of Fig. 2(b2)-(g2)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": 8.3,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.43,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, line 'Acetylphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 1 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": 10.5,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.33,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, line 'Acetylphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 1 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": 9.5,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.34,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, line 'Acetylphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 1 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.53,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, line 'Acetylphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 1 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.47,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, line 'Acetylphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 1 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.23,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, line 'Acetylphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 1 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "chlorphenothiazine: six catalyst/quencher systems, summed residual concentration and TOC in the same panels of Fig. 2(b2)-(g2)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.3,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, line 'Chlorphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 2 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": 12.8,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.17,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, line 'Chlorphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 2 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.23,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, line 'Chlorphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 2 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": 12.2,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.27,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, line 'Chlorphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 2 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": 13.0,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.15,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, line 'Chlorphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 2 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.17,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, line 'Chlorphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 2 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "cyanophenothiazine: six catalyst/quencher systems, summed residual concentration and TOC in the same panels of Fig. 2(b2)-(g2)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": 7.4,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.46,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, line 'Cyanophenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 3 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": 10.2,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.34,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, line 'Cyanophenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 3 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": 8.4,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.37,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, line 'Cyanophenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 3 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.6,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, line 'Cyanophenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 3 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.52,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, line 'Cyanophenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 3 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.25,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, line 'Cyanophenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 3 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "methoxyphenothiazine: six catalyst/quencher systems, summed residual concentration and TOC in the same panels of Fig. 2(b2)-(g2)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.28,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, line 'Methoxyphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 4 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.21,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, line 'Methoxyphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 4 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.25,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, line 'Methoxyphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 4 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.55,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, line 'Methoxyphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 4 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.51,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, line 'Methoxyphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 4 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.23,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, line 'Methoxyphenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 4 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "methylthiophenothiazine: six catalyst/quencher systems, summed residual concentration and TOC in the same panels of Fig. 2(b2)-(g2)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.29,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, line 'Methylthiophenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 5 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.21,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, line 'Methylthiophenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 5 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.26,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, line 'Methylthiophenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 5 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.56,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, line 'Methylthiophenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 5 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.43,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, line 'Methylthiophenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 5 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.26,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, line 'Methylthiophenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 5 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "phenothiazine: six catalyst/quencher systems, summed residual concentration and TOC in the same panels of Fig. 2(b2)-(g2)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.33,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, line 'Phenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 6 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.26,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, line 'Phenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 6 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.26,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, line 'Phenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 6 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": 7.3,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.5,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, line 'Phenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 6 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": 7.8,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.44,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, line 'Phenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 6 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.2,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, line 'Phenothiazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 6 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "phenoxazine: six catalyst/quencher systems, summed residual concentration and TOC in the same panels of Fig. 2(b2)-(g2)",
+   "varied": "catalyst (Co3O4 vs CoS, 50 mg/L, with PMS 0.5 mM) crossed with quencher (none, 0.1 M MeOH, 0.1 M FFA)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "Co3O4/PMS, no quencher",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": 10.6,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.32,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, line 'Phenoxazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.3] Fig. 2(b2), image page_4_chart_5.jpg, bar 7 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + MeOH",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.19,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, line 'Phenoxazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.7] Fig. 2(c2), image page_4_chart_9.jpg, bar 7 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "Co3O4/PMS + FFA",
+     "settings": "Co3O4 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": null,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.27,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, line 'Phenoxazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.11] Fig. 2(d2), image page_4_chart_13.jpg, bar 7 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS, no quencher",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, no quencher, initial pH 7, 25 C, 100 mL",
+     "parent_value": 11.7,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.24,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, line 'Phenoxazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.6] Fig. 2(e2), image page_4_chart_8.jpg, bar 7 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + MeOH",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M MeOH dosed in advance, initial pH 7, 25 C",
+     "parent_value": 12.0,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.21,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, line 'Phenoxazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9] Fig. 2(f2), image page_4_chart_11.jpg, bar 7 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "CoS/PMS + FFA",
+     "settings": "CoS 50 mg/L + PMS 0.5 mM, 0.1 M FFA dosed in advance, initial pH 7, 25 C",
+     "parent_value": 13.9,
+     "parent_unit": "uM, sum of residual concentration of parent plus detected by-products at 90 min (null = line not separable, see notes)",
+     "carbon_value": 0.18,
+     "carbon_unit": "TOC removal, fraction (axis 'TOC Removal (Ct/C0)')",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, line 'Phenoxazine' at 90 min (left axis 'Sum of Residual Concentration'); caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.13] Fig. 2(g2), image page_4_chart_15.jpg, bar 7 of 7 at 90 min; caption [p5.13]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  }
+ ]
+}

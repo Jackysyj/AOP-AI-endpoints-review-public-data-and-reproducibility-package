@@ -1,0 +1,275 @@
+{
+ "id": "A375",
+ "doi": "10.1016/j.jwpe.2025.107743",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "32a54a2e7188165bbc88deb441fe74945eff7d11e7a2713ce8743b7c6cd615eb",
+   "slices_total": 20
+  },
+  {
+   "label": "si1",
+   "sha256": "43a07ae5d7f4efffd889985a7dcccd52e50b061f8b3685e6786e0db5989d5670",
+   "slices_total": 5
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "CCD design runs (2^3 factorial + 4 centre-point repeats, 12 runs), Table 1",
+   "varied": "volumetric flow rate Qv (55 / 70 / 85 L h-1), applied current density j (5 / 10 / 15 mA cm-2) and NaCl supporting-electrolyte concentration (2.0 / 2.5 / 3.0 g L-1); runs 9-12 are replicated centre points",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "run 1",
+     "settings": "Qv 55 L h-1, j 5 mA cm-2, NaCl 2.0 g L-1 (coded X1, X2, X3 = -1, -1, -1); 60 min electrolysis",
+     "parent_value": 49.32,
+     "parent_unit": "% TP (total phenols) removal at 60 min",
+     "carbon_value": 25.26,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 2",
+     "settings": "Qv 85 L h-1, j 5 mA cm-2, NaCl 2.0 g L-1 (coded X1, X2, X3 = +1, -1, -1); 60 min electrolysis",
+     "parent_value": 22.04,
+     "parent_unit": "% TP (total phenols) removal at 60 min",
+     "carbon_value": 18.23,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 3",
+     "settings": "Qv 55 L h-1, j 15 mA cm-2, NaCl 2.0 g L-1 (coded X1, X2, X3 = -1, +1, -1); 60 min electrolysis",
+     "parent_value": 71.12,
+     "parent_unit": "% TP (total phenols) removal at 60 min",
+     "carbon_value": 33.11,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 4",
+     "settings": "Qv 85 L h-1, j 15 mA cm-2, NaCl 2.0 g L-1 (coded X1, X2, X3 = +1, +1, -1); 60 min electrolysis",
+     "parent_value": 89.62,
+     "parent_unit": "% TP (total phenols) removal at 60 min",
+     "carbon_value": 46.24,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 5",
+     "settings": "Qv 55 L h-1, j 5 mA cm-2, NaCl 3.0 g L-1 (coded X1, X2, X3 = -1, -1, +1); 60 min electrolysis",
+     "parent_value": 77.63,
+     "parent_unit": "% TP (total phenols) removal at 60 min",
+     "carbon_value": 27.85,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 6",
+     "settings": "Qv 85 L h-1, j 5 mA cm-2, NaCl 3.0 g L-1 (coded X1, X2, X3 = +1, -1, +1); 60 min electrolysis",
+     "parent_value": 56.79,
+     "parent_unit": "% TP (total phenols) removal at 60 min",
+     "carbon_value": 23.53,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 7",
+     "settings": "Qv 55 L h-1, j 15 mA cm-2, NaCl 3.0 g L-1 (coded X1, X2, X3 = -1, +1, +1); 60 min electrolysis",
+     "parent_value": 98.03,
+     "parent_unit": "% TP (total phenols) removal at 60 min",
+     "carbon_value": 60.24,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 8",
+     "settings": "Qv 85 L h-1, j 15 mA cm-2, NaCl 3.0 g L-1 (coded X1, X2, X3 = +1, +1, +1); 60 min electrolysis",
+     "parent_value": 98.65,
+     "parent_unit": "% TP (total phenols) removal at 60 min",
+     "carbon_value": 57.77,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 9 (centre point)",
+     "settings": "Qv 70 L h-1, j 10 mA cm-2, NaCl 2.5 g L-1 (coded X1, X2, X3 = 0, 0, 0); 60 min electrolysis",
+     "parent_value": 84.57,
+     "parent_unit": "% TP (total phenols) removal at 60 min",
+     "carbon_value": 38.81,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 10 (centre point)",
+     "settings": "Qv 70 L h-1, j 10 mA cm-2, NaCl 2.5 g L-1 (coded X1, X2, X3 = 0, 0, 0); 60 min electrolysis",
+     "parent_value": 85.47,
+     "parent_unit": "% TP (total phenols) removal at 60 min",
+     "carbon_value": 40.05,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 11 (centre point)",
+     "settings": "Qv 70 L h-1, j 10 mA cm-2, NaCl 2.5 g L-1 (coded X1, X2, X3 = 0, 0, 0); 60 min electrolysis",
+     "parent_value": 84.83,
+     "parent_unit": "% TP (total phenols) removal at 60 min",
+     "carbon_value": 39.89,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 12 (centre point)",
+     "settings": "Qv 70 L h-1, j 10 mA cm-2, NaCl 2.5 g L-1 (coded X1, X2, X3 = 0, 0, 0); 60 min electrolysis",
+     "parent_value": 83.0,
+     "parent_unit": "% TP (total phenols) removal at 60 min",
+     "carbon_value": 38.93,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.5]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+paper_id,unit_id,label,pollutant,parent_metric,parent_value,parent_unit,parent_time_min,parent_source,parent_locator,toc_metric,toc_value_pct,toc_time_min,toc_source,toc_locator,choice_sets
+P244,U1,"CuO1-x/SiO2-300/PMS, standard conditions (0.1 g/L catalyst, 0.3 g/L PMS, 20 mg/L TC, 25 C, unadjusted pH)",tetracycline (TC),removal_pct,97.1,%,40,text,[p4.5],TOC,40.8,40,text,[p9.9],
+P397,U1,"PMS alone (no catalyst), batch, pH 7",bisphenol A,k_obs,0.007,min-1,20,figure_label,[p7.2],TOC,2.75,60,figure_label,[p7.4],G2
+P397,U2,"Ti3AlC2 MAX/PMS, batch, pH 7",bisphenol A,k_obs,0.024,min-1,20,figure_label,[p7.2],TOC,5.22,60,figure_label,[p7.4],G1
+P397,U3,"MXene (Ti3C2Tx)/PMS, batch, pH 7",bisphenol A,k_obs,0.088,min-1,20,figure_label,[p7.2],TOC,18.4,60,figure_label,[p7.4],G1
+P397,U4,"Fe-MXene/PMS (Fe single site), batch, pH 7",bisphenol A,k_obs,0.067,min-1,20,text,[p7.10],TOC,22.42,60,figure_label,[p7.4],G1
+P397,U5,"V-MXene/PMS (V single site), batch, pH 7",bisphenol A,k_obs,0.093,min-1,20,figure_label,[p7.2],TOC,32.96,60,figure_label,[p7.4],G1
+P397,U6,"Fe-Mn-MXene/PMS, batch, pH 7",bisphenol A,k_obs,0.064,min-1,20,text,[p7.10],TOC,14.29,60,figure_label,[p7.4],G1
+P397,U7,"Mn-V-MXene/PMS, batch, pH 7",bisphenol A,k_obs,0.55,min-1,20,text,[p7.10],TOC,60.81,60,figure_label,[p7.4],G1
+P397,U8,"Fe-V-MXene/PMS (Fe-V dual site), batch, pH 7",bisphenol A,k_obs,0.98,min-1,20,text,[p7.10],TOC,68.56,60,text,[p7.10],G1;G2
+P397,U9,"Fe-V-MXene/PMS/PVDF membrane, continuous flow, pH 9.1",bisphenol A,removal_pct,88.0,%,480,text,[p11.3],TOC,60.0,480,text,[p11.3],
+P018,U1,"2CoWO4/g-C3N4/PMS/vis, TCH 20 mg/L, catalyst 0.04 g/L, PMS 3 mM",tetracycline hydrochloride (TCH),removal_pct,99.9,%,10,text,[p6.1],mineralization_unspecified,59.8,,text,[p1.9],
+P233,U1,"Fe(II) 2 uM / MoS2@PANI-2 20 mg/L / PMS 0.5 mM, pH 6.4 (standard conditions)",thiamphenicol (TAP),removal_pct,99.07,%,60,text,[p9.11],TOC,21.9,60,text,[p12.2],
+P371,U1,"Mn(II)-NTA/PMS in air, pH 8.2 (standard conditions)",sulfadiazine (SDZ),removal_pct,97.0,%,30,text,[p2.17],TOC,8.0,,text,[p10.3],
+P307,U1,"Fe1/TiO2-OV/PMS/vis light, phenol 10 mg/L, optimal conditions",phenol,removal_pct,91.8,%,80,text,[p7.5],TOC,66.0,,text,[p7.5],
+P268,U1,"HC-1S-A-3 (2.0 wt% Co)/PMS, standard conditions (5 mg/L CIP, 0.5 g/L cat, 0.4 g/L PMS, natural pH 3)",ciprofloxacin (CIP),removal_pct,87.0,%,60,text,[p8.8],TOC,70.0,120,text,[p15.1],
+P345,U1,"Vo-MnO@C/Pt0.8Au0.2/EPMS, optimized conditions (OTC 10 mg/L, PMS 1.0 mM, 10 mA cm-2, pH 9.0)",oxytetracycline (OTC),removal_pct,96.8,%,60,text,[p5.8],TOC,85.0,60,text,[p9.4],
+P401,U1,"Fe(II)/PMS in-situ O/C, background DOC 3 mg/L (measured 2.89)","sulfamethazine (SMZ, 400 ug/L)",removal_pct,100.0,%,16,figure_read,[p5.7],DOC,90.0,16,figure_read,[p6.1],G1
+P401,U2,"Fe(II)/PMS in-situ O/C, background DOC 10 mg/L (measured 9.13)","sulfamethazine (SMZ, 400 ug/L)",removal_pct,97.0,%,16,figure_read,[p5.7],DOC,87.0,16,figure_read,[p6.1],G1
+P401,U3,"Fe(II)/PMS in-situ O/C, background DOC 30 mg/L (measured 27.83)","sulfamethazine (SMZ, 400 ug/L)",removal_pct,56.8,%,16,text,[p5.14],DOC,90.0,16,figure_read,[p6.1],G1
+P447,U1,"Co/GO/PMS (0.1 g/L catalyst, 0.8 mM PMS, pH unadjusted)","sulfamethoxazole (SMX, 10 mg/L)",k_obs,0.17,min-1,20,text,[p5.10],TOC,36.4,60,text,[p5.10],G1
+P447,U2,"Co/SiO2/PMS (0.1 g/L catalyst, 0.8 mM PMS, pH unadjusted)","sulfamethoxazole (SMX, 10 mg/L)",k_obs,0.2,min-1,20,text,[p5.10],TOC,42.7,60,text,[p5.10],G1
+P230,U1,"NCO-S/PMS, TC 20 mg/L, PMS 0.1 mM, catalyst 0.1 g/L, pH 7, 298 K, DI water",tetracycline (TC),removal_pct,99.4,%,30,text,[p4.10],TOC,65.9,30,text,[p7.17],
+P218,U1,"Ff-Ti3C2Tx/PMS, TC 20 mg/L, 9 mg catalyst/50 mL, PMS 0.2 mM, pH 7.0",tetracycline hydrochloride (TC),removal_pct,94.4,%,30,text,[p5.6],TOC,49.7,30,text,[p10.18]-[p11.1],
+P269,U1,"Mn-C@FeSO/Fe + PMS, batch (0.1 g/L catalyst, 1.0 mM PMS, 10 ppm CIP, pH unadjusted, 25 C)",ciprofloxacin,removal_pct,96.0,%,30,text,[p10.3]; [p3.11]; [p1.13],TOC,51.0,30,text,[p4.6],
+P269,U2,"Mn-C@FeSO/Fe/PU + PMS, continuous-flow online reactor (100 mg catalyst on PU sponge, 3 mL/min)",ciprofloxacin,removal_pct,88.0,%,240,figure_read,[p5.4] Fig. 4e; text [p5.7],TOC,55.8,240,text,[p5.7],

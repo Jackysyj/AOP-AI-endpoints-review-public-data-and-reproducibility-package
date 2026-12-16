@@ -1,0 +1,406 @@
+{
+ "id": "A268",
+ "doi": "10.1016/j.wri.2023.100228",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "f199b52532dbafe14c109134e3aee66b58d7bd91aef6ad66d6e57444a73c097e",
+   "slices_total": 30
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Fenton's oxidation sets AOP-1 to AOP-9 on MAP-pretreated slaughterhouse wastewater, color vs TCOD (Fig. 5)",
+   "varied": "initial pH (2.75, 3.0, 3.25), [H2O2]0 (30-180 mmol/L) and [Fe2+]0 (9-90 mmol/L); 9 separate runs (not a full factorial)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "AOP-1",
+     "settings": "AOP-1: pH 2.75, [H2O2]0 = 30 mmol/L, [Fe2+]0 = 9 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 86.9,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 73.7,
+     "carbon_unit": "% TCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "AOP-2",
+     "settings": "AOP-2: pH 3.0, [H2O2]0 = 30 mmol/L, [Fe2+]0 = 18 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 89.1,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 77.59,
+     "carbon_unit": "% TCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p13.3]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "AOP-3",
+     "settings": "AOP-3: pH 3.25, [H2O2]0 = 30 mmol/L, [Fe2+]0 = 45 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 81.84,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 70.97,
+     "carbon_unit": "% TCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "AOP-4",
+     "settings": "AOP-4: pH 2.75, [H2O2]0 = 30 mmol/L, [Fe2+]0 = 90 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 93.1,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 84.3,
+     "carbon_unit": "% TCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "AOP-5",
+     "settings": "AOP-5: pH 3.0, [H2O2]0 = 60 mmol/L, [Fe2+]0 = 9 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 95.4,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 85.4,
+     "carbon_unit": "% TCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "AOP-6",
+     "settings": "AOP-6: pH 3.25, [H2O2]0 = 120 mmol/L, [Fe2+]0 = 9 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 95.1,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 86.3,
+     "carbon_unit": "% TCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "AOP-7",
+     "settings": "AOP-7: pH 2.75, [H2O2]0 = 150 mmol/L, [Fe2+]0 = 9 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 92.3,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 87.4,
+     "carbon_unit": "% TCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "AOP-8",
+     "settings": "AOP-8: pH 3.0, [H2O2]0 = 180 mmol/L, [Fe2+]0 = 9 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 92.0,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 86.3,
+     "carbon_unit": "% TCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "AOP-9",
+     "settings": "AOP-9: pH 3.25, [H2O2]0 = 180 mmol/L, [Fe2+]0 = 90 mmol/L (read from the bar chart Fig. 5a; AOP-9 settings also printed in [p13.3])",
+     "parent_value": 98.85,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 94.69,
+     "carbon_unit": "% TCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": true,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fenton's oxidation sets AOP-1 to AOP-9 on MAP-pretreated slaughterhouse wastewater, color vs SCOD (Fig. 5); same 9 runs as the TCOD set",
+   "varied": "initial pH (2.75, 3.0, 3.25), [H2O2]0 (30-180 mmol/L) and [Fe2+]0 (9-90 mmol/L); 9 separate runs (not a full factorial)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "AOP-1",
+     "settings": "AOP-1: pH 2.75, [H2O2]0 = 30 mmol/L, [Fe2+]0 = 9 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 86.9,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 76.0,
+     "carbon_unit": "% SCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "AOP-2",
+     "settings": "AOP-2: pH 3.0, [H2O2]0 = 30 mmol/L, [Fe2+]0 = 18 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 89.1,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 79.4,
+     "carbon_unit": "% SCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "AOP-3",
+     "settings": "AOP-3: pH 3.25, [H2O2]0 = 30 mmol/L, [Fe2+]0 = 45 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 81.84,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 72.45,
+     "carbon_unit": "% SCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "AOP-4",
+     "settings": "AOP-4: pH 2.75, [H2O2]0 = 30 mmol/L, [Fe2+]0 = 90 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 93.1,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 85.4,
+     "carbon_unit": "% SCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "AOP-5",
+     "settings": "AOP-5: pH 3.0, [H2O2]0 = 60 mmol/L, [Fe2+]0 = 9 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 95.4,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 84.9,
+     "carbon_unit": "% SCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "AOP-6",
+     "settings": "AOP-6: pH 3.25, [H2O2]0 = 120 mmol/L, [Fe2+]0 = 9 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 95.1,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 84.9,
+     "carbon_unit": "% SCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "AOP-7",
+     "settings": "AOP-7: pH 2.75, [H2O2]0 = 150 mmol/L, [Fe2+]0 = 9 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 92.3,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 83.7,
+     "carbon_unit": "% SCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "AOP-8",
+     "settings": "AOP-8: pH 3.0, [H2O2]0 = 180 mmol/L, [Fe2+]0 = 9 mmol/L (read from the bar chart Fig. 5a)",
+     "parent_value": 92.0,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 86.0,
+     "carbon_unit": "% SCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p14.2]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "AOP-9",
+     "settings": "AOP-9: pH 3.25, [H2O2]0 = 180 mmol/L, [Fe2+]0 = 90 mmol/L (read from the bar chart Fig. 5a; AOP-9 settings also printed in [p13.3])",
+     "parent_value": 98.85,
+     "parent_unit": "% color removal (Pt-Co)",
+     "carbon_value": 93.26,
+     "carbon_unit": "% SCOD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p5.9]",
+      "figure_read": true,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

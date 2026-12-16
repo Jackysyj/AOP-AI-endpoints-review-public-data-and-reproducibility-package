@@ -1,0 +1,2319 @@
+{
+ "id": "A032",
+ "doi": "10.1016/j.seppur.2026.139372",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "7e2a4594c475193e7cd0787bcab6349b86db7aa8e10d86a727b2908e6664e900",
+   "slices_total": 12
+  },
+  {
+   "label": "si1",
+   "sha256": "ffc45c4a65e46a7838dafcabd951b8c1f3b49c0f7345475c37ae9ee09c300aca",
+   "slices_total": 17
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Table S9 cases 1-10 (Fig. 6c): CFD-SIMULATED one-factor series, not measured",
+   "varied": "liquid flow rate Ql 0.1-1 L/min; fixed as printed: Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "case 1",
+     "settings": "Table S9 case 1: Ql 0.1 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 99.35,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 64.57,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 2",
+     "settings": "Table S9 case 2: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 68.8,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 3",
+     "settings": "Table S9 case 3: Ql 0.3 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 69.2,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 4",
+     "settings": "Table S9 case 4: Ql 0.4 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 69.5,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 5",
+     "settings": "Table S9 case 5: Ql 0.5 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 69.8,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 6",
+     "settings": "Table S9 case 6: Ql 0.6 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 69.99,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 7",
+     "settings": "Table S9 case 7: Ql 0.7 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.02,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 8",
+     "settings": "Table S9 case 8: Ql 0.8 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.05,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 9",
+     "settings": "Table S9 case 9: Ql 0.9 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.06,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 10",
+     "settings": "Table S9 case 10: Ql 1 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.08,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Table S9 cases 11-20 (Fig. 6a): CFD-SIMULATED one-factor series, not measured",
+   "varied": "gas flow rate Qg 0.1-1 L/min; fixed as printed: Ql 0.2 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "case 11",
+     "settings": "Table S9 case 11: Ql 0.2 L/min, Qg 0.1 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 88.32,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 53.91,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 12",
+     "settings": "Table S9 case 12: Ql 0.2 L/min, Qg 0.2 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 90.14,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 58.25,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 13",
+     "settings": "Table S9 case 13: Ql 0.2 L/min, Qg 0.3 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 94.81,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 60.83,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 14",
+     "settings": "Table S9 case 14: Ql 0.2 L/min, Qg 0.4 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 98.01,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 61.54,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 15",
+     "settings": "Table S9 case 15: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 99.98,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 68.8,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 16",
+     "settings": "Table S9 case 16: Ql 0.2 L/min, Qg 0.6 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 68.52,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 17",
+     "settings": "Table S9 case 17: Ql 0.2 L/min, Qg 0.7 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.02,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 18",
+     "settings": "Table S9 case 18: Ql 0.2 L/min, Qg 0.8 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.03,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 19",
+     "settings": "Table S9 case 19: Ql 0.2 L/min, Qg 0.9 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.03,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 20",
+     "settings": "Table S9 case 20: Ql 0.2 L/min, Qg 1 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.04,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Table S9 cases 21-31 (Fig. 6d): CFD-SIMULATED one-factor series, not measured",
+   "varied": "initial phenol concentration Cphenol 10-120 mg/L; fixed as printed: Ql 0.2 L/min, Qg 0.5 L/min, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "case 21",
+     "settings": "Table S9 case 21: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 10 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 83.29,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 22",
+     "settings": "Table S9 case 22: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 20 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 75.62,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 23",
+     "settings": "Table S9 case 23: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 30 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.33,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 24",
+     "settings": "Table S9 case 24: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 40 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 68.87,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 25",
+     "settings": "Table S9 case 25: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 65.46,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 26",
+     "settings": "Table S9 case 26: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 60 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 63.94,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 27",
+     "settings": "Table S9 case 27: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 70 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 99.91,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 57.67,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 28",
+     "settings": "Table S9 case 28: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 80 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 92.41,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 50.34,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 29",
+     "settings": "Table S9 case 29: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 90 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 87.62,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 41.69,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 30",
+     "settings": "Table S9 case 30: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 100 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 79.64,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 33.86,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 31",
+     "settings": "Table S9 case 31: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 120 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 71.63,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 25.15,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Table S9 cases 32-42 (Fig. 6b): CFD-SIMULATED one-factor series, not measured",
+   "varied": "inlet gaseous ozone concentration Cozone 10-120 mg/L; fixed as printed: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "case 32",
+     "settings": "Table S9 case 32: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 10 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 63.61,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 28.14,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 33",
+     "settings": "Table S9 case 33: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 20 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 75.22,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 36.89,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 34",
+     "settings": "Table S9 case 34: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 30 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 87.01,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 41.69,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 35",
+     "settings": "Table S9 case 35: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 40 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 92.35,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 52.05,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 36",
+     "settings": "Table S9 case 36: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 50 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 97.39,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 60.88,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 37",
+     "settings": "Table S9 case 37: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 60 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 99.19,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 64.93,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 38",
+     "settings": "Table S9 case 38: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 68.8,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 39",
+     "settings": "Table S9 case 39: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 80 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 69.02,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 40",
+     "settings": "Table S9 case 40: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 90 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 69.58,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 41",
+     "settings": "Table S9 case 41: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 100 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.07,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 42",
+     "settings": "Table S9 case 42: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 120 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.09,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Table S9 cases 43-53 (Fig. 6e): CFD-SIMULATED one-factor series, not measured",
+   "varied": "height of the ozonation (ozone dissolution) column Ho 0-1 m; fixed as printed: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "case 43",
+     "settings": "Table S9 case 43: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 72.77,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 38.19,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 44",
+     "settings": "Table S9 case 44: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 79.31,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 42.66,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 45",
+     "settings": "Table S9 case 45: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.2 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 84.91,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 47.32,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 46",
+     "settings": "Table S9 case 46: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.3 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 88.62,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 50.61,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 47",
+     "settings": "Table S9 case 47: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.4 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 92.33,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 52.14,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 48",
+     "settings": "Table S9 case 48: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.5 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 95.1,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 55.91,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 49",
+     "settings": "Table S9 case 49: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.6 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 97.46,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 60.75,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 50",
+     "settings": "Table S9 case 50: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.7 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 98.96,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 65.32,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 51",
+     "settings": "Table S9 case 51: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.45,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 52",
+     "settings": "Table S9 case 52: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.9 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.65,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 53",
+     "settings": "Table S9 case 53: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 1 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 70.91,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Table S9 cases 54-64 (Fig. 6f): CFD-SIMULATED one-factor series, not measured",
+   "varied": "height of the catalytic ozonation column Hc 0-1 m; fixed as printed: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "case 54",
+     "settings": "Table S9 case 54: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 92.3,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 33.26,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 55",
+     "settings": "Table S9 case 55: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.1 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 93.16,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 35.78,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 56",
+     "settings": "Table S9 case 56: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.2 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 93.92,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 40.32,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 57",
+     "settings": "Table S9 case 57: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.3 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 94.57,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 41.57,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 58",
+     "settings": "Table S9 case 58: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.4 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 95.88,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 42.12,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 59",
+     "settings": "Table S9 case 59: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.5 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 96.22,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 47.91,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 60",
+     "settings": "Table S9 case 60: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 97.38,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 50.23,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 61",
+     "settings": "Table S9 case 61: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.7 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 99.94,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 60.91,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 62",
+     "settings": "Table S9 case 62: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.8 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 99.96,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 66.02,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 63",
+     "settings": "Table S9 case 63: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.9 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 67.62,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 64",
+     "settings": "Table S9 case 64: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 1 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 68.68,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Table S9 cases 65-74 (Fig. 6g): CFD-SIMULATED one-factor series, not measured",
+   "varied": "reactor diameter Dr 1-10 cm; fixed as printed: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "case 65",
+     "settings": "Table S9 case 65: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 1 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 81.91,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 28.19,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 66",
+     "settings": "Table S9 case 66: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 2 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 89.33,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 33.57,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 67",
+     "settings": "Table S9 case 67: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 3 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 94.69,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 47.38,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 68",
+     "settings": "Table S9 case 68: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 4 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 98.15,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 52.9,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 69",
+     "settings": "Table S9 case 69: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 66.32,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 70",
+     "settings": "Table S9 case 70: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 6 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 67.32,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 71",
+     "settings": "Table S9 case 71: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 7 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 67.41,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 72",
+     "settings": "Table S9 case 72: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 8 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 67.83,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 73",
+     "settings": "Table S9 case 73: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 9 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 67.95,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 74",
+     "settings": "Table S9 case 74: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 10 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 67.99,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Table S9 cases 75-85 (Fig. 6h): CFD-SIMULATED one-factor series, not measured",
+   "varied": "distance between liquid inlet and aeration membrane Sm 0-1 cm; fixed as printed: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, alpha_d 45 deg, Di 1.5 cm",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "case 75",
+     "settings": "Table S9 case 75: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 67.34,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 76",
+     "settings": "Table S9 case 76: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 67.19,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 77",
+     "settings": "Table S9 case 77: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 66.89,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 78",
+     "settings": "Table S9 case 78: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.3 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 66.85,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 79",
+     "settings": "Table S9 case 79: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.4 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 66.19,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 80",
+     "settings": "Table S9 case 80: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.5 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 60.39,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 81",
+     "settings": "Table S9 case 81: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.6 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 57.23,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 82",
+     "settings": "Table S9 case 82: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.7 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 52.31,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 83",
+     "settings": "Table S9 case 83: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.8 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 50.69,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 84",
+     "settings": "Table S9 case 84: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.9 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 48.23,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 85",
+     "settings": "Table S9 case 85: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 1 cm, alpha_d 45 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 40.62,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Table S9 cases 86-96 (Fig. 6j): CFD-SIMULATED one-factor series, not measured",
+   "varied": "inclination angle of the inlet alpha_d 0-100 deg; fixed as printed: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, Di 1.5 cm",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "case 86",
+     "settings": "Table S9 case 86: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 0 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 98.32,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 45.85,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 87",
+     "settings": "Table S9 case 87: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 10 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 98.59,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 50.22,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 88",
+     "settings": "Table S9 case 88: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 20 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 98.93,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 56.91,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 89",
+     "settings": "Table S9 case 89: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 30 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 99.96,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 61.32,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 90",
+     "settings": "Table S9 case 90: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 40 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 62.33,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 91",
+     "settings": "Table S9 case 91: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 50 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 64.26,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 92",
+     "settings": "Table S9 case 92: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 60 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 65.32,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 93",
+     "settings": "Table S9 case 93: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 70 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 65.41,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 94",
+     "settings": "Table S9 case 94: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 80 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 65.79,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 95",
+     "settings": "Table S9 case 95: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 90 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 65.81,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 96",
+     "settings": "Table S9 case 96: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 100 deg, Di 1.5 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 65.9,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Table S9 cases 97-107 (Fig. 6i): CFD-SIMULATED one-factor series, not measured",
+   "varied": "inlet pipe diameter Di 0-2 cm; fixed as printed: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 70 deg",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "named_compound"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "case 97",
+     "settings": "Table S9 case 97: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 70 deg, Di 0 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 69.15,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 98",
+     "settings": "Table S9 case 98: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 70 deg, Di 0.2 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 69.15,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 99",
+     "settings": "Table S9 case 99: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 70 deg, Di 0.4 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 68.52,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 100",
+     "settings": "Table S9 case 100: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 70 deg, Di 0.6 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 68.19,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 101",
+     "settings": "Table S9 case 101: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 70 deg, Di 0.8 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 68.02,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 102",
+     "settings": "Table S9 case 102: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 70 deg, Di 1 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 67.57,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 103",
+     "settings": "Table S9 case 103: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 70 deg, Di 1.2 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 67.19,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 104",
+     "settings": "Table S9 case 104: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 70 deg, Di 1.4 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 66.93,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 105",
+     "settings": "Table S9 case 105: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 70 deg, Di 1.6 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 66.71,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 106",
+     "settings": "Table S9 case 106: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 70 deg, Di 1.8 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 65.92,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "case 107",
+     "settings": "Table S9 case 107: Ql 0.2 L/min, Qg 0.5 L/min, Cphenol 50 mg/L, Cozone 70 mg/L, Ho 0.8 m, Hc 0.6 m, Dr 5 cm, Sm 0.2 cm, alpha_d 70 deg, Di 2 cm (units as in Table S9 header)",
+     "parent_value": 100,
+     "parent_unit": "% phenol removal efficiency (CFD-simulated, not measured)",
+     "carbon_value": 65.32,
+     "carbon_unit": "% TOC removal efficiency (CFD-simulated, not measured)",
+     "parent_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "si1",
+      "locator": "[p2.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

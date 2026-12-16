@@ -1,0 +1,13 @@
+{
+ "id": "A459",
+ "doi": "10.1016/j.ultsonch.2016.09.017",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "d40dc1a5b025abee738a9bbccd86478280fcbc692a493780ed41d5088474cb79",
+   "slices_total": 13
+  }
+ ],
+ "paired_sets": []
+}

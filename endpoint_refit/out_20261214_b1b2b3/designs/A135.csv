@@ -1,0 +1,11 @@
+label,RB5 concentration [ppm],NaCl [M],Current density [mA/cm2],coded_1,coded_2,coded_3,parent,parent_kind,carbon,parent_figure_read,carbon_figure_read
+Test 2,80,0.03,3,1.000000,-1.000000,-1.000000,13.79,removal,4,False,True
+Test 4,80,0.1,3,1.000000,1.000000,-1.000000,80.45,removal,9,False,True
+Test 11,60,0.0062,6.5,0.000000,-1.680000,0.000000,8.99,removal,2,False,True
+Test 12,60,0.1238,6.5,0.000000,1.680000,0.000000,98,removal,12,True,True
+Test 18,60,0.065,6.5,0.000000,0.000000,0.000000,99.27,removal,10,False,True
+Test 3,40,0.1,3,-1.000000,1.000000,-1.000000,91,removal,14,True,True
+Test 7,40,0.1,10,-1.000000,1.000000,1.000000,97,removal,21,True,True
+Test 13,60,0.065,0.62,0.000000,0.000000,-1.680000,3.74,removal,2,False,True
+Test 14,60,0.065,12.38,0.000000,0.000000,1.680000,100,removal,12,False,True
+Test 9,26.4,0.065,6.5,-1.680000,0.000000,0.000000,97,removal,16,True,True

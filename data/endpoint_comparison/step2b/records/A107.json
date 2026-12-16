@@ -1,0 +1,151 @@
+{
+ "id": "A107",
+ "doi": "10.1016/j.jece.2026.123381",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "3d93693da53af981abed7707bc4324b205940fd9c4f5c41d9d2f682604f7f7e4",
+   "slices_total": 18
+  },
+  {
+   "label": "si1",
+   "sha256": "9c0ae5d853de1df730b9e1543424344232b9cc4f9611cb7ab1fca6f7b45415d5",
+   "slices_total": 2
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "PMS dosage series (L-, M-, H-PMS), mixture removal (text 3.2, Fig. 4a/5a) and COD removal (text 3.5, Fig. 8)",
+   "varied": "PMS dose: 0.5 mM (L-PMS), 1.0 mM (M-PMS), 2.0 mM (H-PMS); FS@BC700 1.0 g/L, 25 C, each target 5 mg/L",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "spiked real water",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "L-PMS",
+     "settings": "PMS 0.5 mM, FS@BC700 1.0 g/L",
+     "parent_value": 100,
+     "parent_unit": "% removal of the mixture at 60 min (text: 'complete degradation within 60 min'; Fig. 5a about 100%)",
+     "carbon_value": 68.3,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "M-PMS",
+     "settings": "PMS 1.0 mM, FS@BC700 1.0 g/L",
+     "parent_value": 97,
+     "parent_unit": "% removal of the mixture at 60 min (about; average of triplicate experiments)",
+     "carbon_value": 66.7,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H-PMS",
+     "settings": "PMS 2.0 mM, FS@BC700 1.0 g/L",
+     "parent_value": 100,
+     "parent_unit": "% removal of the mixture (text: concentrations 'below the analytical detection limit within 1 min'; Fig. 4a C/C0 = 0 from 1 to 60 min)",
+     "carbon_value": 41.0,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.3]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "PMS dosage series, pseudo-first-order rate constants (text 3.2, Fig. 4b/5b) with COD removal (text 3.5, Fig. 8)",
+   "varied": "PMS dose: 0.5 mM (L-PMS) vs 1.0 mM (M-PMS); H-PMS not fitted (too few measurable points, [p6.3])",
+   "sampling_relation": "same_conditions_not_stated",
+   "solution": "spiked real water",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "rate_constant"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "L-PMS",
+     "settings": "PMS 0.5 mM, FS@BC700 1.0 g/L",
+     "parent_value": 0.036,
+     "parent_unit": "min-1, pseudo-first-order k",
+     "carbon_value": 68.3,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "M-PMS",
+     "settings": "PMS 1.0 mM, FS@BC700 1.0 g/L",
+     "parent_value": 0.018,
+     "parent_unit": "min-1, pseudo-first-order k",
+     "carbon_value": 66.7,
+     "carbon_unit": "% COD removal at 60 min",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p6.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

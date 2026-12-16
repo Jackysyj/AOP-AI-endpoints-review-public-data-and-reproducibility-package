@@ -1,0 +1,518 @@
+{
+ "id": "A041",
+ "doi": "10.1007/s13762-025-06738-1",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "f95be048dd56700f9d57663890b98fe6285f55171df30e0fa215657536322ecc",
+   "slices_total": 13
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Applied-current series, Figs. 6 (COD) and 7 (Color)",
+   "varied": "applied current 0.03, 0.06, 0.09, 0.12, 0.15, 0.18 A (Table 1 [p5.1], [p6.8]); C0 200 mg/L, 200 rpm, pH 3.0, H2O2 500 mg/L held constant ([p6.8])",
+   "sampling_relation": "same_sample_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "0.03 A",
+     "settings": "AC 0.03 A; C0 200 mg/L RR45, pH 3.0, H2O2 500 mg/L, 200 rpm, 25 °C, iron electrodes 546 cm2",
+     "parent_value": 97.9,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 58,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "0.06 A",
+     "settings": "AC 0.06 A; C0 200 mg/L RR45, pH 3.0, H2O2 500 mg/L, 200 rpm, 25 °C, iron electrodes 546 cm2",
+     "parent_value": 98.7,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 61,
+     "carbon_unit": "% COD removal (read from figure, 30 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.6]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "0.09 A",
+     "settings": "AC 0.09 A; C0 200 mg/L RR45, pH 3.0, H2O2 500 mg/L, 200 rpm, 25 °C, iron electrodes 546 cm2",
+     "parent_value": 98.8,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 66.5,
+     "carbon_unit": "% COD removal (read from figure, 30 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.6]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "0.12 A",
+     "settings": "AC 0.12 A; C0 200 mg/L RR45, pH 3.0, H2O2 500 mg/L, 200 rpm, 25 °C, iron electrodes 546 cm2",
+     "parent_value": 99.6,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 68,
+     "carbon_unit": "% COD removal (read from figure, 30 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.6]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "0.15 A",
+     "settings": "AC 0.15 A; C0 200 mg/L RR45, pH 3.0, H2O2 500 mg/L, 200 rpm, 25 °C, iron electrodes 546 cm2",
+     "parent_value": 99.7,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 72,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p6.9]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "0.18 A",
+     "settings": "AC 0.18 A; C0 200 mg/L RR45, pH 3.0, H2O2 500 mg/L, 200 rpm, 25 °C, iron electrodes 546 cm2",
+     "parent_value": 99.7,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 73.5,
+     "carbon_unit": "% COD removal (read from figure, 30 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p7.12]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p7.6]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "H2O2-concentration series, Figs. 8 (COD) and 9 (Color)",
+   "varied": "external H2O2 100, 200, 300, 400, 500, 600, 700 mg/L (added at start after pH adjustment, [p3.4]-[p3.5]); AC 0.15 A, C0 200 mg/L, pH 3.0 held constant ([p8.3])",
+   "sampling_relation": "same_sample_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "H2O2 100 mg/L",
+     "settings": "H2O2 100 mg/L; AC 0.15 A, C0 200 mg/L RR45, pH 3.0, 25 °C",
+     "parent_value": 97.6,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 57.5,
+     "carbon_unit": "% COD removal (read from figure, 30 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 200 mg/L",
+     "settings": "H2O2 200 mg/L; AC 0.15 A, C0 200 mg/L RR45, pH 3.0, 25 °C",
+     "parent_value": 99.3,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 66.5,
+     "carbon_unit": "% COD removal (read from figure, 30 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 300 mg/L",
+     "settings": "H2O2 300 mg/L; AC 0.15 A, C0 200 mg/L RR45, pH 3.0, 25 °C",
+     "parent_value": 99.5,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 70,
+     "carbon_unit": "% COD removal (read from figure, 30 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 400 mg/L",
+     "settings": "H2O2 400 mg/L; AC 0.15 A, C0 200 mg/L RR45, pH 3.0, 25 °C",
+     "parent_value": 99.4,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 72.5,
+     "carbon_unit": "% COD removal (read from figure, 30 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 500 mg/L",
+     "settings": "H2O2 500 mg/L; AC 0.15 A, C0 200 mg/L RR45, pH 3.0, 25 °C",
+     "parent_value": 99.6,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 76,
+     "carbon_unit": "% COD removal (read from figure, 30 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "H2O2 600 mg/L",
+     "settings": "H2O2 600 mg/L; AC 0.15 A, C0 200 mg/L RR45, pH 3.0, 25 °C",
+     "parent_value": 99,
+     "parent_unit": "% color removal",
+     "carbon_value": 83,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.2]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.2]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H2O2 700 mg/L",
+     "settings": "H2O2 700 mg/L; AC 0.15 A, C0 200 mg/L RR45, pH 3.0, 25 °C",
+     "parent_value": 99.5,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 74.5,
+     "carbon_unit": "% COD removal (read from figure, 30 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p9.1]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p8.10]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Initial-pH series, Figs. 10 (COD) and 11 (Color)",
+   "varied": "initial pH 2.5, 3.0, 4.0, 5.0; AC 0.15 A, 200 rpm, H2O2 600 mg/L, 25 °C held constant ([p9.6])",
+   "sampling_relation": "same_sample_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "pH 2.5",
+     "settings": "initial pH 2.5; AC 0.15 A, H2O2 600 mg/L, C0 200 mg/L RR45 (Fig. 10 caption), 200 rpm, 25 °C",
+     "parent_value": 98.85,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 75,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.6]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 3.0",
+     "settings": "initial pH 3.0; AC 0.15 A, H2O2 600 mg/L, C0 200 mg/L RR45 (Fig. 10 caption), 200 rpm, 25 °C",
+     "parent_value": 99.6,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 83,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.6]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 4.0",
+     "settings": "initial pH 4.0; AC 0.15 A, H2O2 600 mg/L, C0 200 mg/L RR45 (Fig. 10 caption), 200 rpm, 25 °C",
+     "parent_value": 99.2,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 79,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.6]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "pH 5.0",
+     "settings": "initial pH 5.0; AC 0.15 A, H2O2 600 mg/L, C0 200 mg/L RR45 (Fig. 10 caption), 200 rpm, 25 °C",
+     "parent_value": 97.9,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 73,
+     "carbon_unit": "% COD removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p10.5]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p9.6]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Initial dye-concentration series, Figs. 12 (COD) and 13 (Color)",
+   "varied": "initial RR45 concentration C0 100, 200, 300, 400, 500 mg/L ([p3.1], [p12.3]); AC 0.15 A, pH 3.0, H2O2 600 mg/L held constant (Fig. 12 caption [p11.5])",
+   "sampling_relation": "same_sample_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "target",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "C0 100 mg/L",
+     "settings": "RR45 100 mg/L; AC 0.15 A, pH 3.0, H2O2 600 mg/L, 25 °C",
+     "parent_value": 99.5,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 61,
+     "carbon_unit": "% COD removal (as printed; Fig. 12 at 30 min reads about 64)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "C0 200 mg/L",
+     "settings": "RR45 200 mg/L; AC 0.15 A, pH 3.0, H2O2 600 mg/L, 25 °C",
+     "parent_value": 99.35,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 82,
+     "carbon_unit": "% COD removal (as printed; Fig. 12 at 30 min reads about 83)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p12.3]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "C0 300 mg/L",
+     "settings": "RR45 300 mg/L; AC 0.15 A, pH 3.0, H2O2 600 mg/L, 25 °C",
+     "parent_value": 99.4,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 77,
+     "carbon_unit": "% COD removal (read from figure, 30 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "C0 400 mg/L",
+     "settings": "RR45 400 mg/L; AC 0.15 A, pH 3.0, H2O2 600 mg/L, 25 °C",
+     "parent_value": 99.8,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 75,
+     "carbon_unit": "% COD removal (read from figure, 30 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "C0 500 mg/L",
+     "settings": "RR45 500 mg/L; AC 0.15 A, pH 3.0, H2O2 600 mg/L, 25 °C",
+     "parent_value": 99.65,
+     "parent_unit": "% color removal (read from figure, 30 min)",
+     "carbon_value": 73,
+     "carbon_unit": "% COD removal (read from figure, 30 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p11.10]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p11.5]",
+      "figure_read": true,
+      "estimate": true
+     }
+    }
+   ]
+  }
+ ]
+}

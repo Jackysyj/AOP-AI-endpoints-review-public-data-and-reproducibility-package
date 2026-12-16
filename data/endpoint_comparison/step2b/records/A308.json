@@ -1,0 +1,1699 @@
+{
+ "id": "A308",
+ "doi": "10.1016/j.watres.2022.118789",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "53cf662d3df45b17f9486a06dc4c5e12e6045b121b460368eebc8d108625d00f",
+   "slices_total": 13
+  },
+  {
+   "label": "si1",
+   "sha256": "7c7475debef12fc313d984a924bbd300bf8f5e82135500d505adb4f7ef517f49",
+   "slices_total": 5
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Fig. 1 heatmap: UV254 removal vs DOC removal, 16 distinct conditions (no-Fe(II) controls and groups 1-6)",
+   "varied": "oxidant system (UV/H2O2, UV/PS, each with or without Fe(II)); initial pH 4, 7, 10; Fe(II) dose; oxidant dose (oxidant:Fe(II) molar ratio 1, 4, 10)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "DOC"
+   },
+   "conditions": [
+    {
+     "label": "H01~05 (UV/H2O2, no Fe(II))",
+     "settings": "UV/H2O2 without Fe(II); pH 7; [H2O2] = 2 mM (SI Table S2 [p1.11], Fig. S3)",
+     "parent_value": 0.41,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H11~15 (group 1, pH 4)",
+     "settings": "UV/Fe(II)/H2O2; pH 4; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.83,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.42,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H21~25 (groups 1 and 2, pH 7, Fe 2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.62,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.29,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H31~35 (group 1, pH 10)",
+     "settings": "UV/Fe(II)/H2O2; pH 10; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.43,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.2,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H41~45 (group 2, Fe 0.5 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 0.5 mM",
+     "parent_value": 0.52,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.15,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H51~55 (groups 2 and 3, Fe 0.2 mM, H2O2 2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.43,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.11,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H61~65 (group 3, H2O2 0.2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 0.2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.35,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.14,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H71~75 (group 3, H2O2 0.8 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 0.8 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.4,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.13,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P06~10 (UV/PS, no Fe(II))",
+     "settings": "UV/PS without Fe(II); pH 7; [PS] = 0.8 mM",
+     "parent_value": 0.18,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P16~20 (group 4, pH 4)",
+     "settings": "UV/Fe(II)/PS; pH 4; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.68,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.3,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P26~30 (groups 4 and 5, pH 7, Fe 0.8 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.47,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.23,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P36~40 (group 4, pH 10)",
+     "settings": "UV/Fe(II)/PS; pH 10; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.25,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P46~50 (groups 5 and 6, Fe 0.2 mM, PS 0.8 mM; labelled 'B46~50' in the group-5 column)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.38,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.13,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P56~60 (group 5, Fe 0.08 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.08 mM",
+     "parent_value": 0.3,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.09,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "P66~70 (group 6, PS 0.2 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.32,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.16,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P76~80 (group 6, PS 2 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.27,
+     "parent_unit": "removal, fraction of UV254 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.12,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fig. 1 heatmap: C1 removal vs DOC removal, 16 distinct conditions (no-Fe(II) controls and groups 1-6)",
+   "varied": "oxidant system (UV/H2O2, UV/PS, each with or without Fe(II)); initial pH 4, 7, 10; Fe(II) dose; oxidant dose (oxidant:Fe(II) molar ratio 1, 4, 10)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "DOC"
+   },
+   "conditions": [
+    {
+     "label": "H01~05 (UV/H2O2, no Fe(II))",
+     "settings": "UV/H2O2 without Fe(II); pH 7; [H2O2] = 2 mM (SI Table S2 [p1.11], Fig. S3)",
+     "parent_value": 0.67,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H11~15 (group 1, pH 4)",
+     "settings": "UV/Fe(II)/H2O2; pH 4; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.96,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.42,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H21~25 (groups 1 and 2, pH 7, Fe 2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.85,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.29,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H31~35 (group 1, pH 10)",
+     "settings": "UV/Fe(II)/H2O2; pH 10; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.63,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.2,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H41~45 (group 2, Fe 0.5 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 0.5 mM",
+     "parent_value": 0.75,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.15,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H51~55 (groups 2 and 3, Fe 0.2 mM, H2O2 2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.72,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.11,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H61~65 (group 3, H2O2 0.2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 0.2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.62,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.14,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H71~75 (group 3, H2O2 0.8 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 0.8 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.66,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.13,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P06~10 (UV/PS, no Fe(II))",
+     "settings": "UV/PS without Fe(II); pH 7; [PS] = 0.8 mM",
+     "parent_value": 0.48,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P16~20 (group 4, pH 4)",
+     "settings": "UV/Fe(II)/PS; pH 4; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.89,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.3,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P26~30 (groups 4 and 5, pH 7, Fe 0.8 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.74,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.23,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P36~40 (group 4, pH 10)",
+     "settings": "UV/Fe(II)/PS; pH 10; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.65,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P46~50 (groups 5 and 6, Fe 0.2 mM, PS 0.8 mM; labelled 'B46~50' in the group-5 column)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.69,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.13,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P56~60 (group 5, Fe 0.08 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.08 mM",
+     "parent_value": 0.66,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.09,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "P66~70 (group 6, PS 0.2 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.63,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.16,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P76~80 (group 6, PS 2 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.71,
+     "parent_unit": "removal, fraction of Fmax of C1 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.12,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fig. 1 heatmap: C2 removal vs DOC removal, 16 distinct conditions (no-Fe(II) controls and groups 1-6)",
+   "varied": "oxidant system (UV/H2O2, UV/PS, each with or without Fe(II)); initial pH 4, 7, 10; Fe(II) dose; oxidant dose (oxidant:Fe(II) molar ratio 1, 4, 10)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "DOC"
+   },
+   "conditions": [
+    {
+     "label": "H01~05 (UV/H2O2, no Fe(II))",
+     "settings": "UV/H2O2 without Fe(II); pH 7; [H2O2] = 2 mM (SI Table S2 [p1.11], Fig. S3)",
+     "parent_value": 0.68,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H11~15 (group 1, pH 4)",
+     "settings": "UV/Fe(II)/H2O2; pH 4; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.97,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.42,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H21~25 (groups 1 and 2, pH 7, Fe 2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.88,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.29,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H31~35 (group 1, pH 10)",
+     "settings": "UV/Fe(II)/H2O2; pH 10; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.7,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.2,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H41~45 (group 2, Fe 0.5 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 0.5 mM",
+     "parent_value": 0.8,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.15,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H51~55 (groups 2 and 3, Fe 0.2 mM, H2O2 2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.76,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.11,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H61~65 (group 3, H2O2 0.2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 0.2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.69,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.14,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H71~75 (group 3, H2O2 0.8 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 0.8 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.73,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.13,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P06~10 (UV/PS, no Fe(II))",
+     "settings": "UV/PS without Fe(II); pH 7; [PS] = 0.8 mM",
+     "parent_value": 0.53,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P16~20 (group 4, pH 4)",
+     "settings": "UV/Fe(II)/PS; pH 4; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.92,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.3,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P26~30 (groups 4 and 5, pH 7, Fe 0.8 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.8,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.23,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P36~40 (group 4, pH 10)",
+     "settings": "UV/Fe(II)/PS; pH 10; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.72,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P46~50 (groups 5 and 6, Fe 0.2 mM, PS 0.8 mM; labelled 'B46~50' in the group-5 column)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.74,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.13,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P56~60 (group 5, Fe 0.08 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.08 mM",
+     "parent_value": 0.74,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.09,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "P66~70 (group 6, PS 0.2 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.69,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.16,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P76~80 (group 6, PS 2 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.77,
+     "parent_unit": "removal, fraction of Fmax of C2 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.12,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fig. 1 heatmap: C3 removal vs DOC removal, 16 distinct conditions (no-Fe(II) controls and groups 1-6)",
+   "varied": "oxidant system (UV/H2O2, UV/PS, each with or without Fe(II)); initial pH 4, 7, 10; Fe(II) dose; oxidant dose (oxidant:Fe(II) molar ratio 1, 4, 10)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "DOC"
+   },
+   "conditions": [
+    {
+     "label": "H01~05 (UV/H2O2, no Fe(II))",
+     "settings": "UV/H2O2 without Fe(II); pH 7; [H2O2] = 2 mM (SI Table S2 [p1.11], Fig. S3)",
+     "parent_value": 0.68,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H11~15 (group 1, pH 4)",
+     "settings": "UV/Fe(II)/H2O2; pH 4; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.99,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.42,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H21~25 (groups 1 and 2, pH 7, Fe 2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.92,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.29,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H31~35 (group 1, pH 10)",
+     "settings": "UV/Fe(II)/H2O2; pH 10; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.78,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.2,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H41~45 (group 2, Fe 0.5 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 0.5 mM",
+     "parent_value": 0.85,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.15,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H51~55 (groups 2 and 3, Fe 0.2 mM, H2O2 2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.79,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.11,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H61~65 (group 3, H2O2 0.2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 0.2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.77,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.14,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H71~75 (group 3, H2O2 0.8 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 0.8 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.8,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.13,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P06~10 (UV/PS, no Fe(II))",
+     "settings": "UV/PS without Fe(II); pH 7; [PS] = 0.8 mM",
+     "parent_value": 0.53,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P16~20 (group 4, pH 4)",
+     "settings": "UV/Fe(II)/PS; pH 4; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.96,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.3,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P26~30 (groups 4 and 5, pH 7, Fe 0.8 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.87,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.23,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P36~40 (group 4, pH 10)",
+     "settings": "UV/Fe(II)/PS; pH 10; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.79,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P46~50 (groups 5 and 6, Fe 0.2 mM, PS 0.8 mM; labelled 'B46~50' in the group-5 column)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.8,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.13,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P56~60 (group 5, Fe 0.08 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.08 mM",
+     "parent_value": 0.81,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.09,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "P66~70 (group 6, PS 0.2 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.78,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.16,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P76~80 (group 6, PS 2 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.86,
+     "parent_unit": "removal, fraction of Fmax of C3 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.12,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fig. 1 heatmap: C4 removal vs DOC removal, 16 distinct conditions (no-Fe(II) controls and groups 1-6)",
+   "varied": "oxidant system (UV/H2O2, UV/PS, each with or without Fe(II)); initial pH 4, 7, 10; Fe(II) dose; oxidant dose (oxidant:Fe(II) molar ratio 1, 4, 10)",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "DOC"
+   },
+   "conditions": [
+    {
+     "label": "H01~05 (UV/H2O2, no Fe(II))",
+     "settings": "UV/H2O2 without Fe(II); pH 7; [H2O2] = 2 mM (SI Table S2 [p1.11], Fig. S3)",
+     "parent_value": 0.85,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H11~15 (group 1, pH 4)",
+     "settings": "UV/Fe(II)/H2O2; pH 4; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.92,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.42,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H21~25 (groups 1 and 2, pH 7, Fe 2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.89,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.29,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H31~35 (group 1, pH 10)",
+     "settings": "UV/Fe(II)/H2O2; pH 10; [H2O2] = 2 mM; [Fe(II)] = 2 mM",
+     "parent_value": 0.7,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.2,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H41~45 (group 2, Fe 0.5 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 0.5 mM",
+     "parent_value": 0.85,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.15,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H51~55 (groups 2 and 3, Fe 0.2 mM, H2O2 2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.84,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.11,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H61~65 (group 3, H2O2 0.2 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 0.2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.7,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.14,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "H71~75 (group 3, H2O2 0.8 mM)",
+     "settings": "UV/Fe(II)/H2O2; pH 7; [H2O2] = 0.8 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.74,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.13,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P06~10 (UV/PS, no Fe(II))",
+     "settings": "UV/PS without Fe(II); pH 7; [PS] = 0.8 mM",
+     "parent_value": 0.56,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P16~20 (group 4, pH 4)",
+     "settings": "UV/Fe(II)/PS; pH 4; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.88,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.3,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P26~30 (groups 4 and 5, pH 7, Fe 0.8 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.75,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.23,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P36~40 (group 4, pH 10)",
+     "settings": "UV/Fe(II)/PS; pH 10; [PS] = 0.8 mM; [Fe(II)] = 0.8 mM",
+     "parent_value": 0.71,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.07,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P46~50 (groups 5 and 6, Fe 0.2 mM, PS 0.8 mM; labelled 'B46~50' in the group-5 column)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.77,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.13,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P56~60 (group 5, Fe 0.08 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.8 mM; [Fe(II)] = 0.08 mM",
+     "parent_value": 0.71,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.09,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": true
+     }
+    },
+    {
+     "label": "P66~70 (group 6, PS 0.2 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 0.2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.67,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.16,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    },
+    {
+     "label": "P76~80 (group 6, PS 2 mM)",
+     "settings": "UV/Fe(II)/PS; pH 7; [PS] = 2 mM; [Fe(II)] = 0.2 mM",
+     "parent_value": 0.76,
+     "parent_unit": "removal, fraction of Fmax of C4 removed (Fig. 1 cell label; mean within 40 min)",
+     "carbon_value": 0.12,
+     "carbon_unit": "removal, fraction of DOC removed (Fig. 1 cell label; mean within 40 min)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.24]",
+      "figure_read": true,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

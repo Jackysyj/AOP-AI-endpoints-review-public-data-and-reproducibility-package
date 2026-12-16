@@ -1,0 +1,6 @@
+sid,item,reader_a,reader_b
+M001,halide_present,0,1
+M013,treat,0,1
+M031,treat,0,1
+M094,val_external,0,1
+M100,eligible,0,1

@@ -1,0 +1,18 @@
+{
+ "id": "A503",
+ "doi": "10.1016/j.seppur.2022.121761",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "7d4150fbb99c39b9ffffccf873bf95df2ae7b0c1a515ea46d860a0026174176b",
+   "slices_total": 15
+  },
+  {
+   "label": "si1",
+   "sha256": "1682c38c57c6d68758581aa2287893e61e66f5ecd4c01d5f9ca3d1a100386c46",
+   "slices_total": 2
+  }
+ ],
+ "paired_sets": []
+}

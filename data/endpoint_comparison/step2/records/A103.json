@@ -1,0 +1,44 @@
+{
+ "id": "A103",
+ "doi": "10.3390/su18199966",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "ef42a9d668d5930697d18c6a5183fd66b46733624aa2736d738b56222b4295b3",
+   "slices_total": 22
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "ML modelling dataset of 3D-EO runs, UV254 and TOC removal per sample (values not printed)",
+   "varied": "initial pH, applied current, steel-slag particle-electrode dosage and reaction time (ML inputs); Fig. 6 partial-dependence axes span about pH 3.5-10, 0.5-2.5 A, 0.5-3 g/L, 5-120 min; no design table printed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": false,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": []
+  },
+  {
+   "set_label": "ML modelling dataset of 3D-EO runs, UV254 and COD removal per sample (values not printed)",
+   "varied": "initial pH, applied current, steel-slag particle-electrode dosage and reaction time (ML inputs); Fig. 6 partial-dependence axes span about pH 3.5-10, 0.5-2.5 A, 0.5-3 g/L, 5-120 min; no design table printed",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": false,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": []
+  }
+ ]
+}

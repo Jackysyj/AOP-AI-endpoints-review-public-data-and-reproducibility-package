@@ -1,0 +1,642 @@
+doi,role,sha256,file_type,converter,pipeline,read_for
+10.1002/anie.202520525,main,9fe93c8059f81924ee12e2cdb92c1b29feae71f98c78a83373aebf28e769aacb,pdf,MinerU 4.0.9,paper-reading/2,coding
+10.1002/anie.4329489,main,dc5fe17a8475e483b5b77a96601b11159543a0b462df2e7382772f62dff1898c,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1002/anie.4329489,si,456419c84eb79698aaf9c86681d209795459413706564e375a5ab58e7cb78741,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1002/cem.3434,main,8d15d073fe360c30fc4183f6153eb25af42afdaefb7e9f8f2c84d7b55b981868,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1002/cem.3434,si,286ec42618cee2004ec5511f6f22e7bda0117330a2f8c6e7f488c8024f538878,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1002/cjce.22171,main,57edd5db9d534e233bc9442d07356fe6dd9a457c748bd8749e9370dd09006608,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1002/cjce.70035,main,a755bbf1e1d3510f089a8fc97e27988969fe06d38c2c9d3f798fee8726453bd2,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1002/clen.202100095,main,751db64a34c6d3a8a2e3f2c5835e59bb310b8a2fa2597c0a7661e34cf382a874,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1002/clen.202100328,main,2c8777d0b3dfdf563378b8470ad3be4dddbbacb01e3953bc96710a18c8fe026d,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1002/ep.12741,main,d93e4ee9a113f8e4cb60e4078c22d722e6b60e7bbd1f71134c063b98abc0ea21,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1002/ep.13491,main,1b21fac2aabf4f765710d4b80e84d034f21c3a234389fe180f36aac4e651be8b,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1002/ep.13491,si,a9d29be5a05f284dc4b5628f48ad69dd1db69998547f7b6b4b1c1f71f5ef7889,docx,MinerU 4.0.9,paper-reading/2,field sample
+10.1002/jctb.7697,main,7ea47ac4f065ebe389382d5fb6bcfca773036045c921541098a68c9fdce72efb,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1002/jctb.7697,si,06228d3b3bea8ad7fc0b6e9d61c50e00b33e023d3fd50dcfb2db25e8cafdb09c,docx,MinerU 4.0.9,paper-reading/5,coding
+10.1002/jrsm.1710,main,e77bf215587edd9e6204c028c49b4bcc0e577b4690d37248fbdd4dd6ff922d28,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1007/978-3-031-04083-2_4,main,018dc68306a87e870b56a94b7c3608d7f4d13c41353a0beed73918f04ad4b35c,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1007/s10098-015-0967-0,main,7ee3fe811e561f3f8d2e72a6447b8686f1ee5ea3ce44489d8a9d6fdfd4cdfbc6,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1007/s10661-022-10744-y,main,582dec9a63e8e206a42c2a03a749bb7dfc803ba774f78d4f441f259b1be07501,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1007/s10668-020-00861-4,main,4ec8ebb18a851536593ec1a1775ecb35dd9a0465d0f1468f27a2a3b2968f7473,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s10924-025-03700-7,main,04d780365711d3af8c315b73886904676e275ef17bdd4be47f14a5deec7de105,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1007/s11144-023-02360-9,main,58b8c64a3cda06fcf9aa4942c03088b78b64c35cc16a38615b30297c3961195e,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11164-018-3436-7,main,7678f77e10314e15642c4fba883e0a6179078a555210ad299fde1c50689245b6,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11244-020-01320-0,main,5466dd9245faaa0beed64bad82ccd43ec08c3b23fd19e12b07d4d320773cef34,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1007/s11244-020-01320-0,si,dc5221c6fd2b9f2db74f5eeb82f9eed703d38a1b7903d5ff77410d679f6ec1a1,docx,MinerU 4.0.9,paper-reading/5,coding
+10.1007/s11244-022-01674-7,main,0f6e731ec1412b777d5367ada56f7ba7cae44114f2087e29d2fb4d02d2c8bdb2,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11270-018-4028-2,main,f42d3838e7be03ec4666f8e9757cb99a1cb43081760c76d0a534ad39cfe90a9c,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11270-023-06099-w,main,e0b27a9a07fe60e61ed3a5ffe453f197e4e66ddb4e0cc9e6c70a7bf2f2e9df19,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11270-023-06099-w,si,cb9a3a14abdfeed1f91fc74606dfdf93349afa6c063f4a2f1073e79276f1838d,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11270-025-08298-z,main,ccc6c6df5b4bccd4f5075e7024ac244a14567de19fb49e6f4136ce96fd75f730,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11270-026-09321-7,main,d92c4dda86cfeb4a1626b74e140105a1455b5cd82d687aca44e6db86683473dd,pdf,MinerU 4.0.9,paper-reading/5,coding; endpoint comparison; environmental coding
+10.1007/s11356-020-09674-4,main,d620e9c3a2d96f92427df0ace5a750a28f370d8c0d7234cd6a54836838f31508,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1007/s11356-021-17285-w,main,0b96c7e7769b9d81c442126e04d5a2d44d72706b859f07fe30c4ed0b681c039c,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1007/s11356-021-17496-1,main,d1f9863f259d597aad8ed1bfb4236e0994da6dfc01e7dd74f4bbd8fa1d27cfb7,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1007/s11356-022-19230-x,main,2b49364de1c878ed3cfdcef447f40fa779c306b7ec778f53da730e4302c58704,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1007/s11696-019-00804-y,main,71a9c12f9cc3e6fb244b3739001e65f70713c0f7cb0b355a4d2a8c3e7c92e5fa,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11696-019-00804-y,si,682a668bb3e2f3536e3504bc53ada8af8b7921749430128546cc8602678a96ad,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11696-025-04089-2,main,70ac874a3137fb87ccd766d7b00dc3cd8035d2cf482106118211e7086cb361e2,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11696-026-05159-9,main,2fa4e71aaa22c01649623f94dc6512de0b9e8185b65ab53249d4107a1b31f9d0,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11696-026-05159-9,si,b13fe93406d9574976c2b5e66775156d6d7648eccc3273af66bed6145808ed2f,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11696-026-05212-7,main,6c8366f2791f79cb2f46004e477304d936ad4ecb1036a8787e036cef18c0ca28,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11696-026-05212-7,si,16438749a2d091d2051a98982df4ab137ab42e0e8be68934fc39fb741cba80ae,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s11696-026-05333-z,main,56cedd448d87efeb1bcfaa16a8f36f55b345826fef027d955fda022cc55be26e,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1007/s13201-025-02646-4,main,a93c74582c797ffe665a5358199307cab6ce3a198fd2ba0240da7f302afa3dad,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1007/s13201-025-02734-5,main,12e83edcc19ca6cad1babb0571e625ff6801097dcfbae6ad2d44c78371e658a0,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s13399-022-03187-5,main,955dad015856bcf0e34f8651f0ec7e6092b60bf73bfb8f4b11ad003ee588f03e,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s13399-025-06599-1,main,db44946016a0116f505ddcd624984767f2b6914859a79f8e5c25d3088b121926,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s13762-021-03149-w,main,43c67f20c6f4f7c3b16db322565686d67f5137d589db577c1422afe47f915cad,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s13762-022-04664-0,main,7e6002e75b14d8a34eb559eb86f1f0e532011e35ed7926e8d0a56c94b4eb59e1,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s13762-025-06738-1,main,f95be048dd56700f9d57663890b98fe6285f55171df30e0fa215657536322ecc,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s40201-019-00361-2,main,3b630650d95f28f4d4fea04150367612372418d0d933f5a8530a9c6f852fce52,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s41101-026-00518-9,main,b2e56faaba15de478608da16b9bf5ad85fe4f18e069e19ab31e36c3d82fe48cb,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s41742-024-00727-x,main,6e60c63ace9226012a7cc3b5aa1f656544f4347fd42d8828b4f4fe421a164734,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s41742-024-00727-x,si,1957adebbbba579cadc309893a24523899422500688b5af6bb698cf249569191,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s42114-026-02019-8,main,c3314f1df4c53116e1e44b66114ca729b97db94abf956b2b6ab780bee64c842a,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s42114-026-02019-8,si,32917561d8e98bf7cee1ccae0e985fc0bb04067b22d654f7dce649d58941b7f3,xlsx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1007/s42114-026-02019-8,si,938552091c87db962cd618e96eafd3834cc49446c5307ba45f04e75fb70dffde,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.apcatb.2022.121928,main,fae47193c361e06428a58473d11fcccfecda8bdf2065c36f315b2e33cc2b3927,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.apcatb.2023.122886,main,7fb0846de77c3b3d0625c612867cc59ff66cd3e102896e870b90982c308e37d3,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.apcatb.2023.123029,main,f17ae6b5ba24d4d15303bb750aa034e16d269d7c586c590b1de63d8f72debcb5,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.apcatb.2023.123356,main,37df53f978320431cc9faf84f3f26baa230193920e0100b698936e5988743307,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.apcatb.2024.124071,main,e33714e1913c726e89366ee0261c60a8b644f670c4d693db953bafe3dcabedf0,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.apcatb.2024.124601,main,95aa01868c43e2073a6ea51eeacaeb5c64478364c20ac10eb4d1fe862c990a44,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.apcatb.2025.125068,main,7b3db58c6d94ad60abeecf83ff603287ad561178de17db370846838cde24f89b,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.apcatb.2025.125322,main,ba5b695ef221eab4d6e910f55fe3ec8fa151bc2f48e1cac64d7ad0be27f11409,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.apcatb.2025.125322,si,aeb09024634d917b140e6d81c8a3a84059137920127245b39e73f5ebc9b26c3c,docx,MinerU 4.0.9,paper-reading/2,coding; environmental coding
+10.1016/j.apcatb.2025.125832,main,ce7ec7e380081f5af17a799fad0b67ceae4e08ba85166ac751737fdf538dd502,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.apcatb.2025.125832,si,7e393d906c905ec092db1ec29e1e60890eb965b6102d0c550de232049c6923e0,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.apcatb.2025.125898,main,c50145a0a8875fe7a2c9b5952a486b549ac62b734dc072abd94f7a287e7d24f3,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.biombioe.2025.108255,main,7726724532a5f194fdb836c35f9d02d0058c677f2b015182015fce5503935a96,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.biombioe.2025.108255,si,cedaa00da2ffe9581b64f41a7f270e3abf8be6f9de649e74c90ee0ea35ee67c4,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.biombioe.2026.110238,main,2422a591b2987078906986927890121fee8d6e9be543e770e2b35cae3ee3dae6,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.biombioe.2026.110238,si,ca89a5fe24c8eac7227eb261432ce211089e86a66e45c110b58c1939e2289855,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cartre.2025.100571,main,fc2913812f2f5fc42cb4c3c4fa57911222442a1feb3645def4d889de2bc0b919,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.cattod.2024.114986,main,21ce8bcc268cefecd68a40f06026f0e5dbcc21239b357af22cdb51a3d065b607,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.cclet.2024.110526,main,cdca5feb16469ce6eff4dd3a09ee5a2e7d44d46ea56bd8ca9902042632fb243b,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.cclet.2025.111372,main,f6eb46fe63fc1f16d3a6e461d0d808235e53a12b7319bd784e192da1651cb2e5,pdf,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.cclet.2025.111372,si,cb4df30ad7580c21fee5094b5ef2b9e5ba9ffb355129b868de7a318e65d6608e,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.cej.2021.131230,main,8d1349b36871678588fd2fb4c7f27dad33fa642bc3b47f2d60e3020654319b18,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cej.2023.141613,main,48d137c1d6849ee355b6b006d3f894ba32906aef6a5ed3ddf1836cbfc5a3e0d4,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.cej.2023.147266,main,c72f427fd9a74dece7662fdf128eeffc370a5c1e0b4b7c2c172eb8f9fea5725a,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.cej.2023.147266,si,08ebc274e13f3d5e66e1354d68a4aca5b3a1b014e8baa947569f7d19e269b830,docx,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.cej.2024.148652,main,131d12a32ba33461e1ea39c36393576af4e44eb29b59cbc3edb73920a4263e81,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.cej.2024.148652,si,b5e1d582eb1543040b616115fd05dedbdaff65814025411c4a09d105a3124581,docx,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.cej.2024.148652,si,e72adb18966bada1d45f3a1febf1648783c7f22169f7077cca6fa2920833b6b5,xlsx,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.cej.2024.152081,main,1d3bd5ee53eeb96b3beadf53466ae17dc290768eebfe16fa4aa805f9d0e10d29,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.cej.2024.152081,si,83ab427d321f4c8a8c6ce2f56f8f9c6b822643f576465dfecc2e75d84b366c41,docx,MinerU 4.0.9,paper-reading/2,coding; environmental coding
+10.1016/j.cej.2024.157976,main,dee896a4a76601a356a119756b405e34c4fd892cf8bc5e8302c954b6649312ff,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.cej.2024.158502,main,03b748a9bdf0c92f99bdeaeccc31ca9f4f694e29bcbab8ae8da590f1c0fdef9e,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cej.2024.158502,si,c0766d49ac9afe5103d22e8de7bf2bc9a87cf2d0cd90a6e7b7aab6a200b409fb,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cej.2025.161492,main,32a49758171e8baeeafd72adc072b65095ba525a10e48402e383ee081760c0d3,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.cej.2025.166691,main,e0cff749189ab2e7c62ef1c5dbce953f2b301482df949d850f0bfb78c09f6730,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cej.2025.166691,si,7a8388c9121a1b4e3ed0efd577b57668f3d124f9f99c20c5f4d1083d6e2f44bb,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cej.2025.167386,main,731cc4d8f31a5b286e04b0031b6c2d406d0e5fd5fc7938090de592748205dc18,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.cej.2025.169978,main,2cb350fffd1e00f3884c4a45640dd915846dc4b5d39cd5abe4b05c8511e74270,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.cej.2025.171561,main,e410e80a63106884f9f7dab1b1cfd2b23ddae8d498d2400e53f6a296b32814b0,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.cej.2025.171561,si,df896cc49faaa6e763b84c03bdc89f1d1cb90c0a0b5627acbfa7efaa283af75f,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.cej.2025.172413,main,7b519e676d5abeb085cd57f8aeee275cee198b8be660e1b40822940b3eb0bdf6,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.cej.2026.174778,main,12367a1b051b0ae7a2d59b29a78569d178f7d6ca7115909b400e0321ee4a5730,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cej.2026.174778,si,85bad7f3567ab7d91761b3430ad611c38fd18faf7727cdb9a4b7e732e5cfe409,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cej.2026.178937,main,f3c54d2eb5e853d2704745e7a17d824c9fecff402d49615dc88c0bbfa79eb3a4,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.cej.2026.178937,si,9570f5da23e9dc40aa281409ab6c44518e4bd147b9e98fcc31226e0d20583c71,docx,MinerU 4.0.9,paper-reading/2,coding; environmental coding
+10.1016/j.ceja.2021.100214,main,0da1d04ec7a989f448d1e32499d1da2e7dcd82811f5b0376ae4007c3ac3a73df,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.ceja.2025.100886,main,959b5519090cf05972792f77f3934e306cde3d4aba20ddf778e52038665c934e,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cep.2022.109127,main,87c0155567937f4e552c3fc0c92a2465333d54115b550e787ce02901e9530346,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cep.2025.110542,main,ac9fba0616be4f21523827fece34d229e80eba60c39ce34e46282ea6a4084fa3,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.ces.2023.118666,main,333cb043a122e2a184469b21c4f50921f345ac9bd731796914ed65caf24bd8c7,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.ces.2023.119069,main,8c2ceafd78bf3da13ae6b98e97d5e9f89e47ebeae75967f48ddd4c46b5840dba,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.ces.2023.119069,si,121f573f75e366612fbedb083674b210d3f1e8964a770f2cce108759f2d98247,docx,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.ces.2025.121257,main,f3af7931b70b1cbd5716cc7356ff4c12f87423ad95fe937da62377694f3e4dc3,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.ces.2025.121257,si,31b29ee1081511f87dea57a8bb01516671cf138c216bb6d6aa459e1cd0641587,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.ces.2025.121413,main,bd24ead9c603bcdc1546909eae1bc6783f961c0a0acde493a9d477697a616b83,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.ces.2025.121413,si,fd8e96375bf5db0733149e3d038c674e4388110f2e78b34d658fbca99225396b,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.ces.2026.124220,main,0c3e1f522f8bf71ead26240094f4b1879c1f5603a74a70afc8d16dba96d5c046,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.ces.2026.124220,si,6df4c7c35ee701d1cd1ba69be3575ed4cd8c5ff5e345a94041709ee09fb377e5,xlsx,MinerU 4.0.9,paper-reading/5,coding
+10.1016/j.chemosphere.2018.03.051,main,bb6d7a68389674d831ea28c7d28da1574b477b31163ae8d359a1adfe2b837f38,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.chemosphere.2018.03.051,si,f3cbe135013bd8f49b81f98041ee97a7af2dcc21c4d0d3bc94f190887df7e2bc,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.chemosphere.2020.129179,main,0a56f378e4e3924df5174d77d6aa9997c7ac3c2e6de5af73e08b5683fb349c4e,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.chemosphere.2020.129179,si,d9683614e326d4382441b1f7d77d562b0f9b5ac0f66f650c2b14e43bd9a6c9b8,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.chemosphere.2021.132810,main,bb51ec0f578c0a0ad37956d9a1f7416c8468a663b3d6e09b58592932e2ec2078,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.chemosphere.2022.134007,main,8c753bf99564025b073960b0de71530ed0e10140fe09700b0ba39242e952e3bb,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.chemosphere.2022.134007,si,dea38fa1c415e51bad1c2a3d939e04469622ef60a5245a64fab0e4f9bf12df2b,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.chemosphere.2022.137665,main,cca09988ffe290e4e72b23d275d91270e096320ec960487b8ff63c19ff9cb72b,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.chemosphere.2023.137825,main,3a1a1a21333421ed0f6c2264e1a72a58cae18d1a282d5a25d4bd13b21a508944,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.chemosphere.2023.137825,si,932e13ad4497b12faf3ffef137b7c049a67464e6287508615e3f2bc88e19e753,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.chemosphere.2023.138363,main,b01e2877898eeb96830a20d7db75973e883f2f3e18e571647d9b2f41504a6423,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cherd.2022.04.032,main,c395ad0438041fe3c9e7356a4069a94c474482a390ccd8c186aa6469826ee24a,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.cherd.2022.04.032,si,2ee80131e2a845933dbecc9ed8147cb029b36955ce3588134f925f9b4c4e2646,doc,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.cherd.2025.11.001,main,644b87675662c2f4ba14a7c8fbd22443113a4538bade1da38e7a2f688cfb73d9,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.cherd.2025.11.001,si,2f834f4c37195382852481976122f258235b98cf0f8cf18e2000f889c70f7cce,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.cherd.2025.11.012,main,d09e0a1a48a7daaa407b81ea9be5274ea5874fabee7c3e107332dd39d3e218bd,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cherd.2025.11.012,si,92a18b0e5216de79e903a7d42930ba8fdbeff279fb57a4950599172cf426ca35,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cherd.2026.07.048,main,99a8ed6e948709b7d1a1e9a67a5bfe3a198fd015dc5e0ab1201085acd32ccb5c,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.cherd.2026.07.048,si,51fe978d5dc21eb656ad2336ce0c176a04df24ec591323c0e132a72efef4f92d,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.colsurfa.2025.137268,main,b5362ea05d5e2aa822f94e2614f0082a4540e2bed3047b8452cd3bc2e830ab77,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.colsurfa.2025.137268,si,f0ec8e6618d269e06f7ae61372901c2881f8c6fe9b56769584870740f7c73057,docx,MinerU 4.0.9,paper-reading/4,field sample
+10.1016/j.colsurfa.2025.138578,main,2cbbc291241632fcfdbbbff72b155624521d240d48d4a42973574227f62f6ed8,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.colsurfa.2025.138578,si,c7aa54d3e348224690ff44c317eed146f22e27d4f3310d33b22cd1b61be4cf63,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.cplett.2020.137479,main,687370c5a3862a7d5ea997ca63faabe73a6ea2de85fe4a868a05d8dfd050c15a,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.cplett.2020.137479,si,bd52c749b7d97f4b6403fb71bc8dc4277c85c7735f5568bd213db073b745d95d,doc,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.desal.2026.120402,main,3113190e1c29b74b1f3655991c1db1f620da9d606ab03faf6fe48ac6ec5633c7,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.desal.2026.120402,si,4a56ee5cfa6958e2091ae180e8f26173e90203a5dd4dd77e87aa3ba3d904ee33,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.dwt.2024.100721,main,9cc4c98f8a7c7fd75e97c37d80b62397bb3f748907ff737761d9d2eed6da6e8a,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.dwt.2024.100828,main,bf1c23b7658254a62cc828b738b8a64b7205f5b277e813447a7d56e672df2e04,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.dwt.2025.101338,main,a8c633b92f76966d35cc93a39834a038373f0caf3f1446e8cc4615d6a51d307b,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.envpol.2020.115500,main,fcfcbd3448ec798219eb233ad9efb58af6136e44a79ba52027e82e47eaa8076b,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.envpol.2020.115500,si,9de66a5555fb2f96fa2f8a68a0ba7b42d737b1901a749f351405d68ba127945a,pdf,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.envpol.2025.126216,main,73978990f4fd42434568fcab6b073da776e8f29dd272f11d301cbed667046278,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.envpol.2025.126216,si,30319cad793c1066eb9a43f95842619641a0e3cfe81cfce96d836bef3312bac8,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.envres.2020.109367,main,b7a144ff9e2679700070292fd56e6e8b8d59d32811d3ca69c1084cb5462928c8,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.envres.2020.109367,si,99790fb2aa5477bf6d98a72276c7b47cd3de2f2e43be30e214b389abbd408919,docx,MinerU 4.0.9,paper-reading/2,coding; environmental coding
+10.1016/j.envres.2023.115696,main,90e577131f8299e872565c487590e227b2de6efeb1c14d8d04fc2750f960647b,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.envres.2023.116191,main,90183257e25088f39cdc1d731595ba478d414b19d3236be24f5d127a9acf92bf,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.envres.2023.117571,main,6ca8932e9a00a5e0955751649a75b465bff692b0969539bb1767aa9648c66583,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.envres.2025.122811,main,040d10e1fb143098e2a7bd5bfba0afe0269e62830eb9a57584a3dd969052a0bd,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.envres.2025.122811,si,a5d462ce91518ebda90896c4709edcdd239ab583ee44c0ad69ba5475eb3fc028,docx,MinerU 4.0.9,paper-reading/5,coding
+10.1016/j.envres.2025.122989,main,ef2da8dc14e711827742168375f50fb9aba5d346fdd8b184eacd251bd573c14b,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.envres.2025.122989,si,9a6dddd18ffd1eb9cac25092c599f767dfbc80ed42426c1a47e91a3926006932,docx,MinerU 4.0.9,paper-reading/4,field sample
+10.1016/j.ese.2023.100244,main,3e6af70b1d2a30b27e47edcd4f0469421097fe9de1d02a383c8e4554f2b8586c,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.ese.2023.100244,si,1daf6876382e2d12dd2d91df25392fdb78e8ab20021f85cf9738e97c47d47ba1,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.eti.2021.101550,main,c9e8b3aa18ad362e6e6e9784c919949c190059b773eee46ed6f5a317ddd8e24d,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.eti.2021.101550,si,f0805551dc61d33c1b469ad22882216bec96bd11c180baf6aa63defa2d0ce346,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.eti.2021.101761,main,5a93024859581ba93f3a857154ea3bda9a0d2ec9d01c48eae806c2fafb5c4066,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.fuel.2021.120967,main,6e59380c287623b2b69f8d2a84d9860ee89c1974729f0aa1f47751424696df3d,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.heliyon.2023.e20466,main,54e68f25ac4fa90da96ca1fd251dd45ad357e5cb7678d1cda34a66679344927e,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.heliyon.2024.e30402,main,1544e1c5591a6ee7ac130413497555a95ac549a36a48b31e1d2130321ceba0ac,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.heliyon.2024.e33862,main,78513f6094d9e241299bea2319d22caac18b8db71d671b8901d3d7b5aaa55ced,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.ijbiomac.2020.07.132,main,35fc41626053600d3ec7d8a9ac3166139c9571c2a90398da351cb000145d32e8,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1016/j.ijbiomac.2020.07.132,si,961ee096d7af098b202999ee9af31a8f4e723a65dd4b76792e4b3274fab5e08e,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1016/j.inoche.2026.116706,main,e263743e6f520ee7ff8a57c5ade5e04754c5b15e99aeef63bc94ec8fc6db3eef,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.inoche.2026.116706,si,bd58de57a38733080351b1c60f2b0bd2bf82c4ab8a86a9d9e354d9098049cf25,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jallcom.2022.164008,main,50614a183a7af5ec3770f777b0bea6a7aa109edb3ed2b3e4223863c307b64cf0,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jallcom.2022.164008,si,e163a275dd46b65d9f92e76102acc03d5e7387d20efbb9c6c4e80349ab423681,docx,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.jallcom.2023.170716,main,8ddfb77f86aafa3a8c7d68846042b740195f587a6e3a0e8e34563834c51bc99a,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jallcom.2023.170716,si,8e95fc54830d9b634bdfdeda6d722d26eaa0ae7b33122b79ead850fede589a62,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jallcom.2024.177574,main,3f87a8fc1c086674bc454e37287fd61a7afa976d57f12abef3f3c6fd752cd0cf,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jallcom.2024.177574,si,5d91e8ca2dcfc8cb379e83a8797e6c42d000637c00deba47731ec45f25d143b7,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jallcom.2025.180188,main,3c37de1e824713ca993d56766272225c4a502a8a382b4ae3fe0eff3d8388422f,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.jallcom.2026.191039,main,c8367bbdc0df8cc65f8db1ffe36680a5fada0e123e2add52a586be1b49c13e8e,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jallcom.2026.191039,si,f5b6ad08860dba19ab76467d37a8045fca7cc1ed0a6b232e6bda298d7d566e57,docx,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.jcis.2024.11.230,main,10d365e955db23f45adf7a8b48ab1d4d983ea40532270114b92a72e0edbc1d73,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.jclepro.2018.05.267,main,7a1ac15dd91f7fdeed1b2ee5d9a12df38adf3ef6a8108124d50bd15058e91668,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.jclepro.2018.05.267,si,ecdf5d17cc8206e136cf7a691ab3bb43db936f9a1e9cd7c196265c0ea9100c89,docx,MinerU 4.0.9,paper-reading/2,coding; environmental coding
+10.1016/j.jclepro.2020.124412,main,2dda2020364bee26499849be946e0bff38113cee68471b98eb8644aafb28d661,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jclepro.2020.124412,si,647eed6941e6ac1f068aea139f54641642543e6da24d6599898779689f64ba35,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jclepro.2021.129934,main,7c96897cad5f12844636be64747bc1e2c1ec17888f0a8db75077c5e3c272830a,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jclepro.2021.129934,si,8bc002d66312ba10a4f07769d090d6730eefa75245a3262c7f5275911a49a86a,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jclepro.2025.146987,main,f9fd4425f2de1b786adcf1fe9a89fc220b3909977a0cfc82c390cde20d37109c,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jclepro.2025.146987,si,431adaae15e6f84fddd8e9ac1089b52c92eacfc15efb683cf37e1821b825aa37,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jconhyd.2026.104866,main,295f51993a2dd7cd9f4ba285d9f513a613a2cca7d10e8f1186ee18e7c8524730,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jconhyd.2026.104866,si,31e17d08c6e9c5696026cc7480c49db74c8c69543a0a6f8d6f6b50ba40997ce9,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2020.104938,main,4919b744b8c7de34ad098207ab3054d67ec3e5ceceeb6ac43acf55e3267980aa,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.jece.2020.104999,main,4602e46cb777de73dda0055d5cf735503c49171915d559dddbd26bf7ba494437,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2021.105218,main,9ba5b0091ff4d7cd6bbe600d2652855a58840c6103d598025aec6bcca5804b04,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2021.105218,si,32988ccef484439efaf3963ecfb13144216f176ea693d6765a3b6c7865c20afc,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2021.105301,main,70965b1ca41224cfc5799dc59b799a4a8d0d792312aa31aaf7364a219a42f7fd,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2021.105301,si,5206f30bf65a68d8126801f3c717730cee179657f4d54676a52ee7369da095d3,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2021.105301,si,b7c7a2a1d50d2fef9b0ea94428ba9bb2ce81ac1ea96089c4f537173bdc537e97,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2022.107450,main,642462123f3114aa3397c117eb72f215075770a4ffbafaec6cfc7dd66cf4dab8,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jece.2024.112470,main,10bd56af4e1b594c7332799644ccb10a1244b61cde61e0c3ebb337749aa61f05,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.jece.2024.114847,main,b1b253fbd9895f8bae87362f63a614aaec7899a6101c0ab725cb8a7d0d5d0072,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.jece.2025.117332,main,ac158e9922eef21b4be8ef1da68bdbbfbe4002b8de3be4631a6ece0702d18482,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.jece.2025.117332,si,dec74470919754dc84000b664f68a0c5bcc59d1e2ce9af01f9f344b53c6cff89,docx,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.jece.2025.120164,main,c2bac14110aac7894f234922030d0b873f2e18a95bbf7403ac32c7a4d49a5b75,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2025.120164,si,bbb285406546ee33d40e79aa5037661c34c4abc2b174ea289f7da70e9efcf5a8,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2026.123153,main,5cc7b43eaec1ceafe47eb21664e3ee731f1b92cff8143bc80a95b17dcba44765,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2026.123153,si,078d7c42ac929fc17263cd5d8304a03eaef7ebbad448e65dfeda64f0aac55aec,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2026.123210,main,13398311c80c3c44f96efdf610fc1c96885a5e816079e9cb5811e1a2db0eb6cc,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2026.123381,main,3d93693da53af981abed7707bc4324b205940fd9c4f5c41d9d2f682604f7f7e4,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2026.123381,si,9c0ae5d853de1df730b9e1543424344232b9cc4f9611cb7ab1fca6f7b45415d5,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jece.2026.123620,main,e37164b721e5a8dfd75b119339e332aa88b5a5bb7f612e2ae1dc4f4c58df56b2,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jece.2026.123733,main,344a31dc2ea5d8a253b1b08a596aab081829b19ea572d7b2ae2a7054bcc0d4e1,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.jece.2026.123733,si,68dd1a7a77dcc3e1f130f94223b1815593fb82ed9e96c8d67dc294edb1b97d7b,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.jece.2026.124918,main,b65e846a543414894f1f84e2a959e742a7fe1d47ba727f9433dd83518d6c72e6,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.jece.2026.124918,si,d7e55742b4dbcef58825fdfca0c3e40a20e55ba535bb174c2accd43851626a53,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.jelechem.2022.116652,main,f4d6b012543751ca01d4da14d3a4c868bee7dae9f6ddcc36065a50e6a17a78aa,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jenvman.2022.114518,main,2c994ce80700d6750447be00d63a66fb4197b0d085c89bbf6ad89a3c3e447d56,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jenvman.2024.121612,main,502d550b4894b95089ef5f6193f065ab67b19264d2ae9932232f1fb445040c31,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jenvman.2024.121612,si,55493e54a8bca1592ab437a02206e085a41a4ee1ee662c87e56ce2ed2c596504,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jenvman.2024.122397,main,cf598477dcbcafe060dd400d7cf490e4c1cb6be7bf88dc09b3049466111141c3,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1016/j.jenvman.2024.122397,si,2c6c71b20c131665d488a616ece2782af89beba09baa6ca8ac8d4374b92f612f,docx,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1016/j.jenvman.2025.124873,main,e6779e0639b417ee271c7ac8208c6228718f111e78bebcef7474e6a68c777117,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.jenvman.2025.125683,main,d22e3ed54d963e84fc0157615983ccc7e659caea16a7cd3c09cf06314892bb4a,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jenvman.2025.125683,si,1705e9ef5a9e680df4e9090cf838d475193e2a31668de442087a82ed717c6783,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jenvman.2025.126762,main,c08b83cb890b9a2f73828453a0957bbb688b497b80fc2df39b9c12d8f32f2d44,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jenvman.2025.126762,si,0169e5d68791242036ea472857a71e9cba77e66b9832e573312a10b0bba5f399,xlsx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jenvman.2025.126762,si,966808c7ddd85896f550fb96234cb0525953cf50dda8f987b8e427be007b5e77,docx,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.jenvman.2025.126762,si,a66e226db7201e1d034427655eca3ebc58e0c738d5c4e13df1734f50ff3548f4,xlsx,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.jenvman.2026.130684,main,822065677388ddc85444fb7b5dd6ba4449c910d0aed36401d8d8a4b7d5c30908,pdf,MinerU 4.0.9,paper-reading/2,coding
+10.1016/j.jenvman.2026.130684,si,e56de5b477cf885ce34b8486238db936dc3c6dd7f38a52cd9725b10c4eeeb1b8,docx,MinerU 4.0.9,paper-reading/2,coding
+10.1016/j.jenvman.2026.131436,main,d86c4dfc636485f05ccc02f22d2b7ec075f97bb336a053f1a7ee6756a83657f0,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1016/j.jenvman.2026.131436,si,db492752c38b0869798a47564af2ff0c3498ce7ce5a4d8d4afbccfd570dd41d3,docx,MinerU 4.0.9,paper-reading/5,cited source
+10.1016/j.jes.2025.06.023,main,4be86b802d31f48b17b1f27baeda5a1c06cc9477507ee3b4927432f3ccf563fb,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jes.2025.06.023,si,d5946ca6fd0b65dd7fff673fbda502f25df98695a09debefe722058226c8818d,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jhazmat.2020.124340,main,7aca117d0ff707bfe5e8dfeff3f1f2665718e903231c805d8b5e12c50c01132c,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.jhazmat.2021.125074,main,a8466ba5da280a64bc6ff530861715887b4c83a20d32537cb7fde709c3be9540,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jhazmat.2021.125074,si,4862ebbd6cdf3d6408bc0c031a9b2a2865830f5fdc80dab3fa785d03a5f83821,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jhazmat.2023.131202,main,e4db4b787f725e4a58a4929d8049b399fa66ff9856ade4e066efa61915dbea11,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.jhazmat.2023.132002,main,e20485eb73290f2db1ee583412ffa169b7aeba5edd1b7f651c99ed5859076e74,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.jhazmat.2024.134309,main,b7f2ea542135ff88b62bc83b6c88f29016e73778da91afb71d4843204bd0a76f,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.jhazmat.2024.134309,si,6761aa2c290d8255dbcb650678a56970fbbca6417c9e2309cf5281db426c92d5,docx,MinerU 4.0.9,paper-reading/5,coding
+10.1016/j.jhazmat.2024.135915,main,231ad6100564cd40e8140d2e363ae6b82fc24f6e51e6f099300c77a91cd60325,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.jhazmat.2025.137899,main,4ce8587c09f07a8dda9c3981c79bd5734a148561d8823941fe7012cd834f6901,pdf,MinerU 4.0.9,paper-reading/2,coding
+10.1016/j.jhazmat.2026.141330,main,71c3cf7859b31bbdf852689c7403f292f7b3c4e457bce1396e22c996eceed36f,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.jhazmat.2026.141330,si,837a4f4ea5c066aeba190bb141a4cb1fc47792d2339d19f0fd1bba906b04204a,docx,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.jhazmat.2026.141618,main,6328dd713d7f66bd7db1b6d4f39dacc58cde693420412ad1cd40d0f421911006,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jhazmat.2026.141618,si,a9262ced2a89ec231d33562b266ebbf2441741392561a9c8704e67e23db9baad,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jhazmat.2026.142422,main,ae049314ccdece3e4ab039061659c0284f42471f0ad4ad20ff4e2a2ffee36ef5,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.jhazmat.2026.142422,si,41abcf0c15d4a7c811853418357172bcb6dba907b2b59ce9e07bbdba95855182,docx,MinerU 4.0.9,paper-reading/5,coding
+10.1016/j.jhazmat.2026.143594,main,9d58701ac47e9f9a0ae22e1bf5902ca0391a6278bbef2bcf541cb922d05c63c9,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1016/j.jics.2021.100240,main,245437a8fb73923eadae36ac7f78343934b4e835477eb7f5dcb78739bafdec2a,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jics.2025.102001,main,c15421d140c872bb8ab00f74f8b05e8f69ecc23528382d6f0a2bc7de0934038b,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jiec.2024.02.045,main,6c6919c39693253eb62bdbd52822ddb4b7b8469a1b8d79fd4a63e6848cc8a40f,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jiec.2026.05.039,main,e76be6c830fc289e29ff171f52ceefc8125a059fffa97676cb6489781584e961,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jiec.2026.05.039,si,696faf1fc03b2ac3321fc3748b516f2ffeb3d131e74dbfbe5107f94dc1b1f207,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jphotochem.2020.112982,main,e7cc00e818c2a4f9318cf25ecef5edd584da6de67b3e59f92d3db292d435a9f5,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jphotochem.2020.112982,si,6b13382edb124edff14abde2e6c7ab5f439b5d227a3e3d75f520b246b633e713,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jphotochem.2025.116739,main,b1bf47ba470b4dd4d74d6f35461216287c83099c811c8f68107ea4db15db449d,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.jphotochem.2025.116739,si,102ab3d5f9ad9a35e2b36f0e83098d3b6e11f71bfb01aa4a73290a806b35b1ad,docx,MinerU 4.0.9,paper-reading/5,coding
+10.1016/j.jtice.2013.09.006,main,0f92b47b599a2f58083e60679526caaf54ba2fc596d424de558fb37ec06aa0bf,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jtice.2014.10.022,main,e2a591e298ea95b453e6e85dadf66bba8cbbdf65f32b5e390f36556f7135e823,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.jtice.2017.12.013,main,5d0fe87de0101b6088356d161a0e02c8ef11e818ff0b64bdb9fbbca380bb71c9,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jtice.2017.12.013,si,91c40ac46d4b8d468b809028e494b9bc8d850f8a467d5b6d4e38a1ddfe42e1cc,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jtice.2022.104278,main,911e8be89ca339a6488ddeb9bbe6338c7da699567c7a7cf552109b7afc207a02,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jtice.2022.104278,si,5d256dec22a13bbabf3a5be79baf8fbc1db40ff5d1e989632290db7bd822f716,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2021.102326,main,629e03600e4f4073a80af207084f7d43edce2e117591b40b1a147f8863406bc8,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2021.102326,si,0958eec036f0df3fadfc858cdd9a07ce1f01987c55605ff4af5e7dcf8574cb0b,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2022.102759,main,48432d093eb8d31927d93a5e8d156574da4489e4a0137d681b116036af3589ae,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.jwpe.2022.102759,si,c16c1f648fa1a2da1a6e9ae5254317732f4c84f58c9b7fb62afcecceed807de4,docx,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.jwpe.2023.103959,main,5d29467c2ef5c57f36b48909e9ad2ce696a43d19b928c2db76af953d4213d617,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1016/j.jwpe.2023.104214,main,15a3b6625242ca59227c4babdf3b1ac9a8a397bbef272aedbc827845f8dae1d1,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2023.104214,si,d6e57313b0394198582fd6cf41deb705551e3d41fda057a1edc95f365a9b169d,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2023.104453,main,c44cb4690235a0d2f195f969264ab92337377bfe368750c5ef18b8967f1318ce,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jwpe.2024.105378,main,b2837d43c7e0f3db20b1c58c763de7687ca6cbaa7b2d3766d8dcf9c24d542d80,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2024.105664,main,d2e84dffbed28eaec681a07d0ffa92a364e202b0ded8c351c3cf0c40a0ac71cd,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2024.106910,main,0aa2305e8a37d6fa54ec66b17d5fb108c6261992d64fe3fd687b798f6cc44581,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.jwpe.2025.107014,main,e998b97ac9cee3823b4ba83a0eede324538ae025e9aff69809119b175c720fea,pdf,MinerU 4.0.9,paper-reading/5,coding; endpoint comparison; environmental coding
+10.1016/j.jwpe.2025.107014,si,ed71bfe7d6190aa4706ab73bbace89e27f28d2ea56c3b8b55e8b53bf7b29123c,docx,MinerU 4.0.9,paper-reading/5,coding; endpoint comparison; environmental coding
+10.1016/j.jwpe.2025.107481,main,1ad6665cdcadf6339f1cd539535f2071a7f8d642b876aa91bbe81dfece546b1a,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2025.107481,si,f60ea787c02eed9cd179900a18b0e884076d13039618998e71e930f3824651e8,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2025.107743,main,32a54a2e7188165bbc88deb441fe74945eff7d11e7a2713ce8743b7c6cd615eb,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2025.107743,si,43a07ae5d7f4efffd889985a7dcccd52e50b061f8b3685e6786e0db5989d5670,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2025.107887,main,2e3c1b6733166b6d7759bda3a3cdbd56936ef2ec1c5edbdd87030a23aca80bb1,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.jwpe.2025.108760,main,2e807dd5d755e6b6815a57280eaf998abffea2dbcac1196a61887a61a9f71ce6,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.jwpe.2025.108939,main,034b124fccc855f5669207c70420b404664d324b8a391173194efc14f2178529,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2026.109531,main,590e08b4301bd5735495105c7f4a6aeb7ad9e1cda0b1a41506d663eb390a19e7,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jwpe.2026.109531,si,52809392d9cd8f6eb5961b05c8e8c048faa67f1d8b53e2e69d30e69aa36a1995,docx,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.jwpe.2026.109671,main,479d8085f040503a8a0b888e7523ef24f5e56c5500673c892f3691b9227f5071,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jwpe.2026.109805,main,9d7193e27169d3f9ea16f8e2261b0073fff0ff20a588b77eaced009b628e0d9d,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2026.109805,si,434c6fdd478fad694976d0a44ebfe93cbdcdd751dca0727c3450d6e43125181d,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.jwpe.2026.110918,main,756e8c2d0205920cd05e5de2b98dfd8478d49c44f73e6e5090e7dfa04357519e,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jwpe.2026.110918,si,8cdf36c8be53056273b0a907beb7d2b2f2c31a0ebf0c25b423a119a8fabbf2a7,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.jwpe.2026.110991,main,9f9f5bd51cecf82920be74bd83fd9d34502fc344594f201dc2431a8bc5956cc7,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.jwpe.2026.110991,si,dc0c449185271a61ddac3c25cbf1fd219a062141ba40543f898c2d783b5d2fa5,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.materresbull.2026.114379,main,5be918389550b9ddc77fe9d7a9ce138d3dec31e2a6ffc055955aed683678e4e9,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.materresbull.2026.114379,si,2412459fc282195e2fe072a68aa2d12e1a5cbfdb64534dee13bc23b46fdc3b36,docx,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.materresbull.2026.114379,si,bf01f3b4fa85cea6c29885628c295f3e086587bc53ab18bacea87c02a9ea5402,xlsx,MinerU 4.0.9,paper-reading/2,coding; environmental coding
+10.1016/j.mcat.2026.115889,main,248af8c72285ba4519ac3313ef1aef9dfd61503edf6ed1bb9e117acb4657481c,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.micromeso.2026.114148,main,feff73c00f4f47790228793826f0e54f51e4bc256ae8ce8c1d65326c78ee80d6,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.micromeso.2026.114148,si,7b17623cbfc5e3d146ba1adce64cd32a6eed75fddf028ec450c0652932dc8fca,docx,MinerU 4.0.9,paper-reading/4,field sample
+10.1016/j.molcata.2015.08.020,main,e02ff35fea9dfb44712ad9b7bff2c7e223585a6d63bed919acbc02943a0fef9c,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.molliq.2021.117479,main,e6ad8b0996a505c8f09b80e2805f1ff100817a88d19d6197d93234a3510bdb5d,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.molliq.2021.117479,si,2ea340bc457e9cb38646fbb1b831cf2279311dd8c90a6bfb421d43cbbf909596,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.molliq.2024.124763,main,a4123d263cc6ab54feeaa8a176ccfa82d5e3aad364288ac00fbb6389399e55b6,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.mssp.2021.105725,main,36635e51c756be3ca53ba4f96576c10ec3ea5e12bf19e900e10994720881437b,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.mssp.2021.105725,si,b399f0f85616117fcad723b1c36d4317eafdb0c771eeb985db4e969ee5bd4fc1,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.mssp.2024.109248,main,8c4ae64a78665b31d0e4990f724bb1dd7c4fdf8e1b9747cc1d38f98243ffd521,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.mssp.2024.109248,si,3d055b5bbe65c2dda9063edd8549ef115addc2aecfac05b57e6c045d51f9f206,docx,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.mtcomm.2022.103463,main,e663d37583288315d0dd299a3cd734aa476f166529a0a7c2e81a2fad68c4d919,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.mtcomm.2022.103463,si,c9439896889f9cf84c9f07b68b1eafe0210f974ca89a3121ceefb23fb4eec7d1,docx,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.mtnano.2026.100868,main,f59e428aaee22ae87b7eb8e5a597181026f5f0e1a1ca41a82a12c13f82ada3b0,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.patter.2023.100804,main,c433bceda841ca09fe2fd7ddf857fc0818fdf98553e62e54a37cc394c6f70c42,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.physb.2026.418435,main,f2979603b2339259b8e1a04660b37b09da13a42be225161f305c90907ac9a6a9,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.physb.2026.418435,si,cca3c7e4aacf12426e899d190ba662493ddd4312624d449d6f028ca2e4a65888,docx,MinerU 4.0.9,paper-reading/4,field sample
+10.1016/j.psep.2015.01.007,main,f4da937a6836d0e8c8968c5b1d2577693f20eb57e1549540da221b4894e4f6f0,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.psep.2016.12.006,main,b84aa20d0368555d4b1631be22fa3fbf627df5d39af84d4c61642b719a426e9c,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.psep.2018.03.038,main,ce0f71a595b263a304e39f46aa6a119bbc0d3aef746a928da986c3e6481565b7,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.psep.2019.04.026,main,4a051355f71d5a591e2cc7300a8f45dced7676d8fd72accf8883041bd7e81858,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.psep.2020.06.020,main,8084559000f1a83339a78670d4bdb95c587dd46588df85bc56ce3f3f7ea4e1e6,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.psep.2021.03.037,main,74cd7e7f3a792bd314659958b8d2e8b5796c3d3852f564e6349fd881852cacf0,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.psep.2022.01.031,main,487eb20192f91ee78c3755a5524607cb5a8058b52deae62d946191048607cef0,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.psep.2022.03.020,main,ee80d06d14eb51b47caff0ae090d136ba2e38052d105d27064289df04aced4de,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.psep.2022.10.080,main,b986cf9b883ec4ab2b9197c97878c5d17f0237d409037e98374931f86e984707,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.psep.2022.10.080,si,4be0282680c4e27d615a4de5b158f11f2df6ce8ede953cf100446a1f3fc617c2,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.psep.2022.11.030,main,4f37850ad64a7551f97668f18e2d7c4c1c37f1df62d51e6fc85421d53c30cc36,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.psep.2022.11.030,si,7a8620e99a0855cbad098c042bac497c71b11d2db506df831166a37952e683a9,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.psep.2023.10.013,main,0d174526c57795bc5ee2d607a89e637e0d5b8c01bdd853ff2a5c3b1fd91e35e1,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.psep.2024.07.081,main,b1a99172b345beaffdff1e438bbe4aa65d471ec15e0473d3f14cdfd67a96e1f1,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.psep.2024.07.081,si,563b4503f2288200682750b0e7da75638ba93c91a564c2cd288791ab4172c7b0,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.psep.2025.107059,main,0d0a3f6bd9ed5433f3fe8ba1de3df0d43108ff286c0888ab64f290418d16d293,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.psep.2025.107059,si,ed502de468de71c6970dce0a27e0d4ebf105a732cca485d714c1f0010b62fae0,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.psep.2025.108192,main,5c387c02fcdd8de22b5dadd7de311f1be171bc74adf877e03934a3742d0424f4,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.reactfunctpolym.2026.106929,main,ef6245e6cd231686271ac4d821fb0c26e0e88679ca740cb71a6a34054fe4adfc,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.reactfunctpolym.2026.106929,si,77c16dc62c25ed38addde315906c2f32c69ba12c49bec29b36cb21802f60056b,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.rineng.2026.109818,main,a1130a9c07221f9b363bfedb5001f588364049dafe892bd78e839c6c05a9849b,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.scitotenv.2023.166316,main,60dfc3da2e82732750135173924c951ed355a4d8f0ecb6ce9f503518cb5b7c7e,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1016/j.scitotenv.2023.166316,si,a4bf40883d1142ba2d197d3e255a79c43aa074876883d747e2c21895a04ea118,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1016/j.seppur.2016.08.021,main,b845b2a96ab524c8a0ea2a2999c6e178b9c7a2dd25d4838b3271203dc30ee032,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.seppur.2016.08.021,si,fa8a8346b501f7c77520c6ab5d35264e2d0b59cb413e237511a3f839343dcf7a,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.seppur.2017.09.016,main,f364e3e16ca84d75e603f5d80100b7ea3907863d225619f2ce0aca029b6c7829,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.seppur.2017.09.016,si,5cee80c37e0f10aefd3666d3596aa00cae7fb70ad44fed8a93edaa858d71b77a,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.seppur.2020.117492,main,3e08805a0c11515f9850785494d9fa7130eba2cefad1aef2e60bfbf62fd75f0e,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.seppur.2021.118865,main,7977a0066fc45fd3ec1bd46511104e8eaf6294a5c333bab986e493b0b1df361a,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2021.118865,si,3e4003f4ae44d99c6a3f2e395f74910d042ada1d00f5d82e3426fd397fac7357,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2022.121129,main,4456214a236d1cdf29e813899a5a32a254e88f3d3fafc9a7b40b6cb4a612e58b,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2022.121129,si,8021c92c5086bbeeaac6e2ef62f8caba83c345e85822c998b839623c429995c9,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2022.121761,main,7d4150fbb99c39b9ffffccf873bf95df2ae7b0c1a515ea46d860a0026174176b,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2022.121761,si,1682c38c57c6d68758581aa2287893e61e66f5ecd4c01d5f9ca3d1a100386c46,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2022.122020,main,10ba1e2fb33a17e4ef48ee2c1dc69fcccd8b1bb35ffc92f3d2097d124257714b,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.seppur.2022.122203,main,633ed050388e0a9dd066f44a39a1c5eba1866f3dbc65f69eda5bdb806502e86b,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.seppur.2023.123549,main,acca0b2ff7a18f7d32cce8ebdd558d6970ff039a1a9735f62b51a628d1c7b327,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.seppur.2024.127431,main,bb64a2bb487c96ab65d869b608c7092d7c20520e93999e985e59df3a523c1bc0,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2024.127431,si,47a39a9a89bf923a72c45230b28e53ef1719bacaf7dc98c2e1ba10d0f3374eac,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2024.128089,main,70c501275828f3022eb8f6a3a9126c1909235faed8fcfdced8c5c5153b20d101,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.seppur.2024.129811,main,1f0d600e33174023c1d9ee52a6516ff45b58f6d05d60796cf7d1b4024b7a07bb,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2024.129811,si,c1a8fb0cbceabd31561d13a763ef1be32b5add953ae5926b50b37337b209be47,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2025.132182,main,a1f4c6e85f60acd2fc865e5473e57ba7dbfb6fc77dc0cd2bd5319521ad15641f,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2025.132182,si,62486971d310c73f24e121a991fbe08232bfb5bb34f0100390c4afccff365aba,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2025.134283,main,b399fd2ceecbe446364906d09b2e6aa05117293c2a504ef13d6f35084daf0444,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.seppur.2025.134283,si,13298208dd8bc584d787380e82c3a94a930152e27cd56ce5657b903561ce1c8a,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.seppur.2025.134754,main,32a99f94de7c765f0777af25862e253d13d113d94c261b4dcf32e812ba86055f,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2025.134754,si,bcb33dfcb611f4a49133512fbfe2e7ff02c0e65ef3bb760a22ab44ea5b097c9e,doc,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2025.134815,main,cfe9f91ad86f2a671d4b08973c2924a0488235038373074a25735e42f288ac8e,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.seppur.2025.134815,si,f5aa02bfdc6615589b776cc2843948b20932421042a4fccaa599b87d4e3dfbd9,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.seppur.2025.135232,main,0dff473901dcbcd2853737d3382825d5a1cea91a1ff4d8463c069948c48f9328,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.seppur.2025.135232,si,a0db4741803a792747433f9f1de4564c223dcd18dc89c79882d494a393fc3f17,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.seppur.2025.135277,main,707f96f5b9c5b411a247087b7227eacf0e1a482ffb99324ae6425008ccba5ce1,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.seppur.2025.135277,si,53795e1434d9168885cd613bef067cb04f339b928a111cf049780f55f36cf30a,docx,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.seppur.2026.138651,main,fb7102539ebc48716f46bd43c9e4f3b6349333cc512baa17a9475d698c3c7ad9,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2026.138651,si,de83698a525c52080558b75e9b3d71f758d82b8fb79331333e701dd2f9881f6c,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2026.138858,main,89ac7ecb04eeebb3982aa3b48a76d3d03c5085bdd9ffc7e44b4af567f9b70089,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2026.138858,si,0175841a1ece3db25e2b65fbc0e0a58eb549b1d7764eee72030aa5afac4f29b3,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2026.139372,main,7e2a4594c475193e7cd0787bcab6349b86db7aa8e10d86a727b2908e6664e900,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2026.139372,si,ffc45c4a65e46a7838dafcabd951b8c1f3b49c0f7345475c37ae9ee09c300aca,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.seppur.2026.139783,main,090fec4cf305d049aa2fbf09ce07d3578086787b34530b409af793817d6ddbfb,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.seppur.2026.139783,si,1159465ad13da12cee5b5f8d0b0f2be1a880a029bf96e1bb49647b7c42bcc495,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.seppur.2026.139940,main,cfa856052be5166afd0be11a83fbc003293eb74f03572f193ea5912e82ad6317,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.seppur.2026.139940,si,83f2debf8b89c62096d87de5ef2c0c5c4a6118df57d58b47d82afaf805fac1c8,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.seppur.2026.140289,main,4fe94ae1081f2037b3c66d01ed0ea8a5041b9cd5e152a4575d18cfe2ca7b6d06,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.seppur.2026.140289,si,c861612a49abdc5208f3031e6a38d3e43246783779662a767a0a77af2043a834,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.surfin.2020.100660,main,d6cc369e13699dfdc7881628a961881f8463cb6601f7217a241b00ba1080831c,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.surfin.2026.109003,main,4ff4274788d3ca2cb179c3bb1ba04f6ae056017b0be52664d84300cc7edfb22c,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.surfin.2026.109003,si,e1fd322b4b3f6f88c977aa78c261fb42c8a7e51646253a119e49e9f61c7992f0,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.ultsonch.2016.09.017,main,d40dc1a5b025abee738a9bbccd86478280fcbc692a493780ed41d5088474cb79,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.ultsonch.2023.106740,main,d24208d7185541dbfeed4c9871aa6a947e2899cc8d542f54bde03b619672419e,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.ultsonch.2023.106740,si,21c3b9aa8e941617f8351359a0e1075902a455ada6612fa77e53c6cd443a2879,docx,MinerU 4.0.9,paper-reading/5,coding
+10.1016/j.watres.2014.10.006,main,f8f3f58c7d565f673390e254940f56b582d9f6d82100d06c0598c2dd9e157399,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1016/j.watres.2015.03.023,main,85951d83a035e7d710005274cf8130ae62e4b3e9d2644de1729ec74431952b9c,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.watres.2015.05.020,main,47b0b0f97d2de30626b44a16237175e069d34be89bd3ac926359f813e0488f08,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.watres.2015.06.019,main,9747c210564a46438da92c6e712f4b0df1f561d4388b08695ad4a027218eb1d0,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1016/j.watres.2015.09.023,main,ae2a2e4f9646faf5b60979cd22ad8c603a46b052c65e1e3143582108d3ef4316,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1016/j.watres.2017.10.036,main,1c1c667e4800fea66f71ac6e168741539819aed6023764371a09ff18b4a2d3ca,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1016/j.watres.2020.115725,main,dbc4095072a9068e9cc12069b16404a0263a8a2ebbdc36f39a02a6f788afadfc,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.watres.2022.118730,main,c71b0d7e72940ef76dd4ab2a81ae8a56039d82f6fe8ddd0e3ab5a32639b57183,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.watres.2022.118789,main,53cf662d3df45b17f9486a06dc4c5e12e6045b121b460368eebc8d108625d00f,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.watres.2022.118789,si,7c7475debef12fc313d984a924bbd300bf8f5e82135500d505adb4f7ef517f49,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.watres.2023.120507,main,b1f9827a8e5f7e8af0ccb84e66d09430d852511324bb7ab490df676e5e69e1f1,pdf,MinerU 4.0.9,paper-reading/2,pilot
+10.1016/j.watres.2024.121148,main,15557f3025dbd0989145cd60c1b021f1483b7ed356f2a36f367898ec4847499c,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1016/j.watres.2024.121564,main,58ebeaed4b0bdcf1f1f8712e3c0f8ee9d6d91b0b00dbbd6a10307b0895a0b6e1,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.watres.2024.121564,si,ccac91b21699fc7da014a39286f1cffdb4c617be808d01b0f53a0845f5e8907a,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.watres.2024.122067,main,a5728c192e65fd3ec3bd850488ee5d86d825a8fc2ac5557d9997b261ae533b34,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.watres.2024.122067,si,cb61d66a6d1925ca2cb6e17b65557e8ffa6d6dc3738c56061c00e97127aac815,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.watres.2025.123572,main,a54a6ec4b8f077ad9f69d7ee6a160db93742cbfab5b3455c221bf97755b124ff,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.watres.2025.123572,si,bbf5feacefc78e84efd46bc9184b3c8ad3d8f6a460bb532f82b0f7f98700483b,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.watres.2025.123572,si,f66eea7a62450a361dc1e60f0d793c3c04f19c85b183a994845cda5b461fe818,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1016/j.watres.2025.124616,main,54f246051a68bdc9ce6db4fcda1e865d7e9e39964b70d97316f89b8b8ae70414,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.watres.2025.124616,si,1929a5c6814d7c8360546c7733900f62bc81ebaa98de07131fbbddddfe95793b,docx,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.watres.2026.125499,main,324382026a80f44e63e5c80a69ef5acd80425e2f6db5cc596020fa8a7e46c5df,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.watres.2026.125499,si,c3fb01cbe166a37ba5e65e560c252a9a35faad445649ea277fc6cbaa0f592225,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.watres.2026.125801,main,7188048341cfc067c819c4ee5e19a1300c4002d54163b0a1b0a5113561cdca3b,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.watres.2026.125801,si,9f004d86a66901d6aaa66c4495719a7b06eda7a372961f4bd111f3d2aaf0ab91,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.watres.2026.125801,si,c89cfe5a743b325dc4e15080e9f996ad2a10198cdc3f760dc6788b6fb60c6eb4,xlsx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.watres.2026.125990,main,09a3f8ed04d149784e8c8e34fc2429652f9a631a42175727fe3a52092936c46c,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.watres.2026.125990,si,3a2ebd026c0a0ef0019c962dca9f2efd8476fdc37ba926ba51ad6d2963f9d4ce,docx,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.watres.2026.126247,main,71922354db35e3428835e5c8a0179fb4cc2890b6e10a8b60cd28d96119dc2c93,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1016/j.watres.2026.126247,si,fd98dba3792474ba84b62da5c87a3978c2fafc342ce3fb347e9b82fd825038a8,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1016/j.watres.2026.126813,main,04842a1972599fd7eba542919aa1ae49e47666eb49b36bd5cc53f8b069bbbe6d,pdf,MinerU 4.0.9,paper-reading/2,coding
+10.1016/j.watres.2026.126813,si,3520ad5a2df0b2854ee3c13fc60d5b07dccd29bffc1984db97193af921365ce0,docx,MinerU 4.0.9,paper-reading/2,coding
+10.1016/j.watres.2026.127073,main,c424a351d69482d4fda51b3643653874fe2572b7374fc6cb47ad99c6660c6892,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.watres.2026.127073,si,157db7b4fdb891ff4edd14acf523d5a903c00e18f37f66fc2d11ae8e03683d97,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1016/j.watres.2026.127073,si,a230162df656b1a1ecd384e8a3cf3bbeda162d93edf57daed2be934b91837d72,xlsx,MinerU 4.0.9,paper-reading/2,field sample
+10.1016/j.watres.2026.127086,main,36d807d0e1dfe42b026b5a0e716166aa986e5ff040d195a5f3ca83e8c223c6c4,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.watres.2026.127086,si,739e3798124ca9ee5462f4bc5627b3023b5a1bed30cc2c1dd5270ff669238b34,docx,MinerU 4.0.9,paper-reading/5,coding
+10.1016/j.watres.2026.127116,main,c2d0849cd28223d40ceb960d3001d360797f569698d7269c2d08e8101587172d,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1016/j.watres.2026.127124,main,1232bc29c69336e921b7d98ce2ccfb36a3d3bf67784bf0a5afe846082131e4fa,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1016/j.watres.2026.127124,si,fbf6750711f732180441f1b2663f4e6a1bc72720d0618882fd60499313ecd79a,docx,MinerU 4.0.9,paper-reading/5,cited source
+10.1016/j.watres.2026.127126,main,4a9a9915ef9bda098a98131bb46e75ae24c6ac891a8746fcd124af94adbc2b59,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.watres.2026.127126,si,e8e3dd25b8f47228db9d0c9819242c4f132a7a2326e59a60d0653347a45d8edb,docx,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1016/j.wri.2023.100228,main,f199b52532dbafe14c109134e3aee66b58d7bd91aef6ad66d6e57444a73c097e,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1016/j.wri.2024.100276,main,aaf43360e42e5e5fd9c7d0022d6c915085f66d21d532dcf54cca73e85aba5fbb,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1017/rsm.2026.10080,main,e68c735313367f4f47a58dfffba0807f0b263f66a9e6e53a0dc3210e2b986f6c,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1017/rsm.2026.10080,si,6a667552909c0c13c24d894b249148661fc32c2f578f10f6cfbc1e8fd656c8cb,docx,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.0c05836,main,11ff797aefa6585a950c12d7f68445d0382bd65e09c542d37bd6fb7e547a5a51,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1021/acs.est.0c05836,si,6354b735e9a1c6cd63535bc52f2e7af30c76c4a08608810e1bec31b5ebb5e3cd,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1021/acs.est.2c08771,main,0c588309edaab933a61491e8f0dde03c2aeae05b9b889e2224a04c1efa3a4357,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1021/acs.est.2c08771,si,c8a56c1be0c415c1b1a046201f9248c2a1415187112f6429e49ce3f5e49e2868,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1021/acs.est.2c09034,main,54cc7a6eb4abf24f358aed856ce546a932eb5bd5b6b4efec6f14ef33d1648631,pdf,MinerU 4.0.9,paper-reading/5,coding
+10.1021/acs.est.2c09034,si,c6ebc72123523a2d8434bd6d33e1df1d4607988294ced48f92f97f20ed7fb246,pdf,MinerU 4.0.9,paper-reading/2,coding
+10.1021/acs.est.2c09338,main,484f921096156dd5ca35d17556bacd657f097a163f205896e276faf3d2284605,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.2c09338,si,2bc0ecf69101819b73b6653728fe518117c1ba28e37d066960a6b9bbfd2cc93a,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.3c00026,main,c445f9c8fa50a18b3fcc1ab908dbe308ba5050c3c10b8ff2c21a957d7718b3f4,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.3c04086,main,84c4d0749a461e89faf90cb4bfc15ea664a98bb9dbc277b195da1881303845f4,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1021/acs.est.3c04086,si,f34e4cc3e558b58d273566c5594d7937ad0d39ba17a800ff1ba1f03df4278927,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1021/acs.est.3c05153,main,47b0cfce3155fce85b2042d5ff193030e6b7e10c6646393403100ccc65818dbd,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1021/acs.est.4c04714,main,cdd01c65e8a4baa93e40b5df3cfb93ddb71c170c18a3f45ea7cec7e1bb7046ea,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1021/acs.est.4c04714,si,6a5c4af979445732cd7aa7df9fe47a5bd7c43a605d95bfd1adf8e839b4f3c8a5,pdf,MinerU 4.0.9,paper-reading/2,field sample
+10.1021/acs.est.4c08840,main,6692b80f6bd8dfd0285e96f5dc733615b778b25cfe90e69e21fafdfe1d2f78c1,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1021/acs.est.4c08840,si,30e373d74cbcd1b68a0f2664edd25e62e036ea1f217606f53859bd4e674d636e,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1021/acs.est.4c09611,main,7d28f200eb91d1dd8c41b43189d45e2398142a0e4660ea82220cca313fe49302,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.5c03277,main,ee035aee2ea3518156e8ef010d45b6a3eb40964b493d4e2582859657957c64a7,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1021/acs.est.5c03277,si,415644d5377f2ef81e7446c218a66939ad1661b7fa5402d95db21e07aa2a4baf,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1021/acs.est.5c06790,main,136ab8f610c7dfda1bb152ef2fc1c4b30e44d04186e17e1546f9ede19557789d,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1021/acs.est.5c07324,main,f55420bd353ff4849ae8c72853c84ded25c3ab7c0e498443948bd7cbe216e39b,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1021/acs.est.5c07324,si,191dd5d6be17495631ef497d8155f817580ba2a2505c265be6ad9b1fad8797b9,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1021/acs.est.5c07324,si,884d3bcc8c4b6feec8b5ac1e865272b64cbf22692b66217a6864535b37c72f85,xlsx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1021/acs.est.5c18722,main,242faae68cb7deb87e2c3e771a9763bd8e0a62ab570149b502f583a74aeeedcc,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1021/acs.est.6c00875,main,7bfe24a6d399403d517a16f604fa768e53468e5d6b4a8b6c551b957c028f4eda,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1021/acs.est.6c00875,si,8fbfabe9bc0dfaacaf21b832065118d48c90087fe64955dcf810ad6f3ebc5607,xlsx,MinerU 4.0.9,paper-reading/2,field sample
+10.1021/acs.est.6c00875,si,aebf1d9de3981c068b80bb99bf22be20e769d49b68cd39f5f7b6a0d93befb414,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1021/acs.est.6c00957,main,59361d9d20da951e7742cae2f17fda9160ed14f0cd468acdb0b7792fd40e9e80,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1021/acs.est.6c03992,main,11188b5e281ffa0caea78815ac38621dd3d7e06ddbfd130e2929b2bc50a681fe,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1021/acs.est.6c04918,main,594d0d7815e5f3549e4a01225e150054503dc773f5476b4bb4938d36bffe22ed,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1021/acs.est.6c04918,si,570d7963f5814c464093684d6b59babad3add6fd6376976ae9c3de42b11660f5,docx,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1021/acs.est.6c07546,main,def7b692b9139069b9e8f165fce5a0156003e3382fba58e2748f4f740c4c9c49,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1021/acs.est.6c07546,si,2703fad8b728283f024afcfa0d4fd024f92f3f70354ea4c6c46e171d46e2a5a0,pdf,MinerU 4.0.9,paper-reading/5,coding
+10.1021/acs.est.6c09278,main,1a90349b280fa03cc7cc419c1f1a8d20a53f7e6988c9b6295f7367f26080b358,pdf,MinerU 4.0.9,paper-reading/2,coding
+10.1021/acs.est.6c09347,main,4f3c6b233b111fd2e814111b3e2c04eaafc2953eb7c21ad89225f96f741b8d5b,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.6c09347,si,0598a6b259b10aaf2881ce3b4ee231ae8242a6e23de29243a4b4b237d88122a2,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.6c09347,si,210e7397e3ef6e9a023c0bf90ac4d1d55318dcc7b9f7821d79291f14a9d39d0e,xlsx,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.6c09347,si,4b398b93d80e5209ea38ec360e3497826411289d29e7b573e5e4914cd7707d75,xlsx,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.6c09347,si,a42a467e960848149aad4ee848cf26391a10d5ee90b37f79c556ebcc7a5a7a55,xlsx,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.6c09347,si,b64993f77dabe68d436b1575dc4533c5386182f0973db3e90eca908cc312009c,xlsx,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.6c09347,si,fab05b08c596da2ff49b85bf309d17a821d4806dda2d9915294c9b550292a4b1,xlsx,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.6c09725,main,9568750da2fa26030f40dfda24ecd98233c2a3e99ff40335e4f47db69617946f,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1021/acs.est.6c09725,si,8fce7ded032bd13caffdedb97225d47ba15a80c79537886eac0641755571c0e7,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1021/acs.est.8b00586,main,d0d2037c318072c58033a0f2141a8043ac4bbb667210ddcc2a4dbdc34d628798,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.8b05041,main,ba21f41dd33a12b625f001eea447c10d070df8ff19c3c50f47c9f508aceef10d,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.est.9b00570,main,dd69b11848d06f421bc6ae437540fa739018daab9c7f2915c54758e7adbb4155,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1021/acs.est.9b07082,main,826a8d987b46bf7d123f5d46c806b27b719087949e4c7de34cc4b157b8b6252d,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acs.iecr.3c01743,main,f1437eae4638294651bbd0560ccf1fd40ede1f57175572c92a57b6fc2e1b100b,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1021/acs.iecr.3c01743,si,3e07c1a2c05872a79310bc714d63c36647fe567ef53b01ae08cc23f9fbe61bc3,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1021/acs.iecr.3c03847,main,11fb500c31e280480a489fcd7c02bfb1256e0fb7a2402e408a713f42c3adc0f0,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1021/acs.iecr.3c03847,si,7a2d3bb5e08b07b3c80eba74ac2747264a6fffde3641cb52b8abc1842dde8750,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1021/acs.langmuir.6c01840,main,7bf800413491a5777959aae15240c8a45e3017800b38a4fd56e83903d12c4a27,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1021/acs.langmuir.6c01840,si,cb663e25c1aacf6f0c4155850e08812ce83c9ef3eeccd6e6d31700c3f80032c7,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1021/acsapm.5c01234,main,14d0cdd80ad633a4afbd873c6b7b2af23224b0dd49d48a500a39e53837a41c6c,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1021/acsapm.5c01234,si,f89e9f88ddbc0a94c509dcb2a31c0b264178f1a62c7852d6692a37b296bfe7c5,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1021/acsestengg.4c00093,main,28c30a5127dd04634ba12f02519e27f90d5f932e96ba3397c1ad6bd2fb577797,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1021/acsestengg.4c00093,si,00b3ecb6d947bb4f9f7c5bf0ee436422808da389960dd2843b3598c2b75776b5,pdf,MinerU 4.0.9,paper-reading/2,field sample
+10.1021/acsestengg.6c00705,main,f8785c530258dd498130a5aa4329f113dc868c7bbbb2945f3bde6ef14f01566d,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1021/acsestengg.6c00705,si,7215192da080bbc2dad11380441d18ad03826189d93ecee280d4cb5a1c8983be,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1021/acsestwater.0c00192,main,368f7ab1746ddc1d635c6b470642159d0873ba1b5097930c67d16fb073f394a2,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1021/acsestwater.0c00192,si,f6c4f2b7b38da84a2ecc26b977f457acb81b3f70e02437433d421f9e3f5db072,pdf,MinerU 4.0.9,paper-reading/5,coding
+10.1021/acsestwater.6c00078,main,54f9ad249c6f520b00a6d6ded66be7e12ee4bf04006f999c6d4feea43c69acdf,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1021/acsomega.6c00300,main,1b3255105958d87c0d1b85ed266a04ebbdf4e80f8c72caf7864277cb7855ea78,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1021/acsomega.6c00300,si,4461ea64ec473c8cf8461d310640306829ff1e8ed8c72766d5fa119b36a21d83,pdf,MinerU 4.0.9,paper-reading/2,field sample
+10.1021/acsomega.6c05983,main,97bea1d3adfd8af707271c5fffe2e978acac0a2b4a2248a00ff291713bbd94d8,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1021/acsomega.6c05983,si,047f97a350f0cbd17b5bf4f534f7319c50dbc75709933ded1833f149e3151b67,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1021/es1030799,main,8c35c4ed649c701651f9bc22835485eeb38b05d97a4960e9cf3df548f776d4e1,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1021/es7023302,main,fe832fe78b9facea8c2c75e12cf144a1f1b8854fa4da6aa5aa7d1dd013262fca,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1021/es8025424,main,97a8ba1fca4629d4be7ad86b6b0b7b81c1ccef3a8ad48da2173f29230e0d2ab9,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1038/s41467-024-45914-8,main,e825b4c9983095e599a4830f2474d9008dffb84ffbe0ea2f7eef9fc0e2e7e797,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1038/s41467-025-65500-w,main,3515194e7497df5560100953d956be0d264e1cac005ec227d5b432a48d496175,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1038/s41467-025-65500-w,si,6343f553c038622c2456de5f635c932a88ab51887205c4ea008ca21e261e7911,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1038/s41467-025-65500-w,si,b44e71516b17259b77e10498508282ff215de099766d38c920b12f09a7b7dc00,pdf,MinerU 4.0.9,paper-reading/2,coding; environmental coding
+10.1038/s41467-026-70907-0,main,03b00653cc1263da90c6014ecd674e05011f8d66bedd779c067f0e2014b57807,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1038/s41467-026-70907-0,si,237a34b2812141429134f9ee7f5d3ac54e219a293331b93faa5870c9a434a36f,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1038/s41467-026-70907-0,si,2aeedf2671c18bcfcb915c7f142010bbe1e3660aef72c1cc334e7700c2e74e63,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1038/s41467-026-70907-0,si,683f3f6379ef54034db7e22fad5853db22bdd150903302cf18b723971ca92bf3,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1038/s41467-026-70907-0,si,c903dce9a36ea9c28c37bf093753ac90fca7e5e100cefb46910b8dbdcde63f53,xlsx,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1038/s41467-026-70907-0,si,ce0d648d7b2ec3ea79ef62afc4843505ffcf8c39107dfe3089b4049bb202439f,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison; field sample
+10.1038/s41545-025-00530-x,main,ca7796d71263eb925ec0ee706e0d38b3bd1fcefb82eedd39ef7a6fd910008c73,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1038/s41545-025-00530-x,si,3d5069580f63060c32ebdd9328118e1d52db9b2674b148c29b96ad21b229d5af,docx,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1038/s41545-026-00610-6,main,08fa150d1467c8289c827a0dcf691be9be07b81f73216474152631d15f3851aa,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1038/s41565-018-0216-x,main,d14a93b0ceea8f52a780d54719e28390c16881a8789f31e033284ad97ea0c35b,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1038/s41597-023-02511-6,main,775e23447d8f8cdf8a9bd0a4ecc3683cb78a9dd19557e6ae100ddca7c58e92ac,pdf,MinerU 4.0.9,paper-reading/2,coding
+10.1038/s41598-024-84568-w,main,6644e7084bf4ee98a45930906d6a429e5887ff5ac37996d86487b256d195c13f,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1038/s41598-024-84568-w,si,69107287a102ed667b6ca2614d45c6bdd97f439ede66e41cfd42c001140901eb,docx,MinerU 4.0.9,paper-reading/5,field sample
+10.1038/s41598-026-37528-5,main,3fa34f9d62dbd5b0e8ca33a0753e37b9a9eae0ca59789c188c91576c847b825a,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1038/s41598-026-37528-5,si,54a2cb2cca3ca75366b6d979ec128945c0fe323a15a897f60a8a78c39325b50e,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1038/s41598-026-51108-7,main,9dd3b9405421a4dc42fbde3f2f883d1557c348be14f8b0cd6382ad17ebe28f78,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1038/s41598-026-51108-7,si,f9166a7f92bd7df86c822d423bf5a247a7d19ffc7d9b92827cb11d9a0432a152,docx,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1038/s44221-026-00634-9,main,ab1896e0f12c25cf261068319ae32f912d5a24006bf6dcfc717e08357bec944a,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1038/s44221-026-00634-9,si,4efb7b4b56d3635386801154f493a9a9ff9d7d25242f4e387da95584e4f76bd2,xlsx,MinerU 4.0.9,paper-reading/2,coding; environmental coding
+10.1038/s44221-026-00634-9,si,cc955a7f50648f87dca8fc88b77092722d4936e2f4d855280fab5ba6b7f1aa01,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1038/s44221-026-00634-9,si,d4775c8cb1086d6939a6590e74e17050ac3cc21628aed24714971df3a53700df,pdf,MinerU 4.0.9,paper-reading/2,coding; environmental coding
+10.1038/s44221-026-00714-w,main,72fe4fe8151afa4d36eec58380fa63918ba2328735add072f53aed597e1e3993,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1039/c5ew00120j,main,fcfc094534c83c5a3b3774fc04d0b6ed071fb3dd096a0a2d83b77d5493b434df,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1039/c5ew00120j,si,4306207ad8f616b2eadeb6fc0ec58fc6646efc2375ed4b66996fe0e72ebdcc38,pdf,MinerU 4.0.9,paper-reading/2,field sample
+10.1039/c9ra10349j,main,602ee81257f7e4afaf76a5a2bbf05c9825cf9e2e2786766b6b2038955a791f44,pdf,MinerU 4.0.9,paper-reading/2,field sample
+10.1039/d0ew01042a,main,2889803c8676849f088fa2fccfc9177c62c71c3b21476b6bb1bfae22167a493c,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.1039/d2ew00747a,main,37bce0aa141d6bdf993903f122f9d84db2a242e973255f2bace55985a41e3d86,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1039/d2ew00747a,si,975c3758210411dc5843dd7b5a853c8914b61ecba88262eb5d84c60e5ed894eb,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1039/d4ew00137k,main,119a4471586f682429728aaddb37e2509b51f96be796e5a809f684dfaed34e68,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1039/d4ew00137k,si,e42a23cb00f9c99fd0ceff7cae14207c5aeace20c304874bdb333b6443190689,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1039/d5cc03155a,main,0870522aab34d02cd49db5f6ffcc13b92a72a934eba642600b7d4762fac85764,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1039/d5dd00446b,main,2d09bb9a5d3ed24ec8f8b7766f5f1b2c4414e322d19739dd3bedcfef79bf68b2,pdf,MinerU 4.0.9,paper-reading/2,coding
+10.1039/d5dd00521c,main,7db50bc3899fbcc6589b2e3a4f375d278f3c193ff94e7552ec1a5e2849764280,pdf,MinerU 4.0.9,paper-reading/2,coding
+10.1039/d5ew00689a,main,158c6f69ffc047542c40097a9b53e759eb9976ddc53a8670d0ad4142237cabaa,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1039/d5na00143a,main,ff29f7fb23eb7c68f11a1ce08c06e8de5d4c3aa5bcc58b7a0f2a3be0299a73e9,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1039/d5na00827a,main,90d90abcbb2c24c607808cc4577a6187bce95fafd7f65da0a79c21bd1426c93e,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1039/d5ra04088d,main,8efd9c6eeb553bae9190503a47ba0e44ff357bbb82ae9321b8704e232d0b198c,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1039/d6ra01551d,main,8766bd671984e0fec1007e64e4663249e335b2cc08e67a2a9e8a65fea489a011,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1039/d6ra05504d,main,b9e8b0a3979f5e4527de219e1d5d731962407f42729572a14a7771e9eb590945,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1039/d6ra05504d,si,7ed06708ca51c2f118b1fffd037f5f303d774755fc9b8c58b65f39078e2fc305,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1039/d6ra06722k,main,8ade89c623b42f1fd5cf5735bbde0f322143177f34a48b7ab963eeb041460531,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1080/00986445.2018.1557152,main,9056c514c886e70450b9be5e3b934d9269a3cbdcd822bebb21351c080d45a3b9,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1080/01496395.2018.1463264,main,7b4e5006db57ed3644a9ecfd0372d1a8a6f82ae2dbf1581ba935205a20fe3502,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1080/01614940.2022.2082650,main,8ac387ec02302620457a49899c2dd77ff5787fc245c90600a22d4664828405bd,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1080/03067319.2019.1704748,main,75833097ce0fa81f5637d8603ad205de415ada63e2542726cffeeb5e154dedc2,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1080/03067319.2019.1704748,si,9cd0ae2607e22e33f81eaa22e50910206c5c6f251432f7a7a7947b7cf5592d3a,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1080/03067319.2020.1791328,main,5a9f28466687c8fec2addae8ce0a254349b6e9d0b42d62fe55a46671cf982b7d,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1080/03067319.2021.1887859,main,87552a8a503a3c16dd17f4374fbd556cda9a4e3830d2d74ee46739f77a07abcf,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1080/03067319.2021.1887859,si,75b113cf320a2c96ccd37c1cdcc9dfb9d4cd863ef3f302cb606e2e8c9602f60d,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1080/03067319.2022.2130060,main,36ca7c740d4a3c81bacd3f433b54d6d6bfcdacf4283144cf65097f6513806ad7,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1080/03067319.2023.2217645,main,5c8a5dbf0f991d2d9f29d144d93faf37451106b157c63fd1979e937f2e0b21fd,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1080/09593330.2024.2310525,main,d7978ef692c47d2b997067022001701197381900f44e044d459f732dfe76ed34,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1080/09593330.2024.2310525,si,5fec9b0ee92b3ed70554b0a9c66ca948c7029ac8e84a11fd7ae8e049da44b1ac,docx,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1080/10934529.2016.1170438,main,2c85b9cee7580234e77a289f8ba0fd9e5ae2da1d44515976b327961759d482a2,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1080/17597269.2025.2479925,main,d0df3344495a94764b4c42ad52556435c5bf7d9e9d8bde0e5842ff679a9f20f2,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1080/19443994.2014.928237,main,67bace3083e0bae7ea52dc3146164a13de4ecf4c67235f6d15f39b0d67f4c746,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1080/19443994.2014.937761,main,681de63339784731055af8eabc8d3d6f236f5bc15e007a858b6ad533c05f929b,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1109/trustcom66490.2025.00384,main,1f43d80e5e93e01aa6f3f1eb6a9e5e4c20e4fb62a8c388d184454f35ca97187b,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1126/sciadv.adk3452,main,09426fd21243009b109bc78e54259199528bf0e4e654d3f909b4cbaa91d40930,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1126/science.aeg6779,main,dde035d637aa0aa530197932b24ee836752484804b3d295fd274972544f2cb93,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1145/3711896.3737384,main,71e02bd761319c2fef24966bce9b735abb179f50a3eca63d05e29cbc18fc1084,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1155/2024/6769271,main,38cce91029adaf5a380f1c98a1cd5ecb501f6a9e2511b9911acba04cd5981108,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1155/jece/3213686,main,c4bbdd13b3a2f71875390d252bb06cf45e376a3b2016dfbbefb2c2c692bda21f,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1177/0142331213485614,main,60a70ac85f48333fab1458a7d0830898ae601806a8b66277f44d21e0b9413fbb,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.1186/s13321-026-01222-5,main,ba477e54de32607830884a58dc85d60099665dd6f4a549b283a41fc4165ee84f,pdf,MinerU 4.0.9,paper-reading/2,coding
+10.12913/22998624/215395,main,6487eb66b4a1f6b6ff91efb349225607dd978c70efcccb03cec069d0c2d537c5,pdf,MinerU 4.0.9,paper-reading/5,coding; endpoint comparison; environmental coding
+10.1351/pac200173040627,main,2d855897e97bcb934d40f37f47da5c98941dbddbdb926498eeb6ca12b873c88a,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.1371/journal.pone.0353155,main,83d744093b25aaa2b8a89ec8158c70330f50f04f2dc2451b2023be2751487e21,pdf,MinerU 4.0.9,paper-reading/2,coding
+10.1515/cppm-2021-0065,main,96b117aa4df08b5d6993ea8b71002cb93b5cd086bc44955eaf8a2bc13777ce15,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1515/cppm-2022-0070,main,a734dba041743f8b0daa9d52f52b1ff64867e84a1e01a17bee1c1a2b0a285d7a,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.1515/cppm-2022-0070,si,13c172cf0cf7f72c627ba670bb218b612f7c9ffb6c89917a00f6f3442d3b5a32,docx,MinerU 4.0.9,paper-reading/2,field sample
+10.1515/cppm-2025-0233,main,674b04f1cd638e0a894799daa297bc900617b1ac37070fb80ef2b85d868a510e,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.1515/ijcre-2015-0220,main,2242fb8095f094b9aba18d9fe692e6dfebb7525ca102015ef978648b587d103d,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.1515/ijcre-2021-0170,main,7b7a2c4f6e4ad8f0f0a3c9d1eb6029e6df8302ee63cb12e8c6b7283cf63ddd3c,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.15244/pjoes/147023,main,f171364bb3752d8d8878f5f0bf2e2ce79ac7eef6e70a22519261eef05b829dc0,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.17344/acsi.2021.7146,main,7cc1b001f4b53edbd78bd9aca71940a44a7f6d19d1f8fe10f5dbaae15c08319d,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.2166/ws.2020.205,main,0858ab841ab709c122e6e0732182cbe1169612fb617cec3aa51c11ede7737acb,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.2166/wst.2013.731,main,d00aed57a4e92dc352e73a6be52d67bbbf27c9f78d57fded5737450636175e7b,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.2166/wst.2016.132,main,1e76f01e1ebf8b58df32f915ea9b2456e2ebb17f8f2e2f741957fef9ee6f123d,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.2166/wst.2017.201,main,e49d1b238cad6e7a09e2a165be9ca84201f23beedfbaa6a65f70413ab5ad15a6,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.2166/wst.2018.299,main,292b3021e1f32521959bc67db0d85f5b99b3bd7060cc3c52c42f43d95be7326e,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.2166/wst.2019.111,main,fb2ccd2b625097320092641db425d6b1ed12be2e938956e127e7f3528791bb08,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.2166/wst.2019.363,main,bd1b89a1adf84fdfa05bd5298ce1853ec7ec5508ea06901e36cb031a5d1228f9,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.2166/wst.2021.240,main,1dec9eeb36dd690986fbbd2c8ec2a1553264d084314f82eff24259b9a515910e,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.2175/106143014x14062131178277,main,7f48492acb0ce8fb2380cf9b76303f50c2361efdbe40b70fae29a53c6ec8218b,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.26434/chemrxiv.15001674/v2,main,55820c02a728e55b973f5632a454607d450ebe4f3587af8dd0fb3a79e92119e7,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.30955/gnj.06842,main,dc44ce1c38409c737431ef3d9addd7095d7d7fc8aab19a99fe21ab35469c7add,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.3103/s1063455x20030042,main,a66196d6f2cb796a9b260df16f366fb5714b0e9d6058618b4bfbd44ac14dbf8c,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.31436/iiumej.v24i2.2650,main,ec1f4cd364f674e1310497ea1febda5d82c5ebc3455728d32dd5f01f9fa53dbb,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.3390/app16031256,main,d960977039d3be7941632b6fda4bf5c2602af871377b2fe779febecdb9c59d55,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.3390/catal11091107,main,549c338b220b2532b1f6add08569addd85bb6485cc61fab01cc212cc6e29a237,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.3390/catal11091107,si,276d1549d301dd343032184a4a0aebdb2ceb14910fd1d774eb9364344a62cc2b,pdf,MinerU 4.0.9,paper-reading/2,field sample
+10.3390/catal11101206,main,51d70e2b5aa9d4c12fe54667359f88aadd6169f6e9cf4d0c70ea990667ed9d2f,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.3390/catal11101206,si,2d68aa1b79360143400c1d4c764e8f64017862f9d77651f8a7d3aebf1a7978f6,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.3390/catal15030282,main,eae1f6313ed8c5bb7d090bcd19526a1f5ff32b41b3e5b346c666f3a9e76600ac,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.3390/catal16070596,main,6f8ceeeed7935ea25d95aaf4705008dd68a22e7d138f111f00c7b5113c24d07a,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.3390/catal16090798,main,cebd2869162bc32f49c2fd0c10279a0b5012dc70a49860e4b415ceba8ea83360,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.3390/make7040152,main,0dd7f603270cc8227e530794e95f9ca426bc46c971358253d0dec80e78ea177a,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.3390/membranes12090849,main,224cc2e4f50168f9877b6e2ebaeca51f18e42fcdb489dec3fd665da494f2d711,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.3390/membranes12090849,si,d6e0587e950be6d8891587a203e05211af503adcd1d44825bd9711cf33c9dfe3,pdf,MinerU 4.0.9,paper-reading/2,coding; environmental coding
+10.3390/molecules28114536,main,6ac2dc5f2ec3db608ce2d83fdb4a11ddf37d0127428e53720c5fcdcc71f3b6c7,pdf,MinerU 4.0.9,paper-reading/5,cited source
+10.3390/molecules28135119,main,40a7ab7518e66a761a2180d4ffbd3895074190d67202110275bf3a3f0c3a7520,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.3390/reactions6020023,main,32ee679b24d56ff576a78f4d0212a56f71bd3d22127dcee9be810377a09a7db8,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.3390/reactions6020023,si,6edad71dc190076e84f4ed16a5a38a97705566fc7b3ff09001890a07057ebac0,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.3390/separations12090247,main,97ef0fdded5209b149ee1fc354196764ec0c753730c0c9e18d3d5cb0ad2b0813,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.3390/separations13090255,main,81f215365113704caea6926325ea585b6b40fb0569cf829a00a3a9ae2fa3a1e2,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.3390/su14116566,main,f721866d11f44b4e36d29e4b32b6e85b67f3ff1c851b84aa688fc07ca93fc9f5,pdf,MinerU 4.0.9,paper-reading/2,cited source
+10.3390/su141811261,main,cfbad78400443ff5eec3096afc3f2d2789d593728b5aa2ff86b455d7daa68216,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.3390/su15054413,main,0761871bcc09f9d1e685ee2b030236d12d2d4eca65234559cdd49401c08077ed,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.3390/su16020529,main,3a3c5c03596fc85fb0796af234ea55d0c7726a2c9203bf0acc9aae6e11488cf5,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.3390/su16020529,si,3fb9fc1508321293475e2079819d33c66fa2ca26a87a8ae5c797bc9cad3589ee,pdf,MinerU 4.0.9,paper-reading/2,field sample
+10.3390/su18031530,main,9a337f13b4bcb0f16a37c2eab362d497edf8459fd82168c93344d69a271f4770,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.3390/su18031530,si,3d134b6c3704dd054334d5d4801c63a28806ad0e183ffffede9b85c29ff9d9d3,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.3390/su18199966,main,ef42a9d668d5930697d18c6a5183fd66b46733624aa2736d738b56222b4295b3,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.3390/w10050595,main,878d669a620eef3823190668552a868a8efcd82a37a380e91dfaf74d86349c2f,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.3390/w13192754,main,fcc0bd3b08cab50c3538ee6c1a1f270c6a6cb776be0c38868e51731b35a6e845,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.3390/w16192863,main,30a22d041cf59bab95dd7eb933a9ed66233a2e0d9603d0d63bd18915bdd23d48,pdf,MinerU 4.0.9,paper-reading/5,uncertain records
+10.3390/w17091364,main,d8f137ec0e6faad7b30b3894609f7072afcbab3dad6bad263aa49f40cefb7032,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.3390/w18080945,main,e2b022f46559d47912e25992156f55124edf3f261ff58a59de07846a176460f1,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.3390/w18080945,si,065a4f9019a01e5201cc4c7443e26ed9b4eb53fd9efc9a0c96599c7fb77d7bb9,csv,MinerU 4.0.9,paper-reading/2,coding; environmental coding
+10.3390/w18080945,si,3b6dda8840ba2fc5cc97c8da59ac69c8dbe659a3dc08f5f55ebdc121125dbfad,csv,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.3390/w18080945,si,4ad1a2354d2b0bd10098e8394c0d1fcbf35a1d5f6cd8bd3a8539dbd1c6161d21,xlsx,MinerU 4.0.9,paper-reading/2,coding; environmental coding
+10.3390/w18080945,si,913c591ebc49de557dc0851f9729097901bc3414cd29126460a33b1f7d9c73ca,xlsx,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.3906/kim-1507-77,main,8787a8626ca16d05a16e03182881b12a44d6352507e55430ed9f709d59221719,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.4491/eer.2019.246,main,8c07dd7cdc037384803c224b081fb900dab28d4132892eeeeb274dae557a5d7c,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.5004/dwt.2017.21501,main,910492e01ff25d7d40124e1354613a7de6b9dd894267aec83897a5f46b113d1f,pdf,MinerU 4.0.9,paper-reading/5,coding; endpoint comparison; environmental coding
+10.5004/dwt.2018.21841,main,f409e34cdd9b0789cdc051087ffc3df7f32df0b8a979430952b4b7595434a18f,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.5004/dwt.2019.23783,main,702d4a2b7f1d2e4430df0691a84e7a7f13965c5ea4328ba4fcb03bb99a143584,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.5004/dwt.2019.23905,main,9d810bd65c1bbf08a1742d09cdcf09e2fe02c736ac12c941b25ebf7ae1ad55af,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.5004/dwt.2020.26384,main,0d6b0b9eb81bbfcf8aaa16bd9d5f25e774ef08fbd0d7260458667563f05e6f75,pdf,MinerU 4.0.9,paper-reading/5,field sample
+10.5004/dwt.2021.26797,main,267502cfa7396afdaa385e09a956b43bc165ba212763a8c5f235bec4877a38db,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.5004/dwt.2021.27340,main,c627ff69eec731a1dc10d43994fb5ff32578eb9140ae647a7dd6c9cfbef43cb2,pdf,MinerU 4.0.9,paper-reading/5,coding; environmental coding
+10.5004/dwt.2022.28972,main,137bf5c6641bde35d48da88519cdd9fc013b51c4f2171871e8bd8230aa314d67,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.5004/dwt.2022.29059,main,ebebcf4a6b3a5230cfab3373e21685f06674e61ff6183af6631bd6d3cd942354,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison
+10.66178/aie-0026-0019,main,c131851c4db8d58b88ee81bf06feabb7a5c2ea3efccd387c62f92230bed5fd6c,pdf,MinerU 4.0.9,paper-reading/2,cited source
+celex 32024l3019,main,a2a9b5321dcb3b4801eb6f0b95dca4da0a271ae76a82f46a689ffa61a447f35a,pdf,MinerU 4.0.9,paper-reading/2,cited source
+wos:000332437500003,main,e5ca98cf495ae97806fd3237d7b3810de0d3a402a5e4e9d473b8f543b7e976ce,pdf,MinerU 4.0.9,paper-reading/5,endpoint comparison

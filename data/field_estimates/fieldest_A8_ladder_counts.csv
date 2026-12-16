@@ -1,0 +1,11 @@
+rule,level_category,studies
+S,L1,21
+S,L2,24
+F,L1,26
+F,L2,26
+S,L1,26
+S,L2,26
+S,L1,63
+S,L2,29
+S,L2_next_undetermined,1
+S,L1,2

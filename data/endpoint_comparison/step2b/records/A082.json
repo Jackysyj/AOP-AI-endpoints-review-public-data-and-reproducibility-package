@@ -1,0 +1,803 @@
+{
+ "id": "A082",
+ "doi": "10.1016/j.jenvman.2024.121612",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "502d550b4894b95089ef5f6193f065ab67b19264d2ae9932232f1fb445040c31",
+   "slices_total": 14
+  },
+  {
+   "label": "si1",
+   "sha256": "55493e54a8bca1592ab437a02206e085a41a4ee1ee662c87e56ce2ed2c596504",
+   "slices_total": 2
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Fenton Taguchi L9 design runs, colour and COD, Table 2",
+   "varied": "pH (3.0, 3.5, 4.0), reaction time (10, 30, 60 min), H2O2/COD (0.5, 1.0, 1.5), H2O2/Fe2+ (1.5, 2.0, 2.5)",
+   "sampling_relation": "same_run_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "run 1",
+     "settings": "Taguchi L9 run 1 (Table 1, [p3.2]): pH 3.0, reaction time 10 min, H2O2/COD 0.5, H2O2/Fe2+ 1.5 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 92.85,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 86.08,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 2",
+     "settings": "Taguchi L9 run 2 (Table 1, [p3.2]): pH 3.0, reaction time 30 min, H2O2/COD 1.0, H2O2/Fe2+ 2.0 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 93.42,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 89.17,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 3",
+     "settings": "Taguchi L9 run 3 (Table 1, [p3.2]): pH 3.0, reaction time 60 min, H2O2/COD 1.5, H2O2/Fe2+ 2.5 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 97.89,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 91.44,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 4",
+     "settings": "Taguchi L9 run 4 (Table 1, [p3.2]): pH 3.5, reaction time 10 min, H2O2/COD 1.0, H2O2/Fe2+ 2.5 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 93.8,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 88.53,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 5",
+     "settings": "Taguchi L9 run 5 (Table 1, [p3.2]): pH 3.5, reaction time 30 min, H2O2/COD 1.5, H2O2/Fe2+ 1.5 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 95.53,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 91.16,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 6",
+     "settings": "Taguchi L9 run 6 (Table 1, [p3.2]): pH 3.5, reaction time 60 min, H2O2/COD 0.5, H2O2/Fe2+ 2.0 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 89.5,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 87.0,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 7",
+     "settings": "Taguchi L9 run 7 (Table 1, [p3.2]): pH 4.0, reaction time 10 min, H2O2/COD 1.5, H2O2/Fe2+ 2.0 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 91.1,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 89.42,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 8",
+     "settings": "Taguchi L9 run 8 (Table 1, [p3.2]): pH 4.0, reaction time 30 min, H2O2/COD 0.5, H2O2/Fe2+ 2.5 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 81.48,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 82.09,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 9",
+     "settings": "Taguchi L9 run 9 (Table 1, [p3.2]): pH 4.0, reaction time 60 min, H2O2/COD 1.0, H2O2/Fe2+ 1.5 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 86.02,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 89.53,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Fenton Taguchi L9 design runs, colour and TOC, Table 2",
+   "varied": "pH (3.0, 3.5, 4.0), reaction time (10, 30, 60 min), H2O2/COD (0.5, 1.0, 1.5), H2O2/Fe2+ (1.5, 2.0, 2.5)",
+   "sampling_relation": "same_run_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "run 1",
+     "settings": "Taguchi L9 run 1 (Table 1, [p3.2]): pH 3.0, reaction time 10 min, H2O2/COD 0.5, H2O2/Fe2+ 1.5 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 92.85,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 29.68,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 2",
+     "settings": "Taguchi L9 run 2 (Table 1, [p3.2]): pH 3.0, reaction time 30 min, H2O2/COD 1.0, H2O2/Fe2+ 2.0 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 93.42,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 35.19,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 3",
+     "settings": "Taguchi L9 run 3 (Table 1, [p3.2]): pH 3.0, reaction time 60 min, H2O2/COD 1.5, H2O2/Fe2+ 2.5 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 97.89,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 47.14,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 4",
+     "settings": "Taguchi L9 run 4 (Table 1, [p3.2]): pH 3.5, reaction time 10 min, H2O2/COD 1.0, H2O2/Fe2+ 2.5 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 93.8,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 34.42,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 5",
+     "settings": "Taguchi L9 run 5 (Table 1, [p3.2]): pH 3.5, reaction time 30 min, H2O2/COD 1.5, H2O2/Fe2+ 1.5 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 95.53,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 43.8,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 6",
+     "settings": "Taguchi L9 run 6 (Table 1, [p3.2]): pH 3.5, reaction time 60 min, H2O2/COD 0.5, H2O2/Fe2+ 2.0 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 89.5,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 34.87,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 7",
+     "settings": "Taguchi L9 run 7 (Table 1, [p3.2]): pH 4.0, reaction time 10 min, H2O2/COD 1.5, H2O2/Fe2+ 2.0 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 91.1,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 45.83,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 8",
+     "settings": "Taguchi L9 run 8 (Table 1, [p3.2]): pH 4.0, reaction time 30 min, H2O2/COD 0.5, H2O2/Fe2+ 2.5 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 81.48,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 26.73,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 9",
+     "settings": "Taguchi L9 run 9 (Table 1, [p3.2]): pH 4.0, reaction time 60 min, H2O2/COD 1.0, H2O2/Fe2+ 1.5 (ratios printed with unit 'mg L-1'); Fenton (FeSO4 + H2O2), lab scale, 500 mL batch reactor in a jar-test apparatus, 180 rpm, controlled light and temperature ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 86.02,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 47.14,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.7]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Solar photo-Fenton Taguchi L9 design runs, colour and COD, Table 3",
+   "varied": "pH (3.0, 3.5, 4.0), reaction time (10, 30, 60 min), H2O2/COD (0.5, 1.0, 1.5), H2O2/Fe2+ (1.5, 2.0, 2.5)",
+   "sampling_relation": "same_run_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "COD"
+   },
+   "conditions": [
+    {
+     "label": "run 1",
+     "settings": "Taguchi L9 run 1 (Table 1, [p3.2]): pH 3.0, reaction time 10 min, H2O2/COD 0.5, H2O2/Fe2+ 1.5 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 94.65,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 93.13,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 2",
+     "settings": "Taguchi L9 run 2 (Table 1, [p3.2]): pH 3.0, reaction time 30 min, H2O2/COD 1.0, H2O2/Fe2+ 2.0 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 96.13,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 92.42,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 3",
+     "settings": "Taguchi L9 run 3 (Table 1, [p3.2]): pH 3.0, reaction time 60 min, H2O2/COD 1.5, H2O2/Fe2+ 2.5 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 98.88,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 94.82,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 4",
+     "settings": "Taguchi L9 run 4 (Table 1, [p3.2]): pH 3.5, reaction time 10 min, H2O2/COD 1.0, H2O2/Fe2+ 2.5 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 96.52,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 91.85,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 5",
+     "settings": "Taguchi L9 run 5 (Table 1, [p3.2]): pH 3.5, reaction time 30 min, H2O2/COD 1.5, H2O2/Fe2+ 1.5 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 96.92,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 92.7,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 6",
+     "settings": "Taguchi L9 run 6 (Table 1, [p3.2]): pH 3.5, reaction time 60 min, H2O2/COD 0.5, H2O2/Fe2+ 2.0 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 93.07,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 89.74,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 7",
+     "settings": "Taguchi L9 run 7 (Table 1, [p3.2]): pH 4.0, reaction time 10 min, H2O2/COD 1.5, H2O2/Fe2+ 2.0 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 95.14,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 93.09,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 8",
+     "settings": "Taguchi L9 run 8 (Table 1, [p3.2]): pH 4.0, reaction time 30 min, H2O2/COD 0.5, H2O2/Fe2+ 2.5 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 85.34,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 89.01,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 9",
+     "settings": "Taguchi L9 run 9 (Table 1, [p3.2]): pH 4.0, reaction time 60 min, H2O2/COD 1.0, H2O2/Fe2+ 1.5 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 91.71,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 93.14,
+     "carbon_unit": "% COD removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Solar photo-Fenton Taguchi L9 design runs, colour and TOC, Table 3",
+   "varied": "pH (3.0, 3.5, 4.0), reaction time (10, 30, 60 min), H2O2/COD (0.5, 1.0, 1.5), H2O2/Fe2+ (1.5, 2.0, 2.5)",
+   "sampling_relation": "same_run_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "matrix",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "color"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "run 1",
+     "settings": "Taguchi L9 run 1 (Table 1, [p3.2]): pH 3.0, reaction time 10 min, H2O2/COD 0.5, H2O2/Fe2+ 1.5 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 94.65,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 35.7,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 2",
+     "settings": "Taguchi L9 run 2 (Table 1, [p3.2]): pH 3.0, reaction time 30 min, H2O2/COD 1.0, H2O2/Fe2+ 2.0 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 96.13,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 39.98,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 3",
+     "settings": "Taguchi L9 run 3 (Table 1, [p3.2]): pH 3.0, reaction time 60 min, H2O2/COD 1.5, H2O2/Fe2+ 2.5 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 98.88,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 52.77,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 4",
+     "settings": "Taguchi L9 run 4 (Table 1, [p3.2]): pH 3.5, reaction time 10 min, H2O2/COD 1.0, H2O2/Fe2+ 2.5 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 96.52,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 44.76,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 5",
+     "settings": "Taguchi L9 run 5 (Table 1, [p3.2]): pH 3.5, reaction time 30 min, H2O2/COD 1.5, H2O2/Fe2+ 1.5 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 96.92,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 46.92,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 6",
+     "settings": "Taguchi L9 run 6 (Table 1, [p3.2]): pH 3.5, reaction time 60 min, H2O2/COD 0.5, H2O2/Fe2+ 2.0 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 93.07,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 38.19,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 7",
+     "settings": "Taguchi L9 run 7 (Table 1, [p3.2]): pH 4.0, reaction time 10 min, H2O2/COD 1.5, H2O2/Fe2+ 2.0 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 95.14,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 49.87,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 8",
+     "settings": "Taguchi L9 run 8 (Table 1, [p3.2]): pH 4.0, reaction time 30 min, H2O2/COD 0.5, H2O2/Fe2+ 2.5 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 85.34,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 31.75,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "run 9",
+     "settings": "Taguchi L9 run 9 (Table 1, [p3.2]): pH 4.0, reaction time 60 min, H2O2/COD 1.0, H2O2/Fe2+ 1.5 (ratios printed with unit 'mg L-1'); solar photo-Fenton (SPF), same 500 mL batch reactor at 180 rpm exposed to direct solar radiation ([p2.6]); anaerobic-reactor effluent of a piggery farm, sedimented and filtered ([p2.4]); triplicate means ([p2.7])",
+     "parent_value": 91.71,
+     "parent_unit": "% colour removal (Pt-Co), experimental",
+     "carbon_value": 50.14,
+     "carbon_unit": "% TOC removal, experimental",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.1]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

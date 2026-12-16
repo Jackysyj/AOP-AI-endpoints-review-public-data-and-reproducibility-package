@@ -1,0 +1,44 @@
+{
+  "title": "Data and code for \"What Artificial Intelligence Optimizes in Advanced Oxidation and What Water Treatment Needs\"",
+  "upload_type": "dataset",
+  "description": "<p>Coded data, protocols, reader instructions, and scripts behind a critical review of artificial intelligence studies of advanced oxidation processes for water treatment. The package holds the source roster, the SHA-256 hash of every file read, screening decisions for 3,908 Web of Science records by accession number, abstract codes of 734 eligible records, coded values with page and block locators, paired parent and carbon removal values by condition, refitted response-surface designs, and the estimation, figure, and checking scripts.</p><p>Quotations from the sources, their full texts and Supporting Information files, and Web of Science abstracts are not included.</p>",
+  "creators": [
+    {
+      "name": "Jiang, Siyuan",
+      "affiliation": "Lanzhou University"
+    },
+    {
+      "name": "Sun, Jiyang",
+      "affiliation": "Lanzhou University"
+    },
+    {
+      "name": "Cai, Yakun",
+      "affiliation": "Lanzhou University"
+    },
+    {
+      "name": "Li, Xueting",
+      "affiliation": "Lanzhou University"
+    },
+    {
+      "name": "Yang, Ying",
+      "affiliation": "Lanzhou University"
+    },
+    {
+      "name": "Cheng, Xiuwen",
+      "affiliation": "Lanzhou University"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "advanced oxidation processes",
+    "machine learning",
+    "water treatment",
+    "mineralization",
+    "transformation products",
+    "oxidation by-products",
+    "metal leaching",
+    "model validation"
+  ]
+}

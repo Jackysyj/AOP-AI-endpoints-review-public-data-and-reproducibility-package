@@ -1,0 +1,595 @@
+{
+ "id": "M013",
+ "doi": "10.1016/j.seppur.2016.08.021",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "b845b2a96ab524c8a0ea2a2999c6e178b9c7a2dd25d4838b3271203dc30ee032",
+   "slices_total": 12
+  },
+  {
+   "label": "si1",
+   "sha256": "fa8a8346b501f7c77520c6ab5d35264e2d0b59cb413e237511a3f839343dcf7a",
+   "slices_total": 4
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "4-factor central composite design, experiments 1-27, plus additional experiment 28a at optimal conditions, Table 1 (main)",
+   "varied": "Initial concentrations of H2O2, Fe(II), oxalic acid (H2C2O4) and persulfate (S2O8 2-): 16 factorial runs (1-16), 8 star points with alpha = 2 (17-24), 3 centre replicates (25-27); experiment 28a is an additional run at the selected optimal conditions (100/20/100/0 mg/L)",
+   "sampling_relation": "same_run_stated",
+   "solution": "synthetic solution of the target",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "rate_constant"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "experiment 1",
+     "settings": "[H2O2]o 775 mg/L, [Fe(II)]o 16.25 mg/L, [H2C2O4]o 75 mg/L, [S2O8 2-]o 750 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.5,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 62.33,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 2",
+     "settings": "[H2O2]o 325 mg/L, [Fe(II)]o 16.25 mg/L, [H2C2O4]o 75 mg/L, [S2O8 2-]o 750 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.612,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 66.92,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 3",
+     "settings": "[H2O2]o 775 mg/L, [Fe(II)]o 8.75 mg/L, [H2C2O4]o 75 mg/L, [S2O8 2-]o 750 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.487,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 57.05,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 4",
+     "settings": "[H2O2]o 325 mg/L, [Fe(II)]o 8.75 mg/L, [H2C2O4]o 75 mg/L, [S2O8 2-]o 750 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.595,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 63.11,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 5",
+     "settings": "[H2O2]o 775 mg/L, [Fe(II)]o 16.25 mg/L, [H2C2O4]o 25 mg/L, [S2O8 2-]o 750 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.233,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 62.51,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 6",
+     "settings": "[H2O2]o 325 mg/L, [Fe(II)]o 16.25 mg/L, [H2C2O4]o 25 mg/L, [S2O8 2-]o 750 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.202,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 67.02,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 7",
+     "settings": "[H2O2]o 775 mg/L, [Fe(II)]o 8.75 mg/L, [H2C2O4]o 25 mg/L, [S2O8 2-]o 750 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.083,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 46.56,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 8",
+     "settings": "[H2O2]o 325 mg/L, [Fe(II)]o 8.75 mg/L, [H2C2O4]o 25 mg/L, [S2O8 2-]o 750 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.12,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 58.93,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 9",
+     "settings": "[H2O2]o 775 mg/L, [Fe(II)]o 16.25 mg/L, [H2C2O4]o 75 mg/L, [S2O8 2-]o 250 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.895,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 82.37,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 10",
+     "settings": "[H2O2]o 325 mg/L, [Fe(II)]o 16.25 mg/L, [H2C2O4]o 75 mg/L, [S2O8 2-]o 250 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 1.06,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 86.59,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 11",
+     "settings": "[H2O2]o 775 mg/L, [Fe(II)]o 8.75 mg/L, [H2C2O4]o 75 mg/L, [S2O8 2-]o 250 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.455,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 70.99,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 12",
+     "settings": "[H2O2]o 325 mg/L, [Fe(II)]o 8.75 mg/L, [H2C2O4]o 75 mg/L, [S2O8 2-]o 250 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.672,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 82.3,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 13",
+     "settings": "[H2O2]o 775 mg/L, [Fe(II)]o 16.25 mg/L, [H2C2O4]o 25 mg/L, [S2O8 2-]o 250 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.291,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 75.82,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 14",
+     "settings": "[H2O2]o 325 mg/L, [Fe(II)]o 16.25 mg/L, [H2C2O4]o 25 mg/L, [S2O8 2-]o 250 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.377,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 79.92,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 15",
+     "settings": "[H2O2]o 775 mg/L, [Fe(II)]o 8.75 mg/L, [H2C2O4]o 25 mg/L, [S2O8 2-]o 250 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.112,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 63.41,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 16",
+     "settings": "[H2O2]o 325 mg/L, [Fe(II)]o 8.75 mg/L, [H2C2O4]o 25 mg/L, [S2O8 2-]o 250 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.154,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 73.63,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 17",
+     "settings": "[H2O2]o 1000 mg/L, [Fe(II)]o 12.5 mg/L, [H2C2O4]o 50 mg/L, [S2O8 2-]o 500 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.349,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 64.35,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 18",
+     "settings": "[H2O2]o 100 mg/L, [Fe(II)]o 12.5 mg/L, [H2C2O4]o 50 mg/L, [S2O8 2-]o 500 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.346,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 67.95,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 19",
+     "settings": "[H2O2]o 550 mg/L, [Fe(II)]o 20 mg/L, [H2C2O4]o 50 mg/L, [S2O8 2-]o 500 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.551,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 74.07,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 20",
+     "settings": "[H2O2]o 550 mg/L, [Fe(II)]o 5 mg/L, [H2C2O4]o 50 mg/L, [S2O8 2-]o 500 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.123,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 51.73,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 21",
+     "settings": "[H2O2]o 550 mg/L, [Fe(II)]o 12.5 mg/L, [H2C2O4]o 100 mg/L, [S2O8 2-]o 500 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 1.04,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 74.87,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 22",
+     "settings": "[H2O2]o 550 mg/L, [Fe(II)]o 12.5 mg/L, [H2C2O4]o 0 mg/L, [S2O8 2-]o 500 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.067,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 57.62,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 23",
+     "settings": "[H2O2]o 550 mg/L, [Fe(II)]o 12.5 mg/L, [H2C2O4]o 50 mg/L, [S2O8 2-]o 1000 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.403,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 60.11,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 24",
+     "settings": "[H2O2]o 550 mg/L, [Fe(II)]o 12.5 mg/L, [H2C2O4]o 50 mg/L, [S2O8 2-]o 0 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.612,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 81.86,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 25",
+     "settings": "[H2O2]o 550 mg/L, [Fe(II)]o 12.5 mg/L, [H2C2O4]o 50 mg/L, [S2O8 2-]o 500 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.432,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 63.38,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 26",
+     "settings": "[H2O2]o 550 mg/L, [Fe(II)]o 12.5 mg/L, [H2C2O4]o 50 mg/L, [S2O8 2-]o 500 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.431,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 63.8,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 27",
+     "settings": "[H2O2]o 550 mg/L, [Fe(II)]o 12.5 mg/L, [H2C2O4]o 50 mg/L, [S2O8 2-]o 500 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 0.431,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 63.54,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "experiment 28a (additional experiment, optimal conditions)",
+     "settings": "[H2O2]o 100 mg/L, [Fe(II)]o 20 mg/L, [H2C2O4]o 100 mg/L, [S2O8 2-]o 0 mg/L; [TOC]o 35 mg/L, pH 2.8, UV-A LED 365 nm",
+     "parent_value": 1.51,
+     "parent_unit": "k_AP, min-1 (pseudo-first-order antipyrine degradation rate constant)",
+     "carbon_value": 93.0,
+     "carbon_unit": "Mineralization degree, % (TOC removal)",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p3.4]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

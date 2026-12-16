@@ -1,0 +1,480 @@
+{
+ "id": "A477",
+ "doi": "10.1021/acs.est.5c07324",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "f55420bd353ff4849ae8c72853c84ded25c3ab7c0e498443948bd7cbe216e39b",
+   "slices_total": 19
+  },
+  {
+   "label": "si1",
+   "sha256": "191dd5d6be17495631ef497d8155f817580ba2a2505c265be6ad9b1fad8797b9",
+   "slices_total": 10
+  },
+  {
+   "label": "si2",
+   "sha256": "884d3bcc8c4b6feec8b5ac1e865272b64cbf22692b66217a6864535b37c72f85",
+   "slices_total": 616
+  }
+ ],
+ "paired_sets": [
+  {
+   "set_label": "Three real secondary wastewaters under the same catalytic ozonation conditions, UV254 vs TOC at 90 min (Fig. 2a, 2c; text [p4.14], [p4.15])",
+   "varied": "water composition (three industrial biologically treated effluents A, B, C); operating conditions identical",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "wastewater A",
+     "settings": "wastewater A (textile secondary effluent; initial TOC 10.5 mg/L [p4.14], Table 1: TOC 10.53, COD 47.9 mg/L, pH 7.7 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 54.5,
+     "parent_unit": "% UV254 decrease",
+     "carbon_value": 19.1,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.15]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "wastewater B",
+     "settings": "wastewater B (coking secondary effluent; initial TOC 36.6 mg/L [p4.14], Table 1: TOC 36.82, COD 193.2 mg/L, pH 7.5 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 80.6,
+     "parent_unit": "% UV254 decrease",
+     "carbon_value": 47.9,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.15]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "wastewater C",
+     "settings": "wastewater C (aluminum industry secondary effluent; initial TOC 63.4 mg/L [p4.14], Table 1: TOC 65.33, COD 279.4 mg/L, pH 6.6 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 71.6,
+     "parent_unit": "% UV254 decrease",
+     "carbon_value": 58.6,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p4.15]",
+      "figure_read": false,
+      "estimate": false
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Three real secondary wastewaters, EEM fluorescence region I vs TOC at 90 min (Fig. 3c; TOC text [p4.14])",
+   "varied": "water composition (three industrial biologically treated effluents A, B, C); operating conditions identical",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "wastewater A",
+     "settings": "wastewater A (textile secondary effluent; initial TOC 10.5 mg/L [p4.14], Table 1: TOC 10.53, COD 47.9 mg/L, pH 7.7 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.14,
+     "parent_unit": "C/C0 of fluorescence region I integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 19.1,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "wastewater B",
+     "settings": "wastewater B (coking secondary effluent; initial TOC 36.6 mg/L [p4.14], Table 1: TOC 36.82, COD 193.2 mg/L, pH 7.5 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.17,
+     "parent_unit": "C/C0 of fluorescence region I integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 47.9,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "wastewater C",
+     "settings": "wastewater C (aluminum industry secondary effluent; initial TOC 63.4 mg/L [p4.14], Table 1: TOC 65.33, COD 279.4 mg/L, pH 6.6 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.52,
+     "parent_unit": "C/C0 of fluorescence region I integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 58.6,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Three real secondary wastewaters, EEM fluorescence region II vs TOC at 90 min (Fig. 3c; TOC text [p4.14])",
+   "varied": "water composition (three industrial biologically treated effluents A, B, C); operating conditions identical",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "wastewater A",
+     "settings": "wastewater A (textile secondary effluent; initial TOC 10.5 mg/L [p4.14], Table 1: TOC 10.53, COD 47.9 mg/L, pH 7.7 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.06,
+     "parent_unit": "C/C0 of fluorescence region II integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 19.1,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "wastewater B",
+     "settings": "wastewater B (coking secondary effluent; initial TOC 36.6 mg/L [p4.14], Table 1: TOC 36.82, COD 193.2 mg/L, pH 7.5 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.11,
+     "parent_unit": "C/C0 of fluorescence region II integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 47.9,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "wastewater C",
+     "settings": "wastewater C (aluminum industry secondary effluent; initial TOC 63.4 mg/L [p4.14], Table 1: TOC 65.33, COD 279.4 mg/L, pH 6.6 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.45,
+     "parent_unit": "C/C0 of fluorescence region II integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 58.6,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Three real secondary wastewaters, EEM fluorescence region III vs TOC at 90 min (Fig. 3c; TOC text [p4.14])",
+   "varied": "water composition (three industrial biologically treated effluents A, B, C); operating conditions identical",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "wastewater A",
+     "settings": "wastewater A (textile secondary effluent; initial TOC 10.5 mg/L [p4.14], Table 1: TOC 10.53, COD 47.9 mg/L, pH 7.7 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.06,
+     "parent_unit": "C/C0 of fluorescence region III integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 19.1,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "wastewater B",
+     "settings": "wastewater B (coking secondary effluent; initial TOC 36.6 mg/L [p4.14], Table 1: TOC 36.82, COD 193.2 mg/L, pH 7.5 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.09,
+     "parent_unit": "C/C0 of fluorescence region III integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 47.9,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "wastewater C",
+     "settings": "wastewater C (aluminum industry secondary effluent; initial TOC 63.4 mg/L [p4.14], Table 1: TOC 65.33, COD 279.4 mg/L, pH 6.6 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.27,
+     "parent_unit": "C/C0 of fluorescence region III integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 58.6,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Three real secondary wastewaters, EEM fluorescence region IV vs TOC at 90 min (Fig. 3c; TOC text [p4.14])",
+   "varied": "water composition (three industrial biologically treated effluents A, B, C); operating conditions identical",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "wastewater A",
+     "settings": "wastewater A (textile secondary effluent; initial TOC 10.5 mg/L [p4.14], Table 1: TOC 10.53, COD 47.9 mg/L, pH 7.7 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.08,
+     "parent_unit": "C/C0 of fluorescence region IV integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 19.1,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "wastewater B",
+     "settings": "wastewater B (coking secondary effluent; initial TOC 36.6 mg/L [p4.14], Table 1: TOC 36.82, COD 193.2 mg/L, pH 7.5 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.11,
+     "parent_unit": "C/C0 of fluorescence region IV integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 47.9,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "wastewater C",
+     "settings": "wastewater C (aluminum industry secondary effluent; initial TOC 63.4 mg/L [p4.14], Table 1: TOC 65.33, COD 279.4 mg/L, pH 6.6 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.43,
+     "parent_unit": "C/C0 of fluorescence region IV integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 58.6,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  },
+  {
+   "set_label": "Three real secondary wastewaters, EEM fluorescence region V vs TOC at 90 min (Fig. 3c; TOC text [p4.14])",
+   "varied": "water composition (three industrial biologically treated effluents A, B, C); operating conditions identical",
+   "sampling_relation": "same_sample_stated",
+   "solution": "real water or wastewater",
+   "carbon_dominated_by": "unclear",
+   "values_printed": true,
+   "parent_measure": {
+    "type": "lumped_class"
+   },
+   "carbon_measure": {
+    "type": "TOC"
+   },
+   "conditions": [
+    {
+     "label": "wastewater A",
+     "settings": "wastewater A (textile secondary effluent; initial TOC 10.5 mg/L [p4.14], Table 1: TOC 10.53, COD 47.9 mg/L, pH 7.7 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.05,
+     "parent_unit": "C/C0 of fluorescence region V integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 19.1,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "wastewater B",
+     "settings": "wastewater B (coking secondary effluent; initial TOC 36.6 mg/L [p4.14], Table 1: TOC 36.82, COD 193.2 mg/L, pH 7.5 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.07,
+     "parent_unit": "C/C0 of fluorescence region V integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 47.9,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    },
+    {
+     "label": "wastewater C",
+     "settings": "wastewater C (aluminum industry secondary effluent; initial TOC 63.4 mg/L [p4.14], Table 1: TOC 65.33, COD 279.4 mg/L, pH 6.6 [p3.6]); 1 L wastewater, 400 g fresh Cu@Al2O3, pH not adjusted, inlet ozone 40 mg/L in gas at 100 mL/min, room temperature, 90 min ([p3.9])",
+     "parent_value": 0.07,
+     "parent_unit": "C/C0 of fluorescence region V integral volume (remaining fraction, read from Fig. 3c)",
+     "carbon_value": 58.6,
+     "carbon_unit": "% TOC removal",
+     "parent_source": {
+      "file": "main",
+      "locator": "[p5.8]",
+      "figure_read": true,
+      "estimate": true
+     },
+     "carbon_source": {
+      "file": "main",
+      "locator": "[p4.14]",
+      "figure_read": false,
+      "estimate": false
+     }
+    }
+   ]
+  }
+ ]
+}

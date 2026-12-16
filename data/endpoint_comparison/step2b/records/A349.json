@@ -1,0 +1,18 @@
+{
+ "id": "A349",
+ "doi": "10.1016/j.chemosphere.2020.129179",
+ "model": "claude-opus-5-5",
+ "files_read": [
+  {
+   "label": "main",
+   "sha256": "0a56f378e4e3924df5174d77d6aa9997c7ac3c2e6de5af73e08b5683fb349c4e",
+   "slices_total": 18
+  },
+  {
+   "label": "si1",
+   "sha256": "d9683614e326d4382441b1f7d77d562b0f9b5ac0f66f650c2b14e43bd9a6c9b8",
+   "slices_total": 18
+  }
+ ],
+ "paired_sets": []
+}
