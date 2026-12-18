@@ -482,6 +482,23 @@ data/tables/abstract_six_checks_734_20261122.csv,claim_safe_or_detoxified,1 = cl
 data/tables/abstract_six_checks_734_20261122.csv,data_source,source of the data modeled
 data/tables/abstract_six_checks_734_20261122.csv,reliability_sample,1 = record read by two screening readers
 data/tables/abstract_six_checks_734_20261122.csv,adjudicated_fields,fields changed by adjudication
+data/tables/blind_check_agreement_20261218.csv,item,item counted or shown
+data/tables/blind_check_agreement_20261218.csv,label,"short label of the study, run, or estimate"
+data/tables/blind_check_agreement_20261218.csv,n,number of cases
+data/tables/blind_check_agreement_20261218.csv,agree,number of agreeing entries
+data/tables/blind_check_agreement_20261218.csv,unclear,studies the reader coded unclear
+data/tables/blind_check_agreement_20261218.csv,agree_pct,"agreement, %"
+data/tables/blind_check_agreement_20261218.csv,ci_low_pct,"Wilson 95% interval, lower end, %"
+data/tables/blind_check_agreement_20261218.csv,ci_high_pct,"Wilson 95% interval, upper end, %"
+data/tables/blind_check_agreement_20261218.csv,kappa,Cohen's kappa
+data/tables/blind_check_agreement_20261218.csv,reader_yes,studies coded yes by the reader
+data/tables/blind_check_agreement_20261218.csv,model_yes,studies coded yes in the record
+data/tables/blind_check_counts_20261218.csv,name,name of the number in the build
+data/tables/blind_check_counts_20261218.csv,value,value as coded or computed
+data/tables/blind_check_counts_20261218.csv,definition,definition of the number
+data/tables/blind_check_sensitivity_counts_20261218.csv,name,name of the number in the build
+data/tables/blind_check_sensitivity_counts_20261218.csv,value,value as coded or computed
+data/tables/blind_check_sensitivity_counts_20261218.csv,definition,definition of the number
 data/tables/census_fulltext_eligibility_20261202.csv,doi,DOI of the study
 data/tables/census_fulltext_eligibility_20261202.csv,eligible_on_full_text,eligibility after reading the full text
 data/tables/census_fulltext_eligibility_20261202.csv,model_family_record_B3,model family in the coded record

@@ -66,8 +66,8 @@ S,r4_metal_limit,na,11
 S,r4_metal_limit,not_met,37
 S,r2_run_at_choice,met,30
 S,r2_run_at_choice,not_met,63
-S,r3_bioassay,met,15
-S,r3_bioassay,not_met,78
+S,r3_bioassay,met,13
+S,r3_bioassay,not_met,80
 S,r3_byproducts_if_halide,met,2
 S,r3_byproducts_if_halide,na,46
 S,r3_byproducts_if_halide,not_met,45

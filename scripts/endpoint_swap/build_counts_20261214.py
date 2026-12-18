@@ -335,10 +335,16 @@ def main():
     mcenp = [float(c["parent_value"]) for c in mset["conditions"] if "= 0, 0, 0, 0, 0 " in c["settings"]]
     assert len(mcen) == len(mcenp) == 8
     m2 = json.load(open(W / "records/M067.json", encoding="utf-8"))
-    m2set = next(r["set"] for r in prim if r["id"] == "M067")
-    c2 = [conds for s, conds, _ in A.sets_from(m2) if s["set_label"] == m2set][0]
-    p2 = max(c["p"] for c in c2)
-    nt2 = [c for c in c2 if p2 - c["p"] <= 1.0]
+    # the sentence is about TOC: since the TOC set has four conditions with values and the COD set of the
+    # same figure (six) is the study's primary set, so the TOC set is named here
+    m2set = "Fe2+ dose series x process (Fenton / photo-Fenton), Fig. 3, colour vs TOC"
+    # the text's values replace the figure readings; two conditions have no TOC value (their
+    # figure readings exceed the maxima the text gives) and stay in the color range; their bounds lie in the TOC range
+    c2 = [c for s in m2["paired_sets"] if s["set_label"] == m2set for c in s["conditions"]]
+    p2 = max(float(c["parent_value"]) for c in c2)
+    nt2 = [c for c in c2 if p2 - float(c["parent_value"]) <= 1.0]
+    q2 = [float(c["carbon_value"]) for c in nt2 if c["carbon_value"] is not None]
+    assert all(min(q2) <= c["carbon_upper_bound"] <= max(q2) for c in nt2 if c["carbon_value"] is None)
 
     # A731: the printed TOC and ciprofloxacin removals of its design table; the study
     # stays in the counts (rule fixed before reading); the SI notes the fact and gives the counts without it (post hoc)
@@ -514,10 +520,10 @@ def main():
         ("example_center_parent_min", f"{min(mcenp):.1f}", "M005: lowest isophorone conversion among the centre replicates, %"),
         ("example_center_parent_max", f"{max(mcenp):.1f}", "M005: highest isophorone conversion among the centre replicates, %"),
         ("example2_near_tie", len(nt2), "M067 (10.1016/j.jenvman.2025.124873): conditions within 1 percentage point of the best color removal"),
-        ("example2_parent_min", whole_or_one(min(c["p"] for c in nt2)), "M067: lowest color removal among those conditions, %"),
-        ("example2_parent_max", whole_or_one(max(c["p"] for c in nt2)), "M067: highest color removal among those conditions, %"),
-        ("example2_toc_min", whole_or_one(min(c["q"] for c in nt2)), "M067: lowest TOC removal among those conditions, % (read from the study's Fig. 3e,f)"),
-        ("example2_toc_max", whole_or_one(max(c["q"] for c in nt2)), "M067: highest TOC removal among those conditions, % (read from the study's Fig. 3f)"),
+        ("example2_parent_min", whole_or_one(min(float(c["parent_value"]) for c in nt2)), "M067: lowest color removal among those conditions, % (the study's text)"),
+        ("example2_parent_max", whole_or_one(max(float(c["parent_value"]) for c in nt2)), "M067: highest color removal among those conditions, % (the study's text)"),
+        ("example2_toc_min", whole_or_one(min(q2)), "M067: lowest TOC removal among those conditions, % (read from the study's Fig. 3e)"),
+        ("example2_toc_max", whole_or_one(max(q2)), "M067: highest TOC removal among those conditions, % (the study's text, the maximum of photo-Fenton)"),
     ]
     # the counts a second check recomputed on its own (message of 2026-12-14): checked here
     v = {n: x for n, x, _ in C}
@@ -539,7 +545,7 @@ def main():
               "stratum_named_given_up": 6, "stratum_named_given_up_min": "1.0", "stratum_named_given_up_max": "9.6",
               "stratum_lumped": 11, "stratum_lumped_yes": 6, "stratum_lumped_tied": 2, "stratum_lumped_no": 3,
               "stratum_rate": 2, "stratum_rate_yes": 1, "stratum_rate_tied": 0, "stratum_rate_no": 1,
-              "stratum_cod": 28, "stratum_toc_itself": 20, "stratum_doc": 4}
+              "stratum_cod": 29, "stratum_toc_itself": 19, "stratum_doc": 4}  # M067 primary set now COD
     bad = {k: (v[k], e) for k, e in expect.items() if str(v[k]) != str(e)}
     assert not bad, bad
 

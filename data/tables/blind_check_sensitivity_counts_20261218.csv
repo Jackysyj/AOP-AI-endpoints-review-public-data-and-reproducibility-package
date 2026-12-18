@@ -1,0 +1,14 @@
+name,value,definition
+hcs_none_all_pct_reported,50.0,"none of the six, all: reported estimate, population_pct"
+hcs_none_all_pct_reader,50.0,"none of the six, all: with the reader's codes, population_pct"
+hcs_none_all_ci_low_reported,41.5,"none of the six, all: reported estimate, pop_ci_low"
+hcs_none_all_ci_low_reader,41.5,"none of the six, all: with the reader's codes, pop_ci_low"
+hcs_none_all_ci_high_reported,58.6,"none of the six, all: reported estimate, pop_ci_high"
+hcs_none_all_ci_high_reader,58.6,"none of the six, all: with the reader's codes, pop_ci_high"
+hcs_none_treat_pct_reported,54.8,"none of the six, claims treatment: reported estimate, population_pct"
+hcs_none_treat_pct_reader,54.8,"none of the six, claims treatment: with the reader's codes, population_pct"
+hcs_none_treat_ci_low_reported,45.2,"none of the six, claims treatment: reported estimate, pop_ci_low"
+hcs_none_treat_ci_low_reader,45.2,"none of the six, claims treatment: with the reader's codes, pop_ci_low"
+hcs_none_treat_ci_high_reported,64.1,"none of the six, claims treatment: reported estimate, pop_ci_high"
+hcs_none_treat_ci_high_reader,64.1,"none of the six, claims treatment: with the reader's codes, pop_ci_high"
+hcs_outcomes_changed,0,domain-outcome rows (of 14) whose point estimate changes with the reader's codes

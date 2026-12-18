@@ -154,9 +154,9 @@ meta_toc_pct,58.6,"papers of the meta-analysis with a TOC removal value, 311 of 
 pairs_n,11,coded studies and kinetics-context sources reporting both a parent (or color) and a TOC or COD removal,manuscript_sources/endpoint_pairs.json
 census_claimants,39,"census studies that claim treatment (sample100 estimates, census_n)",data/tables/sample100_estimates_10strata_20261207.csv
 census_ft_eligible,44,census studies meeting the screening criteria on their full texts (judged 12-02),data/tables/census_fulltext_eligibility_20261202.csv
-census_ft_none_pct,49.1,"none of the six, all eligible, census without the study not eligible on full text (population_pct)",data/tables/census_fulltext_sensitivity_20261202.csv (scripts/sample100_20261122/census_fulltext_check_20261202.py)
-census_ft_none_ci_low,40.6,"none of the six, all eligible, census without the study not eligible on full text (pop_ci_low)",data/tables/census_fulltext_sensitivity_20261202.csv (scripts/sample100_20261122/census_fulltext_check_20261202.py)
-census_ft_none_ci_high,57.7,"none of the six, all eligible, census without the study not eligible on full text (pop_ci_high)",data/tables/census_fulltext_sensitivity_20261202.csv (scripts/sample100_20261122/census_fulltext_check_20261202.py)
+census_ft_none_pct,50.1,"none of the six, all eligible, census without the study not eligible on full text (population_pct)",data/tables/census_fulltext_sensitivity_20261202.csv (scripts/sample100_20261122/census_fulltext_check_20261202.py)
+census_ft_none_ci_low,41.6,"none of the six, all eligible, census without the study not eligible on full text (pop_ci_low)",data/tables/census_fulltext_sensitivity_20261202.csv (scripts/sample100_20261122/census_fulltext_check_20261202.py)
+census_ft_none_ci_high,58.6,"none of the six, all eligible, census without the study not eligible on full text (pop_ci_high)",data/tables/census_fulltext_sensitivity_20261202.csv (scripts/sample100_20261122/census_fulltext_check_20261202.py)
 census_ft_max_shift,0.1,largest change of a Table S7 field estimate or interval limit when the census study not eligible on full text is left out (points),data/tables/census_fulltext_sensitivity_20261202.csv (scripts/sample100_20261122/census_fulltext_check_20261202.py)
 pairs_n_original,10,"of these, found by the search of the original layer (11-22)",manuscript_sources/endpoint_pairs.json
 pairs_added,1,"of these, found among the coded studies outside the original layer (12-02)",manuscript_sources/endpoint_pairs.json

@@ -34,7 +34,7 @@ Verbatim quotations from the sources, their texts, figures, and SI files, and We
 ## Notes on the data
 
 - "The 53" in names of files and columns is the number of studies first coded in detail. One of them (10.1016/j.envres.2021.112359) was retracted in December 2026. It is left out of the coded values and of every count, so 52 remain; it still appears in the screening list (as excluded, `EX_RETRACTED`), the abstract codes, the lists of study keys and labels, and the two validation tables `ledger13_redo_20261122.csv` and `diagnostic20_redo_20261122.csv`. `coded_studies.csv` has one more row, 10.1016/j.jenvman.2026.130684, a source read with the same scheme that is not one of the 52.
-- Studies are numbered M (field sample), R (reserve), A (the 734 eligible records in abstract reading), and S53 (studies examined in detail). `fulltext_list_20261215.csv` links the numbers to DOIs and accession numbers.
+- Studies are numbered M (field sample), R (reserve), A (the 734 records in abstract reading: the 733 eligible records and the study retracted later, A236), and S53 (studies examined in detail). `fulltext_list_20261215.csv` links the numbers to DOIs and accession numbers.
 - In `wos_screening_20261122.csv` and `abstract_six_checks_734_20261122.csv` a DOI is printed only for the studies examined in detail; the other records are identified by their accession number.
 - "Reader" means an instance of a language model (claude-opus-5-5) unless a person is named as human second reader or expert. Codes such as `W3R2` identify reader instances.
 - `not_found` means not found in the files read. It does not mean that the authors did not do it.

@@ -1,7 +1,7 @@
 {
   "title": "Data and code for \"What Artificial Intelligence Optimizes in Advanced Oxidation and What Water Treatment Needs\"",
   "upload_type": "dataset",
-  "description": "<p>Coded data, protocols, reader instructions, and scripts behind a critical review of artificial intelligence studies of advanced oxidation processes for water treatment. The package holds the source roster, the SHA-256 hash of every file read, screening decisions for 3,908 Web of Science records by accession number, abstract codes of 734 eligible records, coded values with page and block locators, paired parent and carbon removal values by condition, refitted response-surface designs, and the estimation, figure, and checking scripts.</p><p>Quotations from the sources, their full texts and Supporting Information files, and Web of Science abstracts are not included.</p>",
+  "description": "<p>Coded data, protocols, reader instructions, and scripts behind a critical review of artificial intelligence studies of advanced oxidation processes for water treatment. The package holds the source roster, the SHA-256 hash of every file read, screening decisions for 3,908 Web of Science records by accession number, abstract codes of 734 records (the 733 eligible records and one study retracted later), coded values with page and block locators, paired parent and carbon removal values by condition, refitted response-surface designs, and the estimation, figure, and checking scripts.</p><p>Quotations from the sources, their full texts and Supporting Information files, and Web of Science abstracts are not included.</p>",
   "creators": [
     {
       "name": "Jiang, Siyuan",

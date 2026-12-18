@@ -1,0 +1,61 @@
+name,value,definition
+hc_drawn,20,studies drawn for the blind human check (protocol of 2026-12-01)
+hc_eligible,19,drawn studies still eligible (one retracted on 2026-12-07)
+hc_minutes,1120,"reader's time over the 20 studies, minutes (column J)"
+hc_none_agree,19,studies with the same code for none of the six
+hc_none_ci_low,83,"Wilson 95% interval of that agreement, lower, % (printed rounded)"
+hc_none_ci_high,100,"Wilson 95% interval of that agreement, upper, %"
+hc_item_agree_min,18,lowest per-item agreement over items 1-7 (item 6 as a whole)
+hc_item_agree_max,19,highest per-item agreement over items 1-7
+hc_unclear,0,items the reader coded unclear
+hc_differences,2,"study-items where the readings differ (items 1-5, 6a, 6b, 7)"
+hc_item1_n,19,item 1 (TOC or COD measured): n
+hc_item1_agree,19,item 1 (TOC or COD measured): agree
+hc_item1_ci_low_pct,83.2,item 1 (TOC or COD measured): ci_low_pct
+hc_item1_ci_high_pct,100.0,item 1 (TOC or COD measured): ci_high_pct
+hc_item1_kappa,1.0,item 1 (TOC or COD measured): kappa
+hc_item2_n,19,item 2 (Transformation products identified): n
+hc_item2_agree,19,item 2 (Transformation products identified): agree
+hc_item2_ci_low_pct,83.2,item 2 (Transformation products identified): ci_low_pct
+hc_item2_ci_high_pct,100.0,item 2 (Transformation products identified): ci_high_pct
+hc_item2_kappa,1.0,item 2 (Transformation products identified): kappa
+hc_item3_n,19,item 3 (Bioassay of treated water or products): n
+hc_item3_agree,18,item 3 (Bioassay of treated water or products): agree
+hc_item3_ci_low_pct,75.4,item 3 (Bioassay of treated water or products): ci_low_pct
+hc_item3_ci_high_pct,99.1,item 3 (Bioassay of treated water or products): ci_high_pct
+hc_item3_kappa,0.77,item 3 (Bioassay of treated water or products): kappa
+hc_item4_n,19,item 4 (Real water): n
+hc_item4_agree,19,item 4 (Real water): agree
+hc_item4_ci_low_pct,83.2,item 4 (Real water): ci_low_pct
+hc_item4_ci_high_pct,100.0,item 4 (Real water): ci_high_pct
+hc_item4_kappa,1.0,item 4 (Real water): kappa
+hc_item5_n,19,item 5 (By-products of concern measured): n
+hc_item5_agree,19,item 5 (By-products of concern measured): agree
+hc_item5_ci_low_pct,83.2,item 5 (By-products of concern measured): ci_low_pct
+hc_item5_ci_high_pct,100.0,item 5 (By-products of concern measured): ci_high_pct
+hc_item5_kappa,,item 5 (By-products of concern measured): kappa
+hc_item6_n,19,"item 6 (Solid catalyst or electrode, metal release): n"
+hc_item6_agree,18,"item 6 (Solid catalyst or electrode, metal release): agree"
+hc_item6_ci_low_pct,75.4,"item 6 (Solid catalyst or electrode, metal release): ci_low_pct"
+hc_item6_ci_high_pct,99.1,"item 6 (Solid catalyst or electrode, metal release): ci_high_pct"
+hc_item6_kappa,0.88,"item 6 (Solid catalyst or electrode, metal release): kappa"
+hc_item6a_n,19,item 6a (Solid catalyst or electrode used): n
+hc_item6a_agree,18,item 6a (Solid catalyst or electrode used): agree
+hc_item6a_ci_low_pct,75.4,item 6a (Solid catalyst or electrode used): ci_low_pct
+hc_item6a_ci_high_pct,99.1,item 6a (Solid catalyst or electrode used): ci_high_pct
+hc_item6a_kappa,0.83,item 6a (Solid catalyst or electrode used): kappa
+hc_item6b_n,15,item 6b (Metal released into the water measured (solid in both readings)): n
+hc_item6b_agree,15,item 6b (Metal released into the water measured (solid in both readings)): agree
+hc_item6b_ci_low_pct,79.6,item 6b (Metal released into the water measured (solid in both readings)): ci_low_pct
+hc_item6b_ci_high_pct,100.0,item 6b (Metal released into the water measured (solid in both readings)): ci_high_pct
+hc_item6b_kappa,1.0,item 6b (Metal released into the water measured (solid in both readings)): kappa
+hc_item7_n,19,item 7 (Treatment claim): n
+hc_item7_agree,19,item 7 (Treatment claim): agree
+hc_item7_ci_low_pct,83.2,item 7 (Treatment claim): ci_low_pct
+hc_item7_ci_high_pct,100.0,item 7 (Treatment claim): ci_high_pct
+hc_item7_kappa,1.0,item 7 (Treatment claim): kappa
+hc_itemnone_n,19,item none (None of the six): n
+hc_itemnone_agree,19,item none (None of the six): agree
+hc_itemnone_ci_low_pct,83.2,item none (None of the six): ci_low_pct
+hc_itemnone_ci_high_pct,100.0,item none (None of the six): ci_high_pct
+hc_itemnone_kappa,1.0,item none (None of the six): kappa

@@ -49,7 +49,7 @@
      "settings": "Fenton, 3 mM Fe2+, pH 3.0",
      "parent_value": 98.8,
      "parent_unit": "% colour removal",
-     "carbon_value": 64,
+     "carbon_value": null,
      "carbon_unit": "% TOC removal",
      "parent_source": {
       "file": "main",
@@ -59,9 +59,9 @@
      },
      "carbon_source": {
       "file": "main",
-      "locator": "[p6.5] Fig. 3(e), image page_5_chart_11.jpg",
-      "figure_read": true,
-      "estimate": true
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
      }
     },
     {
@@ -109,7 +109,7 @@
      "settings": "photo-Fenton, 3 mM Fe2+, pH 3.0",
      "parent_value": 100,
      "parent_unit": "% colour removal",
-     "carbon_value": 63,
+     "carbon_value": 58.3,
      "carbon_unit": "% TOC removal",
      "parent_source": {
       "file": "main",
@@ -119,29 +119,29 @@
      },
      "carbon_source": {
       "file": "main",
-      "locator": "[p6.6] Fig. 3(f), image page_5_chart_13.jpg",
-      "figure_read": true,
-      "estimate": true
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
      }
     },
     {
      "label": "photo-Fenton, 4 mM Fe2+",
      "settings": "photo-Fenton, 4 mM Fe2+, pH 3.0",
-     "parent_value": 100,
+     "parent_value": 99.3,
      "parent_unit": "% colour removal",
-     "carbon_value": 59.3,
+     "carbon_value": null,
      "carbon_unit": "% TOC removal",
      "parent_source": {
       "file": "main",
-      "locator": "[p6.4] Fig. 3(d), image page_5_chart_9.jpg",
-      "figure_read": true,
-      "estimate": true
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
      },
      "carbon_source": {
       "file": "main",
-      "locator": "[p6.6] Fig. 3(f), image page_5_chart_13.jpg",
-      "figure_read": true,
-      "estimate": true
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
      }
     }
    ]
@@ -245,7 +245,7 @@
      "settings": "photo-Fenton, 3 mM Fe2+, pH 3.0",
      "parent_value": 100,
      "parent_unit": "% colour removal",
-     "carbon_value": 71.5,
+     "carbon_value": 69.4,
      "carbon_unit": "% COD removal",
      "parent_source": {
       "file": "main",
@@ -255,23 +255,23 @@
      },
      "carbon_source": {
       "file": "main",
-      "locator": "[p6.2] Fig. 3(b), image page_5_chart_5.jpg",
-      "figure_read": true,
-      "estimate": true
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
      }
     },
     {
      "label": "photo-Fenton, 4 mM Fe2+",
      "settings": "photo-Fenton, 4 mM Fe2+, pH 3.0",
-     "parent_value": 100,
+     "parent_value": 99.3,
      "parent_unit": "% colour removal",
      "carbon_value": 66.5,
      "carbon_unit": "% COD removal",
      "parent_source": {
       "file": "main",
-      "locator": "[p6.4] Fig. 3(d), image page_5_chart_9.jpg",
-      "figure_read": true,
-      "estimate": true
+      "locator": "[p5.10]",
+      "figure_read": false,
+      "estimate": false
      },
      "carbon_source": {
       "file": "main",

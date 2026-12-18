@@ -44,7 +44,9 @@ TABLES = {"rc": T / "recode_counts_20261122.csv", "env": T / "env_counts_2026112
           "wcs": T / "wet_check_scope_counts_20261214.csv",  # what the wet checks tested (Section S12)
           # the search checked against the studies tabulated by Farooq 2026 (Section S6.1)
           "rec": T / "search_recall_counts_20261214.csv",
-          "ft": T / "fulltext_counts_20261215.csv"}  # full texts examined (Abstract, Methods, Figure 1)
+          "ft": T / "fulltext_counts_20261215.csv",  # full texts examined (Abstract, Methods, Figure 1)
+          # blind human check of the six checks and the treatment claim (Methods, SI S6.8)
+          "hc": T / "blind_check_counts_20261218.csv", "hcs": T / "blind_check_sensitivity_counts_20261218.csv"}
 WORDS = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
          "seventeen eighteen nineteen").split()
 TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()

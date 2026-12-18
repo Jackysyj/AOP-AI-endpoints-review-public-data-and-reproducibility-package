@@ -53,7 +53,7 @@ spearman_high,36,"of these, Spearman rho 0.5 or above"
 spearman_high_min,0.60,smallest rho of those 0.5 or above
 spearman_high_max,1.0,largest rho of those 0.5 or above
 spearman_low,10,sets with rho below 0.5
-spearman_low_min,−0.27,smallest rho below 0.5
+spearman_low_min,−0.67,smallest rho below 0.5
 spearman_low_max,0.49,largest rho below 0.5
 near_tie_sets,21,largest sets with two or more conditions within 1 percentage point of the best parent removal
 near_tie_best_min,81,"lowest best parent removal among the near-tie sets, % (converted as in analyze_20261211.py)"
@@ -106,7 +106,7 @@ stratum_lumped_yes,6,analyzed sets with a lumped class as the parent measure: fi
 stratum_lumped_tied,2,lumped class: first choice tied
 stratum_rate_yes,1,analyzed sets with a rate constant as the parent measure: first choice yes
 stratum_rate_tied,0,rate constant: first choice tied
-stratum_toc_itself,20,analyzed sets with TOC itself as the bulk organic measure
+stratum_toc_itself,19,analyzed sets with TOC itself as the bulk organic measure
 stratum_doc,4,analyzed sets with DOC as the bulk organic measure
 stratum_real,23,analyzed sets in real water or wastewater
 stratum_real_no,7,"of these, first choice no"
@@ -116,10 +116,10 @@ stratum_synthetic,26,analyzed sets in a synthetic solution of the target
 stratum_synthetic_no,12,"of these, first choice no"
 tier1_rate_2a,9,tier-1 studies among the step-2a studies read
 tier1_rate_2b,32,tier-1 studies among the step-2b studies read
-stratum_cod,28,analyzed sets with COD as the bulk organic measure
-stratum_cod_no,12,"of these, first choice no"
-stratum_toc,24,analyzed sets with TOC or DOC as the bulk organic measure
-stratum_toc_no,8,"of these, first choice no"
+stratum_cod,29,analyzed sets with COD as the bulk organic measure
+stratum_cod_no,13,"of these, first choice no"
+stratum_toc,23,analyzed sets with TOC or DOC as the bulk organic measure
+stratum_toc_no,7,"of these, first choice no"
 a731_runs,29,A731 (10.1016/j.eti.2021.101761): runs of its Box-Behnken table (Table 2 of the study)
 a731_diff,5.00,"A731: the most common difference between the printed ciprofloxacin and TOC removals, percentage points"
 a731_diff5,20,A731: runs whose printed TOC removal is 5.00 percentage points below the printed ciprofloxacin removal
@@ -143,7 +143,7 @@ example_center_toc_max,59.8,"M005: highest TOC removal among the centre replicat
 example_center_parent_min,95.2,"M005: lowest isophorone conversion among the centre replicates, %"
 example_center_parent_max,99.0,"M005: highest isophorone conversion among the centre replicates, %"
 example2_near_tie,4,M067 (10.1016/j.jenvman.2025.124873): conditions within 1 percentage point of the best color removal
-example2_parent_min,99.5,"M067: lowest color removal among those conditions, %"
-example2_parent_max,100,"M067: highest color removal among those conditions, %"
-example2_toc_min,39,"M067: lowest TOC removal among those conditions, % (read from the study's Fig. 3e,f)"
-example2_toc_max,63,"M067: highest TOC removal among those conditions, % (read from the study's Fig. 3f)"
+example2_parent_min,99.3,"M067: lowest color removal among those conditions, % (the study's text)"
+example2_parent_max,100,"M067: highest color removal among those conditions, % (the study's text)"
+example2_toc_min,39,"M067: lowest TOC removal among those conditions, % (read from the study's Fig. 3e)"
+example2_toc_max,58.3,"M067: highest TOC removal among those conditions, % (the study's text, the maximum of photo-Fenton)"

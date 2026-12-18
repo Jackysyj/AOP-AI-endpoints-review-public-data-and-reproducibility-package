@@ -1,0 +1,11 @@
+item,label,n,agree,unclear,agree_pct,ci_low_pct,ci_high_pct,kappa,reader_yes,model_yes
+1,TOC or COD measured,19,19,0,100.0,83.2,100.0,1.0,6,6
+2,Transformation products identified,19,19,0,100.0,83.2,100.0,1.0,2,2
+3,Bioassay of treated water or products,19,18,0,94.7,75.4,99.1,0.77,2,3
+4,Real water,19,19,0,100.0,83.2,100.0,1.0,3,3
+5,By-products of concern measured,19,19,0,100.0,83.2,100.0,,0,0
+6,"Solid catalyst or electrode, metal release",19,18,0,94.7,75.4,99.1,0.88,15,16
+6a,Solid catalyst or electrode used,19,18,0,94.7,75.4,99.1,0.83,15,16
+6b,Metal released into the water measured (solid in both readings),15,15,0,100.0,79.6,100.0,1.0,2,2
+7,Treatment claim,19,19,0,100.0,83.2,100.0,1.0,15,15
+none,None of the six,19,19,0,100.0,83.2,100.0,1.0,12,12

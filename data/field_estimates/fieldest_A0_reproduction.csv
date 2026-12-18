@@ -1,21 +1,21 @@
 check,published,recomputed,match
 rerun of estimate.run() against the published table,data/tables/sample100_estimates_20261122.csv,scripts/field_estimates/repro/repro_sample100_estimates_20261122.csv,True
 rerun of estimate.run() against the published table,data/tables/sample100_estimates_10strata_20261207.csv,scripts/field_estimates/repro/repro_sample100_estimates_10strata_20261207.csv,True
-A0_none_all combined_pct,49.1,49.1,True
-A0_none_all combined_ci_low,40.6,40.6,True
-A0_none_all combined_ci_high,57.6,57.6,True
-A0_none_all boot_low,40.1,40.1,True
-A0_none_all boot_high,58.1,58.1,True
-A0_none_all bound_low_pct,45.4,45.4,True
-A0_none_all bound_high_pct,52.2,52.2,True
-A0_none_all bound_low_ci_low,37.4,37.4,True
-A0_none_all bound_high_ci_high,60.3,60.3,True
-A0_none_all frame_pct,48.4,48.4,True
-A0_none_all frame_ci_low,39.4,39.4,True
-A0_none_all frame_ci_high,57.5,57.5,True
+A0_none_all combined_pct,50.0,50.0,True
+A0_none_all combined_ci_low,41.5,41.5,True
+A0_none_all combined_ci_high,58.6,58.6,True
+A0_none_all boot_low,41.1,41.1,True
+A0_none_all boot_high,58.8,58.8,True
+A0_none_all bound_low_pct,46.3,46.3,True
+A0_none_all bound_high_pct,53.1,53.1,True
+A0_none_all bound_low_ci_low,38.3,38.3,True
+A0_none_all bound_high_ci_high,61.1,61.1,True
+A0_none_all frame_pct,49.4,49.4,True
+A0_none_all frame_ci_low,40.4,40.4,True
+A0_none_all frame_ci_high,58.5,58.5,True
 A0_none_all census_k,27,27,True
 A0_none_all census_n,45,45,True
-A0_none_all sample_k,46,46,True
+A0_none_all sample_k,47,47,True
 A0_none_all sample_n,95,95,True
 A0_none_treat combined_pct,54.8,54.8,True
 A0_none_treat combined_ci_low,45.2,45.2,True

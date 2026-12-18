@@ -35,7 +35,7 @@ A525,not,,initial dye concentration,,not,,yes,0.0
 A564,operating,metal ion added as activator,,"metal ions (15 uM) added as PMS activators; the chosen Fe3+ is part of the treatment system in the next set (Fe3+/DOM/PMS/solar) and is dosed into the real effluent, so a catalyst choice (rule section 2); 'added ions' among the factors that are not operating choices read as constituents of the water. Claude's first reading was undecided; settled from the record after the blind class (operating) was seen",operating,,yes,0.0
 M064,mixed,catalyst,quencher added or not,"whole set classed: it varies the catalyst as well as whether a quencher is added, so mixed; the near-tie label looked at the quencher",mixed,not: quencher added or not,tied,3.0
 M065,operating,ozone dose,,,operating,,yes,0.0
-M067,operating,"Fe2+ dose, with and without UV",,,operating,operating: Fe2+ dose with and without UV,no,7.2
+M067,operating,"Fe2+ dose, with and without UV",,,operating,operating: Fe2+ dose with and without UV,no,8.8
 A141,not,,initial sulfamethazine concentration,,not,"not: initial SMT concentration 10, 30, 50 mg/L",yes,0.0
 A239,operating,"pretreatment before ultrafiltration (none, VUV, VUV with H2O2, chlorine or persulfate)",,,operating,operating: pretreatment oxidant: VUV/chlorine vs VUV/PS before UF,tied,2.4
 A274,operating,pH,,,operating,,no,5.0

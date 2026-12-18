@@ -15,6 +15,10 @@ def vals(f):
     return set(v if isinstance(v, list) else [v])
 
 
+# Rule 3 of SI Section S3 (as CATALYST_ONLY_TOX in scripts/figures/env_common.py): a toxicity test of the catalyst
+# alone is not a bioassay of the treated water. Applied to the sample after the blind human check: the reader flagged M055; reading the other sampled studies coded with a bioassay found M099.
+CATALYST_ONLY_TOX = {"M055", "M099"}
+
 QUOTED = re.compile(r"(['\"‘“])([^'\"‘’“”]{12,}?)(['\"’”])")
 
 
@@ -75,6 +79,11 @@ def main():
                "text_version": r.get("text_version", ""), "si_missing": ";".join(r.get("si_missing") or []),
                "reader_id": r.get("reader_id", ""), "record": str(fp.relative_to(ROOT))}
         row.update(derive(F))
+        if sid in CATALYST_ONLY_TOX:
+            assert row["bioassay"] == 1, sid
+            row["bioassay"] = 0
+            row["six"] -= 1
+            row["none"] = int(row["six"] == 0)
         for k in FIELDS:
             f = F.get(k) or {}
             v = f.get("value")

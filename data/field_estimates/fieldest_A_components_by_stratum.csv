@@ -7,7 +7,7 @@ A0_none_all,frame,b_2022-2024|persulfate,26,4,6.500000,4,3,26.000000,19.500000
 A0_none_all,frame,b_2022-2024|photocatalysis,95,13,7.307692,13,8,95.000000,58.461538
 A0_none_all,frame,c_2025-2027|other,126,18,7.000000,18,5,126.000000,35.000000
 A0_none_all,frame,c_2025-2027|persulfate,54,8,6.750000,7,2,47.250000,13.500000
-A0_none_all,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,9,135.000000,63.947368
+A0_none_all,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,10,135.000000,71.052632
 A0_none_all,frame,u_uncertain,124,13,9.538462,2,1,19.076923,9.538462
 A0_none_all,census,census,45,45,1.000000,45,27,45.000000,27.000000
 A0_none_treat,frame,a_<=2021|other,81,11,7.363636,11,5,81.000000,36.818182
@@ -271,7 +271,7 @@ A5_practical_application_six_eq_0,frame,b_2022-2024|persulfate,26,4,6.500000,2,1
 A5_practical_application_six_eq_0,frame,b_2022-2024|photocatalysis,95,13,7.307692,6,4,43.846154,29.230769
 A5_practical_application_six_eq_0,frame,c_2025-2027|other,126,18,7.000000,8,1,56.000000,7.000000
 A5_practical_application_six_eq_0,frame,c_2025-2027|persulfate,54,8,6.750000,5,1,33.750000,6.750000
-A5_practical_application_six_eq_0,frame,c_2025-2027|photocatalysis,135,19,7.105263,14,4,99.473684,28.421053
+A5_practical_application_six_eq_0,frame,c_2025-2027|photocatalysis,135,19,7.105263,14,5,99.473684,35.526316
 A5_practical_application_six_eq_0,frame,u_uncertain,124,13,9.538462,2,1,19.076923,9.538462
 A5_practical_application_six_eq_0,census,census,45,45,1.000000,31,18,31.000000,18.000000
 A5_practical_application_six_eq_1,frame,a_<=2021|other,81,11,7.363636,3,2,22.090909,14.727273
@@ -282,7 +282,7 @@ A5_practical_application_six_eq_1,frame,b_2022-2024|persulfate,26,4,6.500000,2,0
 A5_practical_application_six_eq_1,frame,b_2022-2024|photocatalysis,95,13,7.307692,6,1,43.846154,7.307692
 A5_practical_application_six_eq_1,frame,c_2025-2027|other,126,18,7.000000,8,0,56.000000,0.000000
 A5_practical_application_six_eq_1,frame,c_2025-2027|persulfate,54,8,6.750000,5,1,33.750000,6.750000
-A5_practical_application_six_eq_1,frame,c_2025-2027|photocatalysis,135,19,7.105263,14,7,99.473684,49.736842
+A5_practical_application_six_eq_1,frame,c_2025-2027|photocatalysis,135,19,7.105263,14,6,99.473684,42.631579
 A5_practical_application_six_eq_1,frame,u_uncertain,124,13,9.538462,2,0,19.076923,0.000000
 A5_practical_application_six_eq_1,census,census,45,45,1.000000,31,4,31.000000,4.000000
 A5_practical_application_six_eq_2,frame,a_<=2021|other,81,11,7.363636,3,0,22.090909,0.000000
@@ -291,7 +291,7 @@ A5_practical_application_six_eq_2,frame,a_<=2021|photocatalysis,79,9,8.777778,0,
 A5_practical_application_six_eq_2,frame,b_2022-2024|other,74,11,6.727273,6,1,40.363636,6.727273
 A5_practical_application_six_eq_2,frame,b_2022-2024|persulfate,26,4,6.500000,2,0,13.000000,0.000000
 A5_practical_application_six_eq_2,frame,b_2022-2024|photocatalysis,95,13,7.307692,6,1,43.846154,7.307692
-A5_practical_application_six_eq_2,frame,c_2025-2027|other,126,18,7.000000,8,3,56.000000,21.000000
+A5_practical_application_six_eq_2,frame,c_2025-2027|other,126,18,7.000000,8,4,56.000000,28.000000
 A5_practical_application_six_eq_2,frame,c_2025-2027|persulfate,54,8,6.750000,5,1,33.750000,6.750000
 A5_practical_application_six_eq_2,frame,c_2025-2027|photocatalysis,135,19,7.105263,14,2,99.473684,14.210526
 A5_practical_application_six_eq_2,frame,u_uncertain,124,13,9.538462,2,0,19.076923,0.000000
@@ -302,7 +302,7 @@ A5_practical_application_six_eq_3,frame,a_<=2021|photocatalysis,79,9,8.777778,0,
 A5_practical_application_six_eq_3,frame,b_2022-2024|other,74,11,6.727273,6,0,40.363636,0.000000
 A5_practical_application_six_eq_3,frame,b_2022-2024|persulfate,26,4,6.500000,2,0,13.000000,0.000000
 A5_practical_application_six_eq_3,frame,b_2022-2024|photocatalysis,95,13,7.307692,6,0,43.846154,0.000000
-A5_practical_application_six_eq_3,frame,c_2025-2027|other,126,18,7.000000,8,3,56.000000,21.000000
+A5_practical_application_six_eq_3,frame,c_2025-2027|other,126,18,7.000000,8,2,56.000000,14.000000
 A5_practical_application_six_eq_3,frame,c_2025-2027|persulfate,54,8,6.750000,5,0,33.750000,0.000000
 A5_practical_application_six_eq_3,frame,c_2025-2027|photocatalysis,135,19,7.105263,14,0,99.473684,0.000000
 A5_practical_application_six_eq_3,frame,u_uncertain,124,13,9.538462,2,1,19.076923,9.538462
@@ -348,7 +348,7 @@ A5_environmentally_friendly_six_eq_0,frame,b_2022-2024|persulfate,26,4,6.500000,
 A5_environmentally_friendly_six_eq_0,frame,b_2022-2024|photocatalysis,95,13,7.307692,2,1,14.615385,7.307692
 A5_environmentally_friendly_six_eq_0,frame,c_2025-2027|other,126,18,7.000000,4,0,28.000000,0.000000
 A5_environmentally_friendly_six_eq_0,frame,c_2025-2027|persulfate,54,8,6.750000,4,1,27.000000,6.750000
-A5_environmentally_friendly_six_eq_0,frame,c_2025-2027|photocatalysis,135,19,7.105263,8,3,56.842105,21.315789
+A5_environmentally_friendly_six_eq_0,frame,c_2025-2027|photocatalysis,135,19,7.105263,8,4,56.842105,28.421053
 A5_environmentally_friendly_six_eq_0,frame,u_uncertain,124,13,9.538462,1,0,9.538462,0.000000
 A5_environmentally_friendly_six_eq_0,census,census,45,45,1.000000,13,7,13.000000,7.000000
 A5_environmentally_friendly_six_eq_1,frame,a_<=2021|other,81,11,7.363636,1,0,7.363636,0.000000
@@ -359,7 +359,7 @@ A5_environmentally_friendly_six_eq_1,frame,b_2022-2024|persulfate,26,4,6.500000,
 A5_environmentally_friendly_six_eq_1,frame,b_2022-2024|photocatalysis,95,13,7.307692,2,0,14.615385,0.000000
 A5_environmentally_friendly_six_eq_1,frame,c_2025-2027|other,126,18,7.000000,4,1,28.000000,7.000000
 A5_environmentally_friendly_six_eq_1,frame,c_2025-2027|persulfate,54,8,6.750000,4,1,27.000000,6.750000
-A5_environmentally_friendly_six_eq_1,frame,c_2025-2027|photocatalysis,135,19,7.105263,8,5,56.842105,35.526316
+A5_environmentally_friendly_six_eq_1,frame,c_2025-2027|photocatalysis,135,19,7.105263,8,4,56.842105,28.421053
 A5_environmentally_friendly_six_eq_1,frame,u_uncertain,124,13,9.538462,1,0,9.538462,0.000000
 A5_environmentally_friendly_six_eq_1,census,census,45,45,1.000000,13,2,13.000000,2.000000
 A5_environmentally_friendly_six_eq_2,frame,a_<=2021|other,81,11,7.363636,1,0,7.363636,0.000000
@@ -368,7 +368,7 @@ A5_environmentally_friendly_six_eq_2,frame,a_<=2021|photocatalysis,79,9,8.777778
 A5_environmentally_friendly_six_eq_2,frame,b_2022-2024|other,74,11,6.727273,2,0,13.454545,0.000000
 A5_environmentally_friendly_six_eq_2,frame,b_2022-2024|persulfate,26,4,6.500000,2,0,13.000000,0.000000
 A5_environmentally_friendly_six_eq_2,frame,b_2022-2024|photocatalysis,95,13,7.307692,2,1,14.615385,7.307692
-A5_environmentally_friendly_six_eq_2,frame,c_2025-2027|other,126,18,7.000000,4,2,28.000000,14.000000
+A5_environmentally_friendly_six_eq_2,frame,c_2025-2027|other,126,18,7.000000,4,3,28.000000,21.000000
 A5_environmentally_friendly_six_eq_2,frame,c_2025-2027|persulfate,54,8,6.750000,4,0,27.000000,0.000000
 A5_environmentally_friendly_six_eq_2,frame,c_2025-2027|photocatalysis,135,19,7.105263,8,0,56.842105,0.000000
 A5_environmentally_friendly_six_eq_2,frame,u_uncertain,124,13,9.538462,1,0,9.538462,0.000000
@@ -379,7 +379,7 @@ A5_environmentally_friendly_six_eq_3,frame,a_<=2021|photocatalysis,79,9,8.777778
 A5_environmentally_friendly_six_eq_3,frame,b_2022-2024|other,74,11,6.727273,2,1,13.454545,6.727273
 A5_environmentally_friendly_six_eq_3,frame,b_2022-2024|persulfate,26,4,6.500000,2,0,13.000000,0.000000
 A5_environmentally_friendly_six_eq_3,frame,b_2022-2024|photocatalysis,95,13,7.307692,2,0,14.615385,0.000000
-A5_environmentally_friendly_six_eq_3,frame,c_2025-2027|other,126,18,7.000000,4,1,28.000000,7.000000
+A5_environmentally_friendly_six_eq_3,frame,c_2025-2027|other,126,18,7.000000,4,0,28.000000,0.000000
 A5_environmentally_friendly_six_eq_3,frame,c_2025-2027|persulfate,54,8,6.750000,4,0,27.000000,0.000000
 A5_environmentally_friendly_six_eq_3,frame,c_2025-2027|photocatalysis,135,19,7.105263,8,0,56.842105,0.000000
 A5_environmentally_friendly_six_eq_3,frame,u_uncertain,124,13,9.538462,1,1,9.538462,9.538462
@@ -753,9 +753,9 @@ A7_p_2025_2027_bioassay,frame,a_<=2021|photocatalysis,79,9,8.777778,0,0,0.000000
 A7_p_2025_2027_bioassay,frame,b_2022-2024|other,74,11,6.727273,0,0,0.000000,0.000000
 A7_p_2025_2027_bioassay,frame,b_2022-2024|persulfate,26,4,6.500000,0,0,0.000000,0.000000
 A7_p_2025_2027_bioassay,frame,b_2022-2024|photocatalysis,95,13,7.307692,0,0,0.000000,0.000000
-A7_p_2025_2027_bioassay,frame,c_2025-2027|other,126,18,7.000000,18,6,126.000000,42.000000
+A7_p_2025_2027_bioassay,frame,c_2025-2027|other,126,18,7.000000,18,5,126.000000,35.000000
 A7_p_2025_2027_bioassay,frame,c_2025-2027|persulfate,54,8,6.750000,7,2,47.250000,13.500000
-A7_p_2025_2027_bioassay,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,4,135.000000,28.421053
+A7_p_2025_2027_bioassay,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,3,135.000000,21.315789
 A7_p_2025_2027_bioassay,frame,u_uncertain,124,13,9.538462,1,0,9.538462,0.000000
 A7_p_2025_2027_bioassay,census,census,45,45,1.000000,24,1,24.000000,1.000000
 A7_p_2025_2027_real_water,frame,a_<=2021|other,81,11,7.363636,0,0,0.000000,0.000000
@@ -799,7 +799,7 @@ A7_p_2025_2027_none,frame,b_2022-2024|persulfate,26,4,6.500000,0,0,0.000000,0.00
 A7_p_2025_2027_none,frame,b_2022-2024|photocatalysis,95,13,7.307692,0,0,0.000000,0.000000
 A7_p_2025_2027_none,frame,c_2025-2027|other,126,18,7.000000,18,5,126.000000,35.000000
 A7_p_2025_2027_none,frame,c_2025-2027|persulfate,54,8,6.750000,7,2,47.250000,13.500000
-A7_p_2025_2027_none,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,9,135.000000,63.947368
+A7_p_2025_2027_none,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,10,135.000000,71.052632
 A7_p_2025_2027_none,frame,u_uncertain,124,13,9.538462,1,0,9.538462,0.000000
 A7_p_2025_2027_none,census,census,45,45,1.000000,24,15,24.000000,15.000000
 A7_g_persulfate_toc_cod,frame,a_<=2021|other,81,11,7.363636,0,0,0.000000,0.000000
@@ -909,7 +909,7 @@ A7_g_photocatalysis_bioassay,frame,b_2022-2024|persulfate,26,4,6.500000,0,0,0.00
 A7_g_photocatalysis_bioassay,frame,b_2022-2024|photocatalysis,95,13,7.307692,13,0,95.000000,0.000000
 A7_g_photocatalysis_bioassay,frame,c_2025-2027|other,126,18,7.000000,0,0,0.000000,0.000000
 A7_g_photocatalysis_bioassay,frame,c_2025-2027|persulfate,54,8,6.750000,0,0,0.000000,0.000000
-A7_g_photocatalysis_bioassay,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,4,135.000000,28.421053
+A7_g_photocatalysis_bioassay,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,3,135.000000,21.315789
 A7_g_photocatalysis_bioassay,frame,u_uncertain,124,13,9.538462,1,0,9.538462,0.000000
 A7_g_photocatalysis_bioassay,census,census,45,45,1.000000,13,1,13.000000,1.000000
 A7_g_photocatalysis_real_water,frame,a_<=2021|other,81,11,7.363636,0,0,0.000000,0.000000
@@ -953,7 +953,7 @@ A7_g_photocatalysis_none,frame,b_2022-2024|persulfate,26,4,6.500000,0,0,0.000000
 A7_g_photocatalysis_none,frame,b_2022-2024|photocatalysis,95,13,7.307692,13,8,95.000000,58.461538
 A7_g_photocatalysis_none,frame,c_2025-2027|other,126,18,7.000000,0,0,0.000000,0.000000
 A7_g_photocatalysis_none,frame,c_2025-2027|persulfate,54,8,6.750000,0,0,0.000000,0.000000
-A7_g_photocatalysis_none,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,9,135.000000,63.947368
+A7_g_photocatalysis_none,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,10,135.000000,71.052632
 A7_g_photocatalysis_none,frame,u_uncertain,124,13,9.538462,1,1,9.538462,9.538462
 A7_g_photocatalysis_none,census,census,45,45,1.000000,13,7,13.000000,7.000000
 A7_g_other_toc_cod,frame,a_<=2021|other,81,11,7.363636,11,4,81.000000,29.454545
@@ -984,7 +984,7 @@ A7_g_other_bioassay,frame,a_<=2021|photocatalysis,79,9,8.777778,0,0,0.000000,0.0
 A7_g_other_bioassay,frame,b_2022-2024|other,74,11,6.727273,11,1,74.000000,6.727273
 A7_g_other_bioassay,frame,b_2022-2024|persulfate,26,4,6.500000,0,0,0.000000,0.000000
 A7_g_other_bioassay,frame,b_2022-2024|photocatalysis,95,13,7.307692,0,0,0.000000,0.000000
-A7_g_other_bioassay,frame,c_2025-2027|other,126,18,7.000000,18,6,126.000000,42.000000
+A7_g_other_bioassay,frame,c_2025-2027|other,126,18,7.000000,18,5,126.000000,35.000000
 A7_g_other_bioassay,frame,c_2025-2027|persulfate,54,8,6.750000,0,0,0.000000,0.000000
 A7_g_other_bioassay,frame,c_2025-2027|photocatalysis,135,19,7.105263,0,0,0.000000,0.000000
 A7_g_other_bioassay,frame,u_uncertain,124,13,9.538462,1,0,9.538462,0.000000
@@ -1138,9 +1138,9 @@ A7_s_lit_bioassay,frame,a_<=2021|photocatalysis,79,9,8.777778,1,0,8.777778,0.000
 A7_s_lit_bioassay,frame,b_2022-2024|other,74,11,6.727273,4,0,26.909091,0.000000
 A7_s_lit_bioassay,frame,b_2022-2024|persulfate,26,4,6.500000,3,0,19.500000,0.000000
 A7_s_lit_bioassay,frame,b_2022-2024|photocatalysis,95,13,7.307692,2,0,14.615385,0.000000
-A7_s_lit_bioassay,frame,c_2025-2027|other,126,18,7.000000,4,2,28.000000,14.000000
+A7_s_lit_bioassay,frame,c_2025-2027|other,126,18,7.000000,4,1,28.000000,7.000000
 A7_s_lit_bioassay,frame,c_2025-2027|persulfate,54,8,6.750000,2,0,13.500000,0.000000
-A7_s_lit_bioassay,frame,c_2025-2027|photocatalysis,135,19,7.105263,5,3,35.526316,21.315789
+A7_s_lit_bioassay,frame,c_2025-2027|photocatalysis,135,19,7.105263,5,2,35.526316,14.210526
 A7_s_lit_bioassay,frame,u_uncertain,124,13,9.538462,0,0,0.000000,0.000000
 A7_s_lit_bioassay,census,census,45,45,1.000000,15,0,15.000000,0.000000
 A7_s_lit_real_water,frame,a_<=2021|other,81,11,7.363636,1,0,7.363636,0.000000
@@ -1184,7 +1184,7 @@ A7_s_lit_none,frame,b_2022-2024|persulfate,26,4,6.500000,3,3,19.500000,19.500000
 A7_s_lit_none,frame,b_2022-2024|photocatalysis,95,13,7.307692,2,2,14.615385,14.615385
 A7_s_lit_none,frame,c_2025-2027|other,126,18,7.000000,4,2,28.000000,14.000000
 A7_s_lit_none,frame,c_2025-2027|persulfate,54,8,6.750000,2,1,13.500000,6.750000
-A7_s_lit_none,frame,c_2025-2027|photocatalysis,135,19,7.105263,5,2,35.526316,14.210526
+A7_s_lit_none,frame,c_2025-2027|photocatalysis,135,19,7.105263,5,3,35.526316,21.315789
 A7_s_lit_none,frame,u_uncertain,124,13,9.538462,0,0,0.000000,0.000000
 A7_s_lit_none,census,census,45,45,1.000000,15,12,15.000000,12.000000
 A7_s_other_toc_cod,frame,a_<=2021|other,81,11,7.363636,0,0,0.000000,0.000000
@@ -1369,9 +1369,9 @@ A7_j_other_bioassay,frame,a_<=2021|photocatalysis,79,9,8.777778,8,0,70.222222,0.
 A7_j_other_bioassay,frame,b_2022-2024|other,74,11,6.727273,10,1,67.272727,6.727273
 A7_j_other_bioassay,frame,b_2022-2024|persulfate,26,4,6.500000,3,1,19.500000,6.500000
 A7_j_other_bioassay,frame,b_2022-2024|photocatalysis,95,13,7.307692,13,0,95.000000,0.000000
-A7_j_other_bioassay,frame,c_2025-2027|other,126,18,7.000000,13,4,91.000000,28.000000
+A7_j_other_bioassay,frame,c_2025-2027|other,126,18,7.000000,13,3,91.000000,21.000000
 A7_j_other_bioassay,frame,c_2025-2027|persulfate,54,8,6.750000,5,1,33.750000,6.750000
-A7_j_other_bioassay,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,4,135.000000,28.421053
+A7_j_other_bioassay,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,3,135.000000,21.315789
 A7_j_other_bioassay,frame,u_uncertain,124,13,9.538462,2,0,19.076923,0.000000
 A7_j_other_bioassay,census,census,45,45,1.000000,36,2,36.000000,2.000000
 A7_j_other_real_water,frame,a_<=2021|other,81,11,7.363636,11,2,81.000000,14.727273
@@ -1415,7 +1415,7 @@ A7_j_other_none,frame,b_2022-2024|persulfate,26,4,6.500000,3,2,19.500000,13.0000
 A7_j_other_none,frame,b_2022-2024|photocatalysis,95,13,7.307692,13,8,95.000000,58.461538
 A7_j_other_none,frame,c_2025-2027|other,126,18,7.000000,13,4,91.000000,28.000000
 A7_j_other_none,frame,c_2025-2027|persulfate,54,8,6.750000,5,1,33.750000,6.750000
-A7_j_other_none,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,9,135.000000,63.947368
+A7_j_other_none,frame,c_2025-2027|photocatalysis,135,19,7.105263,19,10,135.000000,71.052632
 A7_j_other_none,frame,u_uncertain,124,13,9.538462,2,1,19.076923,9.538462
 A7_j_other_none,census,census,45,45,1.000000,36,20,36.000000,20.000000
 A8_lad_L1,frame,a_<=2021|other,81,11,7.363636,11,8,81.000000,58.909091

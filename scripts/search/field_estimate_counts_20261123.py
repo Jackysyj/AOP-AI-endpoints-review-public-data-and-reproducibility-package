@@ -95,7 +95,6 @@ assert ne_tr["bound_n_missing"] == ne_all["bound_n_missing"]
 six = ["toc_cod", "products", "bioassay", "real_water", "byproducts", "leaching", "none"]
 # Newcombe-type intervals; every comparison, both domains, spans 0 (the Wald interval of the bioassay did not)
 assert all(float(est[k]["diff_ci_low"]) <= 0 <= float(est[k]["diff_ci_high"]) for k in est)
-assert max(est, key=lambda k: abs(float(est[k]["frame_minus_53_pp"]))) == ("all", "Toxicity bioassay")
 assert len({agr[c]["n"] for c in six}) == 1 and all(agr[c]["agree"] == agr[c]["n"] for c in six)
 out += [
     ("field_sample_read", n_read, "drawn studies obtained and read (version of record, main text and SI)"),
@@ -127,7 +126,7 @@ out += [
     ("field_abs_sens_max", f"{max(float(r['abstract_sensitivity_pct']) for r in vsab):.0f}", "sample: highest share of full-text checks that the abstract also reports, across the six checks (%)"),
     ("field_bioassay_frame_pct", bio["frame_pct"], "eligible studies outside the coded studies (the frame) with a toxicity bioassay, estimate (%)"),
     ("field_bioassay_53_pct", bio["coded53_pct"], "the coded studies with a toxicity bioassay (%)"),
-    ("field_bioassay_diff_pp", bio["frame_minus_53_pp"], "frame minus 53, percentage points; the largest of the 14 differences"),
+    ("field_bioassay_diff_pp", bio["frame_minus_53_pp"], "frame minus 53, percentage points"),
     ("field_bioassay_diff_ci_low", str(abs(float(bio["diff_ci_low"]))), "95% interval of the difference, lower (Newcombe-type: design-based frame limits with Wilson limits of the coded studies), printed with a minus sign"),
     ("field_bioassay_diff_ci_high", bio["diff_ci_high"], "95% interval of the difference, upper"),
 ]
